@@ -9,9 +9,20 @@ Registro retrospectivo até 29/11. Complementa pesquisa/MEMORIA.md e pesquisa/pr
 - AA-11/12: museus e GEI, cenários exploráveis, NPCs, missões, inventário, portas, caderno, minijogos como acesso à resposta; verificar motor privado e contratos EIE.
 - AA-13/14: relatórios, QR, links conferidos, registro Escola RS, BNCC/RCG e planos de turma; completar catálogo curricular e verificar habilidades. Dados individuais exclusivamente privados.
 - AA-15: eficácia ainda a avaliar; pilotos, medidas, ética, retenção, transferência, resultados nulos; não usar simulações sintéticas como evidência escolar.
-- Infra: coleta longitudinal, n8n, painel docente, adaptação situada, laboratório de simulações e projeto de mestrado: preservar IDs INF/PES/MES/SOF/LAB existentes; conferir estados reais antes de migração.
+- Infra: coleta longitudinal, n8n, painel docente, adaptação situada, laboratório de simulações e projeto de mestrado: preservar IDs públicos existentes; conferir estados antes de migração.
 - Publicação: consultar biblioteca e prompt antes de produzir, testar JS/voz/relatório e link final; não declarar publicação só por commit.
 ## Livros
 Preservar pesquisa/producoes.json LIV-001 a LIV-005 e esboços Arquitetura das Associações e Quando o conteúdo desenha a aula. Conferir manuscritos e fontes, não presumir conclusão. Projetos editoriais privados ficam fora deste registro público.
 ## Governança
 Cada avanço registra ID, fonte, estado, evidência, dependências, próximo passo e critério de aceite. Não incluir dados de alunos, segredos ou conteúdo privado. Nenhuma alteração de aula, código, prompt ou publicação nesta entrega.
+## Infraestrutura e barreira pública
+| ID | Estado | Evidência | Próxima ação | Critério de conclusão |
+|---|---|---|---|---|
+| AA-16 | Migração relatada, não auditada | Correção autoral 29/11 | Inventariar saída do Lovable, transferência direta de tabelas para Supabase próprio e deploys Vercel próprios; verificar custos | Titularidade, integridade, backups, deploys, custos e rollback conferidos |
+Antes de qualquer commit público, bloquear dados de alunos, segredos, referências internas a sistemas privados e detalhes proprietários de motores privados. Revisar diff e links; se houver dúvida, manter em registro privado. O catálogo editorial mestre é mantido em ambiente privado autorizado; o catálogo público existente é referência histórica local, sem replicar conteúdo privado.
+
+## Revisão dominical — 15 minutos
+1. Triar decisões fechadas, hipóteses novas e mudanças de estado; descartar rascunhos abandonados (4 min).
+2. Atualizar IDs em cinco campos: ID | Estado | Evidência (commit/arquivo) | Próxima ação | Critério de conclusão (5 min).
+3. Conferir manuscritos ativos e marcar blocos efetivamente concluídos no catálogo autorizado (3 min).
+4. Promover somente Markdown revisado à main e conferir links do README (3 min). Não incluir código, segredos ou dados pessoais; verificar possíveis workflows disparados.
