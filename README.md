@@ -132,3 +132,7 @@ Preferência visual registrada e aplicada inicialmente às aulas de História 19
 ## Aprender com imagens e voz — 2.19.0
 
 [Arquitetura permanente de acesso](biblioteca-arquiteturas/plantas/imagens-voz-palavra.md): cenas, orientação falada, objeto/cor/forma, significado, palavra e letra inicial para quem ainda não lê/escreve. [Apoio HTML](publicacao/imagens/README.md) com conteúdo inicial para os oito materiais cadastrados e registro separado da nota. [Capítulo em desenvolvimento](livros/integracao-estetico-semantica/CAPITULO_ACESSO_IMAGENS_VOZ.md). Conferir testes/publicação; sem promessa de alfabetização automática ou conversão integral de todos os percursos.
+
+
+## Memória estrutural e continuidade
+[Memória estrutural — novembro de 2026](docs/MEMORIA_ESTRUTURAL_2026-11.md): inventário, pendências e revisão semanal.
