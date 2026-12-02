@@ -2558,10 +2558,20 @@
           ]
         },
         "rotas": [
-          "32 missões",
-          "96 exemplos e relações",
-          "96 associações +96 frases opcionais"
-        ]
+          {
+            "titulo": "32 missões jogáveis",
+            "url": "aulas/quintas-jogaveis/cidade-dos-direitos/"
+          },
+          {
+            "titulo": "96 exemplos e relações",
+            "url": "aulas/quintas-jogaveis/cidade-dos-direitos/exemplos/"
+          },
+          {
+            "titulo": "Imagens, palavras e áudio: 96 +96",
+            "url": "aulas/quintas-jogaveis/cidade-dos-direitos/apoio/"
+          }
+        ],
+        "apoio_leitura_url": "aulas/quintas-jogaveis/cidade-dos-direitos/apoio/"
       },
       "interface_autonoma": true,
       "motor": "biblioteca-plataforma-v1"
@@ -2598,10 +2608,20 @@
           ]
         },
         "rotas": [
-          "32 missões",
-          "96 exemplos e relações",
-          "96 associações +96 frases opcionais"
-        ]
+          {
+            "titulo": "32 missões jogáveis",
+            "url": "aulas/quintas-jogaveis/expedicao-do-tempo/"
+          },
+          {
+            "titulo": "96 exemplos e relações",
+            "url": "aulas/quintas-jogaveis/expedicao-do-tempo/exemplos/"
+          },
+          {
+            "titulo": "Imagens, palavras e áudio: 96 +96",
+            "url": "aulas/quintas-jogaveis/expedicao-do-tempo/apoio/"
+          }
+        ],
+        "apoio_leitura_url": "aulas/quintas-jogaveis/expedicao-do-tempo/apoio/"
       },
       "interface_autonoma": true,
       "motor": "biblioteca-plataforma-v1"
@@ -2638,10 +2658,20 @@
           ]
         },
         "rotas": [
-          "32 missões",
-          "96 exemplos e relações",
-          "96 associações +96 frases opcionais"
-        ]
+          {
+            "titulo": "32 missões jogáveis",
+            "url": "aulas/quintas-jogaveis/observatorio-das-sombras/"
+          },
+          {
+            "titulo": "96 exemplos e relações",
+            "url": "aulas/quintas-jogaveis/observatorio-das-sombras/exemplos/"
+          },
+          {
+            "titulo": "Imagens, palavras e áudio: 96 +96",
+            "url": "aulas/quintas-jogaveis/observatorio-das-sombras/apoio/"
+          }
+        ],
+        "apoio_leitura_url": "aulas/quintas-jogaveis/observatorio-das-sombras/apoio/"
       },
       "interface_autonoma": true,
       "motor": "biblioteca-plataforma-v1"
@@ -2678,10 +2708,20 @@
           ]
         },
         "rotas": [
-          "32 missões",
-          "96 exemplos e relações",
-          "96 associações +96 frases opcionais"
-        ]
+          {
+            "titulo": "32 missões jogáveis",
+            "url": "aulas/quintas-jogaveis/oficina-do-calor/"
+          },
+          {
+            "titulo": "96 exemplos e relações",
+            "url": "aulas/quintas-jogaveis/oficina-do-calor/exemplos/"
+          },
+          {
+            "titulo": "Imagens, palavras e áudio: 96 +96",
+            "url": "aulas/quintas-jogaveis/oficina-do-calor/apoio/"
+          }
+        ],
+        "apoio_leitura_url": "aulas/quintas-jogaveis/oficina-do-calor/apoio/"
       },
       "interface_autonoma": true,
       "motor": "biblioteca-plataforma-v1"
