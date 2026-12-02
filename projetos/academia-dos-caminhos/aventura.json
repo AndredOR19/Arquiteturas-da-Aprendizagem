@@ -1,0 +1,804 @@
+{
+  "id": "academia-dos-caminhos",
+  "version": "1.0.0",
+  "title": "Academia dos Caminhos",
+  "rooms": [
+    {
+      "id": "sala-1",
+      "short": "O pedido",
+      "title": "Arquivo dos enunciados",
+      "guide": "Lia · guia dos caminhos",
+      "situation": "Um encontro de estudo tem 60 minutos. Metade será leitura, um quarto será prática e o restante, revisão. Queremos descobrir quanto tempo sobra para revisar.",
+      "teach": "Antes de fazer contas, descubra o que está sendo pedido. O tempo total e as partes são pistas; a pergunta diz o que você deve encontrar. Um quarto não é quatro minutos: é uma de quatro partes iguais do total.",
+      "example": "Em uma oficina de 40 minutos, metade é pintura e um quarto é montagem. A pergunta “quanto sobra?” pede o tempo restante: 40 − 20 − 10 = 10 minutos.",
+      "clue": "Pergunta primeiro; dados depois; representação em partes iguais em seguida.",
+      "visual": {
+        "parts": [
+          "Leitura",
+          "Leitura",
+          "Prática",
+          "Revisão"
+        ],
+        "label": "Quatro partes iguais representam os 60 minutos; ainda vamos descobrir a duração de cada parte."
+      },
+      "reward": "A bússola da pergunta",
+      "synthesis": "Um problema fica mais claro quando sabemos o que ele pede.",
+      "tasks": [
+        {
+          "id": "a01",
+          "kind": "choose",
+          "title": "Encontre o pedido",
+          "prompt": "Qual peça mostra o que precisamos descobrir?",
+          "options": [
+            "Quanto tempo sobra para revisão?",
+            "O encontro dura 60 minutos.",
+            "A leitura usa metade."
+          ],
+          "answer": [
+            0
+          ],
+          "instruction": "Toque nas peças para colocá-las no espaço de montagem. Você pode retirar e mudar antes de conferir.",
+          "explain": "A pergunta pede o tempo restante, não o total.",
+          "correction": "Compare cada peça com o que a pergunta pede. A pista da sala mostra por onde começar.",
+          "hints": [
+            "Procure a informação que responde exatamente à pergunta.",
+            "Separe primeiro o total, depois a parte.",
+            "Volte à sala de pistas e confira o exemplo."
+          ]
+        },
+        {
+          "id": "a02",
+          "kind": "choose",
+          "title": "Guarde o total",
+          "prompt": "Qual informação representa o encontro inteiro?",
+          "options": [
+            "60 minutos",
+            "Um quarto",
+            "Metade"
+          ],
+          "answer": [
+            0
+          ],
+          "instruction": "Toque nas peças para colocá-las no espaço de montagem. Você pode retirar e mudar antes de conferir.",
+          "explain": "O inteiro de referência é o encontro de 60 minutos.",
+          "correction": "Compare cada peça com o que a pergunta pede. A pista da sala mostra por onde começar.",
+          "hints": [
+            "Procure a informação que responde exatamente à pergunta.",
+            "Separe primeiro o total, depois a parte.",
+            "Volte à sala de pistas e confira o exemplo."
+          ]
+        },
+        {
+          "id": "a03",
+          "kind": "order",
+          "title": "Monte o caminho",
+          "prompt": "Coloque em ordem o que fazer antes de calcular.",
+          "options": [
+            "Ler o que a pergunta pede",
+            "Marcar o total e as partes",
+            "Desenhar partes iguais"
+          ],
+          "answer": [
+            0,
+            1,
+            2
+          ],
+          "instruction": "Toque nas peças para colocá-las no espaço de montagem. Você pode retirar e mudar antes de conferir.",
+          "explain": "Entender o pedido orienta a seleção dos dados e o desenho.",
+          "correction": "Compare cada peça com o que a pergunta pede. A pista da sala mostra por onde começar.",
+          "hints": [
+            "Procure a informação que responde exatamente à pergunta.",
+            "Separe primeiro o total, depois a parte.",
+            "Volte à sala de pistas e confira o exemplo."
+          ]
+        },
+        {
+          "id": "a04",
+          "kind": "choose",
+          "title": "Uma informação ainda falta",
+          "prompt": "Qual informação falta quando alguém diz apenas “use um quarto”?",
+          "options": [
+            "A duração total",
+            "O nome do estudante",
+            "A cor do relógio"
+          ],
+          "answer": [
+            0
+          ],
+          "instruction": "Toque nas peças para colocá-las no espaço de montagem. Você pode retirar e mudar antes de conferir.",
+          "explain": "Uma fração precisa de um total para determinar uma duração.",
+          "correction": "Compare cada peça com o que a pergunta pede. A pista da sala mostra por onde começar.",
+          "hints": [
+            "Procure a informação que responde exatamente à pergunta.",
+            "Separe primeiro o total, depois a parte.",
+            "Volte à sala de pistas e confira o exemplo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sala-2",
+      "short": "Partes iguais",
+      "title": "Ateliê das quatro partes",
+      "guide": "Caio · construtor de modelos",
+      "situation": "Vamos representar o encontro de 60 minutos com quatro peças do mesmo tamanho.",
+      "teach": "O denominador 4 diz em quantas partes iguais dividimos o todo. Divida o total por 4. Depois confira juntando as quatro partes: elas precisam recuperar o total.",
+      "example": "Uma oficina de 48 minutos dividida em quatro partes tem 48 ÷ 4 = 12 minutos por parte. Quatro partes de 12 somam 48.",
+      "clue": "Para achar um quarto, divida o tempo total por quatro.",
+      "visual": {
+        "parts": [
+          "? min",
+          "? min",
+          "? min",
+          "? min"
+        ],
+        "label": "Cada peça tem a mesma duração. O conjunto representa 60 minutos."
+      },
+      "reward": "A régua das partes",
+      "synthesis": "Partes do mesmo inteiro precisam ter tamanhos iguais.",
+      "tasks": [
+        {
+          "id": "a05",
+          "kind": "number",
+          "title": "Descubra uma peça",
+          "prompt": "Calcule: 60 minutos divididos em 4 partes iguais. Quantos minutos tem cada parte?",
+          "answer": 15,
+          "unit": "minutos",
+          "instruction": "Use a pista da sala. Escreva o número e confira.",
+          "explain": "60 ÷ 4 = 15 minutos.",
+          "correction": "Divida 60 por 4; não subtraia 4.",
+          "hints": [
+            "Localize o tempo total no enunciado.",
+            "Releia a pista guardada e monte a conta.",
+            "Use Voltar à sala de pistas para rever o exemplo com outros números."
+          ]
+        },
+        {
+          "id": "a06",
+          "kind": "order",
+          "title": "Monte a conta",
+          "prompt": "Monte a divisão que encontra uma de quatro partes dos 60 minutos.",
+          "options": [
+            "60",
+            "÷",
+            "4"
+          ],
+          "answer": [
+            0,
+            1,
+            2
+          ],
+          "instruction": "Toque nas peças para colocá-las no espaço de montagem. Você pode retirar e mudar antes de conferir.",
+          "explain": "A divisão reparte o total em quatro partes iguais.",
+          "correction": "Compare cada peça com o que a pergunta pede. A pista da sala mostra por onde começar.",
+          "hints": [
+            "Procure a informação que responde exatamente à pergunta.",
+            "Separe primeiro o total, depois a parte.",
+            "Volte à sala de pistas e confira o exemplo."
+          ]
+        },
+        {
+          "id": "a07",
+          "kind": "number",
+          "title": "Reconstrua o todo",
+          "prompt": "Calcule o total de quatro peças de 15 minutos.",
+          "answer": 60,
+          "unit": "minutos",
+          "instruction": "Use a pista da sala. Escreva o número e confira.",
+          "explain": "4 × 15 = 60; voltamos ao total.",
+          "correction": "Junte quatro vezes 15 minutos.",
+          "hints": [
+            "Localize o tempo total no enunciado.",
+            "Releia a pista guardada e monte a conta.",
+            "Use Voltar à sala de pistas para rever o exemplo com outros números."
+          ]
+        },
+        {
+          "id": "a08",
+          "kind": "choose",
+          "title": "Escolha um desenho justo",
+          "prompt": "Qual divisão de 60 minutos representa quatro quartos?",
+          "options": [
+            "15 + 15 + 15 + 15",
+            "10 + 10 + 20 + 20",
+            "30 + 10 + 10 + 10"
+          ],
+          "answer": [
+            0
+          ],
+          "instruction": "Toque nas peças para colocá-las no espaço de montagem. Você pode retirar e mudar antes de conferir.",
+          "explain": "Além de somar 60, as quatro partes precisam ser iguais.",
+          "correction": "Compare cada peça com o que a pergunta pede. A pista da sala mostra por onde começar.",
+          "hints": [
+            "Procure a informação que responde exatamente à pergunta.",
+            "Separe primeiro o total, depois a parte.",
+            "Volte à sala de pistas e confira o exemplo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sala-3",
+      "short": "A metade",
+      "title": "Biblioteca das duas partes",
+      "guide": "Nina · guardiã dos livros",
+      "situation": "A leitura ocupa metade do encontro de 60 minutos.",
+      "teach": "Metade é uma de duas partes iguais. Na barra dividida em quatro, a metade ocupa duas peças. Você pode dividir 60 por 2 ou juntar dois quartos de 15 minutos.",
+      "example": "Metade de 48 minutos é 24. Na barra de quatro partes de 12, duas peças também dão 12 + 12 = 24 minutos.",
+      "clue": "Metade corresponde a dois quartos do mesmo inteiro.",
+      "visual": {
+        "parts": [
+          "Leitura",
+          "Leitura",
+          "Livre",
+          "Livre"
+        ],
+        "label": "As duas primeiras partes, juntas, representam a metade do encontro."
+      },
+      "reward": "A chave da metade",
+      "synthesis": "Representações diferentes podem indicar a mesma quantidade.",
+      "tasks": [
+        {
+          "id": "a09",
+          "kind": "number",
+          "title": "Separe o tempo de leitura",
+          "prompt": "Qual é a metade de 60 minutos?",
+          "answer": 30,
+          "unit": "minutos",
+          "instruction": "Use a pista da sala. Escreva o número e confira.",
+          "explain": "60 ÷ 2 = 30 minutos.",
+          "correction": "Divida o total em duas partes iguais.",
+          "hints": [
+            "Localize o tempo total no enunciado.",
+            "Releia a pista guardada e monte a conta.",
+            "Use Voltar à sala de pistas para rever o exemplo com outros números."
+          ]
+        },
+        {
+          "id": "a10",
+          "kind": "number",
+          "title": "Conte as peças",
+          "prompt": "Quantas peças de uma barra com quatro quartos iguais formam a metade?",
+          "answer": 2,
+          "unit": "peças",
+          "instruction": "Use a pista da sala. Escreva o número e confira.",
+          "explain": "Duas das quatro peças formam metade.",
+          "correction": "A metade ocupa duas de quatro partes.",
+          "hints": [
+            "Localize o tempo total no enunciado.",
+            "Releia a pista guardada e monte a conta.",
+            "Use Voltar à sala de pistas para rever o exemplo com outros números."
+          ]
+        },
+        {
+          "id": "a11",
+          "kind": "choose",
+          "title": "Ligue duas formas de dizer",
+          "prompt": "Qual peça tem o mesmo valor que metade?",
+          "options": [
+            "Dois quartos do mesmo total",
+            "Um quarto do mesmo total",
+            "Quatro quartos do mesmo total"
+          ],
+          "answer": [
+            0
+          ],
+          "instruction": "Toque nas peças para colocá-las no espaço de montagem. Você pode retirar e mudar antes de conferir.",
+          "explain": "2/4 e 1/2 representam a mesma parte do mesmo inteiro.",
+          "correction": "Compare cada peça com o que a pergunta pede. A pista da sala mostra por onde começar.",
+          "hints": [
+            "Procure a informação que responde exatamente à pergunta.",
+            "Separe primeiro o total, depois a parte.",
+            "Volte à sala de pistas e confira o exemplo."
+          ]
+        },
+        {
+          "id": "a12",
+          "kind": "number",
+          "title": "Mude o total",
+          "prompt": "Calcule a metade de uma nova sessão de 80 minutos.",
+          "answer": 40,
+          "unit": "minutos",
+          "instruction": "Use a pista da sala. Escreva o número e confira.",
+          "explain": "80 ÷ 2 = 40 minutos.",
+          "correction": "Use o novo total, 80, e divida por 2.",
+          "hints": [
+            "Localize o tempo total no enunciado.",
+            "Releia a pista guardada e monte a conta.",
+            "Use Voltar à sala de pistas para rever o exemplo com outros números."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sala-4",
+      "short": "Um quarto",
+      "title": "Oficina das pequenas partes",
+      "guide": "Ravi · mestre das medidas",
+      "situation": "A prática usa um quarto do encontro de 60 minutos.",
+      "teach": "Um quarto é uma de quatro partes iguais. Como cada peça tem 15 minutos, a prática dura 15 minutos. O número 4 indica a quantidade de partes, não a duração.",
+      "example": "Um quarto de uma atividade de 72 minutos é 72 ÷ 4 = 18 minutos. Em 40 minutos, um quarto é 10. O total muda o tamanho da parte.",
+      "clue": "Um quarto = total ÷ 4. Escreva a unidade: minutos.",
+      "visual": {
+        "parts": [
+          "Livre",
+          "Livre",
+          "Prática",
+          "Livre"
+        ],
+        "label": "Uma das quatro peças iguais está reservada para prática."
+      },
+      "reward": "O cristal do quarto",
+      "synthesis": "A fração só vira minutos quando conhecemos o todo.",
+      "tasks": [
+        {
+          "id": "a13",
+          "kind": "number",
+          "title": "Reserve a prática",
+          "prompt": "Calcule um quarto de 60 minutos.",
+          "answer": 15,
+          "unit": "minutos",
+          "instruction": "Use a pista da sala. Escreva o número e confira.",
+          "explain": "60 ÷ 4 = 15 minutos.",
+          "correction": "Use o total de 60 e divida em quatro partes.",
+          "hints": [
+            "Localize o tempo total no enunciado.",
+            "Releia a pista guardada e monte a conta.",
+            "Use Voltar à sala de pistas para rever o exemplo com outros números."
+          ]
+        },
+        {
+          "id": "a14",
+          "kind": "choose",
+          "title": "O que significa o quatro?",
+          "prompt": "O que o número 4 indica na expressão “um quarto”?",
+          "options": [
+            "Quatro partes iguais do todo",
+            "Quatro minutos obrigatórios",
+            "Quatro encontros diferentes"
+          ],
+          "answer": [
+            0
+          ],
+          "instruction": "Toque nas peças para colocá-las no espaço de montagem. Você pode retirar e mudar antes de conferir.",
+          "explain": "O denominador indica a divisão do todo.",
+          "correction": "Compare cada peça com o que a pergunta pede. A pista da sala mostra por onde começar.",
+          "hints": [
+            "Procure a informação que responde exatamente à pergunta.",
+            "Separe primeiro o total, depois a parte.",
+            "Volte à sala de pistas e confira o exemplo."
+          ]
+        },
+        {
+          "id": "a15",
+          "kind": "number",
+          "title": "Outro encontro",
+          "prompt": "Calcule um quarto de 100 minutos.",
+          "answer": 25,
+          "unit": "minutos",
+          "instruction": "Use a pista da sala. Escreva o número e confira.",
+          "explain": "100 ÷ 4 = 25 minutos.",
+          "correction": "Divida 100 por quatro.",
+          "hints": [
+            "Localize o tempo total no enunciado.",
+            "Releia a pista guardada e monte a conta.",
+            "Use Voltar à sala de pistas para rever o exemplo com outros números."
+          ]
+        },
+        {
+          "id": "a16",
+          "kind": "choose",
+          "title": "Conserte a placa",
+          "prompt": "Qual placa explica corretamente um quarto de 60 minutos?",
+          "options": [
+            "Uma de quatro partes iguais: 15 minutos",
+            "Quatro minutos porque aparece o número 4",
+            "Quinze partes de quatro encontros"
+          ],
+          "answer": [
+            0
+          ],
+          "instruction": "Toque nas peças para colocá-las no espaço de montagem. Você pode retirar e mudar antes de conferir.",
+          "explain": "A explicação conecta o total, as partes iguais e a duração.",
+          "correction": "Compare cada peça com o que a pergunta pede. A pista da sala mostra por onde começar.",
+          "hints": [
+            "Procure a informação que responde exatamente à pergunta.",
+            "Separe primeiro o total, depois a parte.",
+            "Volte à sala de pistas e confira o exemplo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sala-5",
+      "short": "O que sobra",
+      "title": "Jardim do tempo livre",
+      "guide": "Lia · guia dos caminhos",
+      "situation": "Dos 60 minutos, 30 serão leitura e 15 serão prática. O restante será revisão.",
+      "teach": "Some primeiro as durações usadas: 30 + 15 = 45. Depois retire esse tempo do total: 60 − 45 = 15. Na barra, a revisão ocupa a peça que ficou livre.",
+      "example": "Em uma oficina de 48 minutos, 24 são leitura e 12 são prática. Foram usados 36. Sobram 48 − 36 = 12 minutos.",
+      "clue": "Tempo restante = total − soma dos tempos já usados.",
+      "visual": {
+        "parts": [
+          "15 leitura",
+          "15 leitura",
+          "15 prática",
+          "? revisão"
+        ],
+        "label": "Duas peças formam 30 minutos de leitura; uma peça forma a prática e a última, a revisão."
+      },
+      "reward": "A folha do restante",
+      "synthesis": "Para descobrir o que sobra, precisamos saber o que foi usado.",
+      "tasks": [
+        {
+          "id": "a17",
+          "kind": "number",
+          "title": "Junte o que foi usado",
+          "prompt": "Some 30 minutos de leitura e 15 de prática. Quantos minutos foram usados?",
+          "answer": 45,
+          "unit": "minutos",
+          "instruction": "Use a pista da sala. Escreva o número e confira.",
+          "explain": "30 + 15 = 45 minutos.",
+          "correction": "Some os dois tempos destinados às atividades.",
+          "hints": [
+            "Localize o tempo total no enunciado.",
+            "Releia a pista guardada e monte a conta.",
+            "Use Voltar à sala de pistas para rever o exemplo com outros números."
+          ]
+        },
+        {
+          "id": "a18",
+          "kind": "number",
+          "title": "Encontre a revisão",
+          "prompt": "Calcule quanto sobra de 60 minutos depois de usar 45.",
+          "answer": 15,
+          "unit": "minutos",
+          "instruction": "Use a pista da sala. Escreva o número e confira.",
+          "explain": "60 − 45 = 15 minutos.",
+          "correction": "Tire 45 do total de 60.",
+          "hints": [
+            "Localize o tempo total no enunciado.",
+            "Releia a pista guardada e monte a conta.",
+            "Use Voltar à sala de pistas para rever o exemplo com outros números."
+          ]
+        },
+        {
+          "id": "a19",
+          "kind": "order",
+          "title": "Monte a estratégia",
+          "prompt": "Coloque os passos na ordem para achar o restante.",
+          "options": [
+            "Somar leitura e prática",
+            "Subtrair a soma do total",
+            "Escrever o tempo de revisão"
+          ],
+          "answer": [
+            0,
+            1,
+            2
+          ],
+          "instruction": "Toque nas peças para colocá-las no espaço de montagem. Você pode retirar e mudar antes de conferir.",
+          "explain": "Primeiro sabemos o que foi usado; depois encontramos a diferença.",
+          "correction": "Compare cada peça com o que a pergunta pede. A pista da sala mostra por onde começar.",
+          "hints": [
+            "Procure a informação que responde exatamente à pergunta.",
+            "Separe primeiro o total, depois a parte.",
+            "Volte à sala de pistas e confira o exemplo."
+          ]
+        },
+        {
+          "id": "a20",
+          "kind": "number",
+          "title": "Transfira a ideia",
+          "prompt": "Calcule quanto sobra de 80 minutos após 40 de leitura e 20 de prática.",
+          "answer": 20,
+          "unit": "minutos",
+          "instruction": "Use a pista da sala. Escreva o número e confira.",
+          "explain": "80 − (40 + 20) = 20 minutos.",
+          "correction": "Some 40 e 20; retire essa soma de 80.",
+          "hints": [
+            "Localize o tempo total no enunciado.",
+            "Releia a pista guardada e monte a conta.",
+            "Use Voltar à sala de pistas para rever o exemplo com outros números."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sala-6",
+      "short": "Conferir",
+      "title": "Observatório da conferência",
+      "guide": "Caio · conferente do relógio",
+      "situation": "Encontramos 30 minutos de leitura, 15 de prática e 15 de revisão. Vamos testar se a distribuição faz sentido.",
+      "teach": "Somar as durações precisa recuperar o total. Mas isso não basta: cada parcela também deve corresponder à fração pedida. Uma distribuição pode somar 60 e reservar o tempo errado à leitura.",
+      "example": "Uma sessão de 48 minutos repartida em 24, 12 e 12 soma 48. Os 24 também são metade de 48, e os 12 são um quarto. As duas conferências combinam.",
+      "clue": "Confira o total e confira o significado de cada parte.",
+      "visual": {
+        "parts": [
+          "15 leitura",
+          "15 leitura",
+          "15 prática",
+          "15 revisão"
+        ],
+        "label": "A soma é uma conferência; a correspondência com as frações é outra."
+      },
+      "reward": "A lente da conferência",
+      "synthesis": "Somar corretamente não basta quando as partes estão trocadas.",
+      "tasks": [
+        {
+          "id": "a21",
+          "kind": "number",
+          "title": "Confira a soma",
+          "prompt": "Qual é o total de 30 + 15 + 15 minutos?",
+          "answer": 60,
+          "unit": "minutos",
+          "instruction": "Use a pista da sala. Escreva o número e confira.",
+          "explain": "A soma recupera os 60 minutos.",
+          "correction": "Some as três durações.",
+          "hints": [
+            "Localize o tempo total no enunciado.",
+            "Releia a pista guardada e monte a conta.",
+            "Use Voltar à sala de pistas para rever o exemplo com outros números."
+          ]
+        },
+        {
+          "id": "a22",
+          "kind": "choose",
+          "title": "Uma soma pode enganar",
+          "prompt": "Compare: 20 de leitura, 20 de prática e 20 de revisão somam 60. Isso atende à metade para leitura e um quarto para prática?",
+          "options": [
+            "Não: 20 não é metade de 60",
+            "Sim: basta somar 60",
+            "Sim: toda divisão é igual"
+          ],
+          "answer": [
+            0
+          ],
+          "instruction": "Toque nas peças para colocá-las no espaço de montagem. Você pode retirar e mudar antes de conferir.",
+          "explain": "20 não corresponde à metade pedida para leitura nem ao quarto pedido para prática.",
+          "correction": "Compare cada peça com o que a pergunta pede. A pista da sala mostra por onde começar.",
+          "hints": [
+            "Procure a informação que responde exatamente à pergunta.",
+            "Separe primeiro o total, depois a parte.",
+            "Volte à sala de pistas e confira o exemplo."
+          ]
+        },
+        {
+          "id": "a23",
+          "kind": "choose",
+          "title": "Escolha a conferência completa",
+          "prompt": "Qual ação verifica tanto o todo quanto as partes?",
+          "options": [
+            "Somar os tempos e comparar cada parte à fração pedida",
+            "Olhar somente a soma final",
+            "Comparar somente a cor das peças"
+          ],
+          "answer": [
+            0
+          ],
+          "instruction": "Toque nas peças para colocá-las no espaço de montagem. Você pode retirar e mudar antes de conferir.",
+          "explain": "Verificamos duas condições: total e proporção de cada tarefa.",
+          "correction": "Compare cada peça com o que a pergunta pede. A pista da sala mostra por onde começar.",
+          "hints": [
+            "Procure a informação que responde exatamente à pergunta.",
+            "Separe primeiro o total, depois a parte.",
+            "Volte à sala de pistas e confira o exemplo."
+          ]
+        },
+        {
+          "id": "a24",
+          "kind": "number",
+          "title": "Use o caminho de volta",
+          "prompt": "Calcule 4 × 15 para conferir o total de quatro quartos de 15 minutos.",
+          "answer": 60,
+          "unit": "minutos",
+          "instruction": "Use a pista da sala. Escreva o número e confira.",
+          "explain": "A multiplicação recupera o total usado na divisão.",
+          "correction": "Repita 15 quatro vezes e some.",
+          "hints": [
+            "Localize o tempo total no enunciado.",
+            "Releia a pista guardada e monte a conta.",
+            "Use Voltar à sala de pistas para rever o exemplo com outros números."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sala-7",
+      "short": "Novo total",
+      "title": "Ponte dos outros encontros",
+      "guide": "Nina · guia da transferência",
+      "situation": "Uma nova sessão tem 120 minutos. Metade é leitura, um quarto é prática e o restante é revisão.",
+      "teach": "A relação entre as partes permanece, mas os minutos mudam. Use o novo total em todas as contas. Não carregue a resposta de 60 minutos para um encontro de 120.",
+      "example": "Em 80 minutos, a metade é 40 e um quarto é 20. Sobram 20. A relação 2 peças, 1 peça e 1 peça continua a mesma.",
+      "clue": "Mudou o total? Recalcule cada parte com o novo total.",
+      "visual": {
+        "parts": [
+          "Leitura",
+          "Leitura",
+          "Prática",
+          "Revisão"
+        ],
+        "label": "Aqui as quatro peças representam 120 minutos, e não 60."
+      },
+      "reward": "O mapa da transferência",
+      "synthesis": "O procedimento pode ser reutilizado; os valores precisam ser recalculados.",
+      "tasks": [
+        {
+          "id": "a25",
+          "kind": "number",
+          "title": "Nova metade",
+          "prompt": "Qual é a metade de 120 minutos?",
+          "answer": 60,
+          "unit": "minutos",
+          "instruction": "Use a pista da sala. Escreva o número e confira.",
+          "explain": "120 ÷ 2 = 60 minutos.",
+          "correction": "Divida o novo total por dois.",
+          "hints": [
+            "Localize o tempo total no enunciado.",
+            "Releia a pista guardada e monte a conta.",
+            "Use Voltar à sala de pistas para rever o exemplo com outros números."
+          ]
+        },
+        {
+          "id": "a26",
+          "kind": "number",
+          "title": "Novo quarto",
+          "prompt": "Qual é um quarto de 120 minutos?",
+          "answer": 30,
+          "unit": "minutos",
+          "instruction": "Use a pista da sala. Escreva o número e confira.",
+          "explain": "120 ÷ 4 = 30 minutos.",
+          "correction": "Divida o novo total por quatro.",
+          "hints": [
+            "Localize o tempo total no enunciado.",
+            "Releia a pista guardada e monte a conta.",
+            "Use Voltar à sala de pistas para rever o exemplo com outros números."
+          ]
+        },
+        {
+          "id": "a27",
+          "kind": "number",
+          "title": "Novo restante",
+          "prompt": "Calcule quanto sobra de 120 minutos após 60 de leitura e 30 de prática.",
+          "answer": 30,
+          "unit": "minutos",
+          "instruction": "Use a pista da sala. Escreva o número e confira.",
+          "explain": "120 − 60 − 30 = 30 minutos.",
+          "correction": "Some o usado e retire do total.",
+          "hints": [
+            "Localize o tempo total no enunciado.",
+            "Releia a pista guardada e monte a conta.",
+            "Use Voltar à sala de pistas para rever o exemplo com outros números."
+          ]
+        },
+        {
+          "id": "a28",
+          "kind": "choose",
+          "title": "O que ficou igual?",
+          "prompt": "O que permanece igual ao mudar o encontro de 60 para 120 minutos?",
+          "options": [
+            "A relação: metade, um quarto e restante",
+            "A duração de cada atividade em minutos",
+            "O número de minutos de revisão"
+          ],
+          "answer": [
+            0
+          ],
+          "instruction": "Toque nas peças para colocá-las no espaço de montagem. Você pode retirar e mudar antes de conferir.",
+          "explain": "As frações são as mesmas, mas as quantidades de minutos mudam.",
+          "correction": "Compare cada peça com o que a pergunta pede. A pista da sala mostra por onde começar.",
+          "hints": [
+            "Procure a informação que responde exatamente à pergunta.",
+            "Separe primeiro o total, depois a parte.",
+            "Volte à sala de pistas e confira o exemplo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sala-8",
+      "short": "Explicar",
+      "title": "Torre do relógio reconstruído",
+      "guide": "Ravi · guardião da síntese",
+      "situation": "Agora você pode ajudar alguém a resolver um encontro de 100 minutos, com metade para leitura e um quarto para prática.",
+      "teach": "Uma explicação clara diz qual é o total, mostra a operação e informa o que o resultado representa. Termine conferindo por outro caminho. Assim outra pessoa pode entender e testar sua resposta.",
+      "example": "Em 80 minutos, calculo 80 ÷ 2 = 40 para leitura e 80 ÷ 4 = 20 para prática. A revisão fica com 80 − 40 − 20 = 20. A soma 40 + 20 + 20 volta a 80.",
+      "clue": "Diga o total, a operação, a unidade e como conferir.",
+      "visual": {
+        "parts": [
+          "Leitura",
+          "Leitura",
+          "Prática",
+          "Revisão"
+        ],
+        "label": "Última aplicação: as quatro peças representam 100 minutos."
+      },
+      "reward": "O coração do relógio",
+      "synthesis": "Explicar é tornar o caminho compreensível e verificável.",
+      "tasks": [
+        {
+          "id": "a29",
+          "kind": "number",
+          "title": "Resolva um caso novo",
+          "prompt": "Calcule quantos minutos de leitura correspondem à metade de 100 minutos.",
+          "answer": 50,
+          "unit": "minutos",
+          "instruction": "Use a pista da sala. Escreva o número e confira.",
+          "explain": "100 ÷ 2 = 50 minutos.",
+          "correction": "Divida 100 por dois.",
+          "hints": [
+            "Localize o tempo total no enunciado.",
+            "Releia a pista guardada e monte a conta.",
+            "Use Voltar à sala de pistas para rever o exemplo com outros números."
+          ]
+        },
+        {
+          "id": "a30",
+          "kind": "number",
+          "title": "Encontre a última parte",
+          "prompt": "Calcule quanto sobra de 100 minutos após 50 de leitura e 25 de prática.",
+          "answer": 25,
+          "unit": "minutos",
+          "instruction": "Use a pista da sala. Escreva o número e confira.",
+          "explain": "100 − 50 − 25 = 25 minutos.",
+          "correction": "Retire os dois tempos usados do total.",
+          "hints": [
+            "Localize o tempo total no enunciado.",
+            "Releia a pista guardada e monte a conta.",
+            "Use Voltar à sala de pistas para rever o exemplo com outros números."
+          ]
+        },
+        {
+          "id": "a31",
+          "kind": "order",
+          "title": "Reconstrua a explicação",
+          "prompt": "Monte uma explicação em uma ordem que outra pessoa consiga acompanhar.",
+          "options": [
+            "O encontro tem 100 minutos",
+            "Metade é 50 e um quarto é 25",
+            "Sobram 25 para revisão",
+            "50 + 25 + 25 = 100 confirma o total"
+          ],
+          "answer": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "instruction": "Toque nas peças para colocá-las no espaço de montagem. Você pode retirar e mudar antes de conferir.",
+          "explain": "Total, partes, restante e conferência formam uma explicação verificável.",
+          "correction": "Compare cada peça com o que a pergunta pede. A pista da sala mostra por onde começar.",
+          "hints": [
+            "Procure a informação que responde exatamente à pergunta.",
+            "Separe primeiro o total, depois a parte.",
+            "Volte à sala de pistas e confira o exemplo."
+          ]
+        },
+        {
+          "id": "a32",
+          "kind": "choose",
+          "title": "A pergunta que evita o erro",
+          "prompt": "Qual pergunta você deve fazer antes de dizer quantos minutos vale uma fração?",
+          "options": [
+            "Qual é o tempo total deste encontro?",
+            "Qual era a resposta do encontro anterior?",
+            "Qual é a cor da sala?"
+          ],
+          "answer": [
+            0
+          ],
+          "instruction": "Toque nas peças para colocá-las no espaço de montagem. Você pode retirar e mudar antes de conferir.",
+          "explain": "Toda fração precisa de um inteiro de referência. Você recuperou o relógio!",
+          "correction": "Compare cada peça com o que a pergunta pede. A pista da sala mostra por onde começar.",
+          "hints": [
+            "Procure a informação que responde exatamente à pergunta.",
+            "Separe primeiro o total, depois a parte.",
+            "Volte à sala de pistas e confira o exemplo."
+          ]
+        }
+      ]
+    }
+  ],
+  "schoolRecord": "Estudos Orientados · 7º ano. Organização da resolução de problemas com frações de duração: identificar pergunta e dados, representar partes iguais, calcular metade e um quarto, encontrar o restante e conferir total e proporções. Exploração com pistas, montagem e aplicação em novo contexto. Habilidade interdisciplinar: EF07MA12 — Resolver e elaborar problemas que envolvam as operações com números racionais. Fonte: BNCC, Matemática, Ensino Fundamental. Turma 172 · planejamento para 02/12/2026; aplicação a confirmar."
+}

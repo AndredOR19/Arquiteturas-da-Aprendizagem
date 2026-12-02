@@ -225,6 +225,22 @@
         "Validação em sala e conferência com o plano específico da turma quando disponível.",
         "Conferir o código próprio do componente no Escola RS."
       ]
+    },
+    {
+      "aula": "academia-dos-caminhos",
+      "destino": "aulas/academia-dos-caminhos",
+      "pacote_sha256": "f7ab4c6c7408a45cdf481218e0c7ecbaf21fc39bff2cedd7736b301986bc91c7",
+      "estado": "publicacao_solicitada_com_revisoes_pendentes",
+      "solicitacao_usuario": "02/12/2026: priorizar produção da 172 nos moldes novos, continuar e publicar no GitHub e Vercel.",
+      "linguagem_relatorio": "automacoes/aulas/evidencias/academia-caminhos/relatorio.json",
+      "pendencias": [
+        "WebGL desativado no navegador remoto; geometria 3D implementada, sem confirmação de renderização em GPU ou aparelho físico. Caminhada isométrica e mapa direto conferidos.",
+        "Conferência em celular e Chromebook físicos e observação pedagógica em sala pendentes.",
+        "Plano específico de Estudos Orientados 172 não localizado. Retomada autorizada do conteúdo canônico publicado, sem afirmar aplicação anterior.",
+        "Nova aventura sem ampliação por erro, regra informada ao início; não altera sessões dos percursos legados.",
+        "Não há recebimento automático de relatórios em servidor; entrega por exportação local."
+      ],
+      "verificacao_tecnica": "32 atividades percorridas em navegador; erro e acerto, recarga, nota final condicionada à avaliação da experiência e download JSON. Apoio inclusivo 96+96 preservado e primeira associação conferida. Validador: 32 atividades sem bloqueios."
     }
   ]
 }

@@ -1,0 +1,529 @@
+{
+ "protocolo": "linguagem-clara-3.9",
+ "gerado_em": "2026-12-02T18:04:17.687984+00:00",
+ "criterios": {
+  "bloqueios": [
+   "rotulo_interno_visivel",
+   "jargao_no_comando",
+   "pergunta_vazia",
+   "comando_sem_acao",
+   "exemplo_ausente",
+   "exemplo_do_proprio_caso",
+   "situacao_ausente"
+  ],
+  "avisos": [
+   "frase_longa",
+   "jargao_no_conteudo",
+   "palavra_dificil_alem_do_glossario",
+   "muitas_opcoes",
+   "opcao_longa"
+  ]
+ },
+ "limite": "Filtro preliminar. Ausência de alerta não comprova compreensão; exige revisão humana e observação com estudantes.",
+ "aulas": {
+  "academia-dos-caminhos": {
+   "titulo": "Academia dos Caminhos",
+   "revisao": "1.0.0",
+   "conteudo_sha256": null,
+   "clareza_sha256": null,
+   "abertura": "Um encontro de estudo tem 60 minutos. Metade será leitura, um quarto será prática e o restante, revisão. Queremos descobrir quanto tempo sobra para revisar.",
+   "atividades": 32,
+   "bloqueios": 0,
+   "avisos": 0,
+   "bloqueado": 0,
+   "revisao_humana": 0,
+   "aprovado_automatico": 32,
+   "regras": {},
+   "itens": [
+    {
+     "id": "a01",
+     "rota": "principal",
+     "caso": "Arquivo dos enunciados",
+     "kind": "choose",
+     "titulo": "Encontre o pedido",
+     "comando": "Qual peça mostra o que precisamos descobrir?",
+     "antes": {
+      "title": "Encontre o pedido",
+      "command": "Qual peça mostra o que precisamos descobrir?"
+     },
+     "estado": "aprovado_automatico",
+     "bloqueios": [],
+     "avisos": []
+    },
+    {
+     "id": "a02",
+     "rota": "principal",
+     "caso": "Arquivo dos enunciados",
+     "kind": "choose",
+     "titulo": "Guarde o total",
+     "comando": "Qual informação representa o encontro inteiro?",
+     "antes": {
+      "title": "Guarde o total",
+      "command": "Qual informação representa o encontro inteiro?"
+     },
+     "estado": "aprovado_automatico",
+     "bloqueios": [],
+     "avisos": []
+    },
+    {
+     "id": "a03",
+     "rota": "principal",
+     "caso": "Arquivo dos enunciados",
+     "kind": "order",
+     "titulo": "Monte o caminho",
+     "comando": "Coloque em ordem o que fazer antes de calcular.",
+     "antes": {
+      "title": "Monte o caminho",
+      "command": "Coloque em ordem o que fazer antes de calcular."
+     },
+     "estado": "aprovado_automatico",
+     "bloqueios": [],
+     "avisos": []
+    },
+    {
+     "id": "a04",
+     "rota": "principal",
+     "caso": "Arquivo dos enunciados",
+     "kind": "choose",
+     "titulo": "Uma informação ainda falta",
+     "comando": "Qual informação falta quando alguém diz apenas “use um quarto”?",
+     "antes": {
+      "title": "Uma informação ainda falta",
+      "command": "Qual informação falta quando alguém diz apenas “use um quarto”?"
+     },
+     "estado": "aprovado_automatico",
+     "bloqueios": [],
+     "avisos": []
+    },
+    {
+     "id": "a05",
+     "rota": "principal",
+     "caso": "Ateliê das quatro partes",
+     "kind": "number",
+     "titulo": "Descubra uma peça",
+     "comando": "Calcule: 60 minutos divididos em 4 partes iguais. Quantos minutos tem cada parte?",
+     "antes": {
+      "title": "Descubra uma peça",
+      "command": "Calcule: 60 minutos divididos em 4 partes iguais. Quantos minutos tem cada parte?"
+     },
+     "estado": "aprovado_automatico",
+     "bloqueios": [],
+     "avisos": []
+    },
+    {
+     "id": "a06",
+     "rota": "principal",
+     "caso": "Ateliê das quatro partes",
+     "kind": "order",
+     "titulo": "Monte a conta",
+     "comando": "Monte a divisão que encontra uma de quatro partes dos 60 minutos.",
+     "antes": {
+      "title": "Monte a conta",
+      "command": "Monte a divisão que encontra uma de quatro partes dos 60 minutos."
+     },
+     "estado": "aprovado_automatico",
+     "bloqueios": [],
+     "avisos": []
+    },
+    {
+     "id": "a07",
+     "rota": "principal",
+     "caso": "Ateliê das quatro partes",
+     "kind": "number",
+     "titulo": "Reconstrua o todo",
+     "comando": "Calcule o total de quatro peças de 15 minutos.",
+     "antes": {
+      "title": "Reconstrua o todo",
+      "command": "Calcule o total de quatro peças de 15 minutos."
+     },
+     "estado": "aprovado_automatico",
+     "bloqueios": [],
+     "avisos": []
+    },
+    {
+     "id": "a08",
+     "rota": "principal",
+     "caso": "Ateliê das quatro partes",
+     "kind": "choose",
+     "titulo": "Escolha um desenho justo",
+     "comando": "Qual divisão de 60 minutos representa quatro quartos?",
+     "antes": {
+      "title": "Escolha um desenho justo",
+      "command": "Qual divisão de 60 minutos representa quatro quartos?"
+     },
+     "estado": "aprovado_automatico",
+     "bloqueios": [],
+     "avisos": []
+    },
+    {
+     "id": "a09",
+     "rota": "principal",
+     "caso": "Biblioteca das duas partes",
+     "kind": "number",
+     "titulo": "Separe o tempo de leitura",
+     "comando": "Qual é a metade de 60 minutos?",
+     "antes": {
+      "title": "Separe o tempo de leitura",
+      "command": "Qual é a metade de 60 minutos?"
+     },
+     "estado": "aprovado_automatico",
+     "bloqueios": [],
+     "avisos": []
+    },
+    {
+     "id": "a10",
+     "rota": "principal",
+     "caso": "Biblioteca das duas partes",
+     "kind": "number",
+     "titulo": "Conte as peças",
+     "comando": "Quantas peças de uma barra com quatro quartos iguais formam a metade?",
+     "antes": {
+      "title": "Conte as peças",
+      "command": "Quantas peças de uma barra com quatro quartos iguais formam a metade?"
+     },
+     "estado": "aprovado_automatico",
+     "bloqueios": [],
+     "avisos": []
+    },
+    {
+     "id": "a11",
+     "rota": "principal",
+     "caso": "Biblioteca das duas partes",
+     "kind": "choose",
+     "titulo": "Ligue duas formas de dizer",
+     "comando": "Qual peça tem o mesmo valor que metade?",
+     "antes": {
+      "title": "Ligue duas formas de dizer",
+      "command": "Qual peça tem o mesmo valor que metade?"
+     },
+     "estado": "aprovado_automatico",
+     "bloqueios": [],
+     "avisos": []
+    },
+    {
+     "id": "a12",
+     "rota": "principal",
+     "caso": "Biblioteca das duas partes",
+     "kind": "number",
+     "titulo": "Mude o total",
+     "comando": "Calcule a metade de uma nova sessão de 80 minutos.",
+     "antes": {
+      "title": "Mude o total",
+      "command": "Calcule a metade de uma nova sessão de 80 minutos."
+     },
+     "estado": "aprovado_automatico",
+     "bloqueios": [],
+     "avisos": []
+    },
+    {
+     "id": "a13",
+     "rota": "principal",
+     "caso": "Oficina das pequenas partes",
+     "kind": "number",
+     "titulo": "Reserve a prática",
+     "comando": "Calcule um quarto de 60 minutos.",
+     "antes": {
+      "title": "Reserve a prática",
+      "command": "Calcule um quarto de 60 minutos."
+     },
+     "estado": "aprovado_automatico",
+     "bloqueios": [],
+     "avisos": []
+    },
+    {
+     "id": "a14",
+     "rota": "principal",
+     "caso": "Oficina das pequenas partes",
+     "kind": "choose",
+     "titulo": "O que significa o quatro?",
+     "comando": "O que o número 4 indica na expressão “um quarto”?",
+     "antes": {
+      "title": "O que significa o quatro?",
+      "command": "O que o número 4 indica na expressão “um quarto”?"
+     },
+     "estado": "aprovado_automatico",
+     "bloqueios": [],
+     "avisos": []
+    },
+    {
+     "id": "a15",
+     "rota": "principal",
+     "caso": "Oficina das pequenas partes",
+     "kind": "number",
+     "titulo": "Outro encontro",
+     "comando": "Calcule um quarto de 100 minutos.",
+     "antes": {
+      "title": "Outro encontro",
+      "command": "Calcule um quarto de 100 minutos."
+     },
+     "estado": "aprovado_automatico",
+     "bloqueios": [],
+     "avisos": []
+    },
+    {
+     "id": "a16",
+     "rota": "principal",
+     "caso": "Oficina das pequenas partes",
+     "kind": "choose",
+     "titulo": "Conserte a placa",
+     "comando": "Qual placa explica corretamente um quarto de 60 minutos?",
+     "antes": {
+      "title": "Conserte a placa",
+      "command": "Qual placa explica corretamente um quarto de 60 minutos?"
+     },
+     "estado": "aprovado_automatico",
+     "bloqueios": [],
+     "avisos": []
+    },
+    {
+     "id": "a17",
+     "rota": "principal",
+     "caso": "Jardim do tempo livre",
+     "kind": "number",
+     "titulo": "Junte o que foi usado",
+     "comando": "Some 30 minutos de leitura e 15 de prática. Quantos minutos foram usados?",
+     "antes": {
+      "title": "Junte o que foi usado",
+      "command": "Some 30 minutos de leitura e 15 de prática. Quantos minutos foram usados?"
+     },
+     "estado": "aprovado_automatico",
+     "bloqueios": [],
+     "avisos": []
+    },
+    {
+     "id": "a18",
+     "rota": "principal",
+     "caso": "Jardim do tempo livre",
+     "kind": "number",
+     "titulo": "Encontre a revisão",
+     "comando": "Calcule quanto sobra de 60 minutos depois de usar 45.",
+     "antes": {
+      "title": "Encontre a revisão",
+      "command": "Calcule quanto sobra de 60 minutos depois de usar 45."
+     },
+     "estado": "aprovado_automatico",
+     "bloqueios": [],
+     "avisos": []
+    },
+    {
+     "id": "a19",
+     "rota": "principal",
+     "caso": "Jardim do tempo livre",
+     "kind": "order",
+     "titulo": "Monte a estratégia",
+     "comando": "Coloque os passos na ordem para achar o restante.",
+     "antes": {
+      "title": "Monte a estratégia",
+      "command": "Coloque os passos na ordem para achar o restante."
+     },
+     "estado": "aprovado_automatico",
+     "bloqueios": [],
+     "avisos": []
+    },
+    {
+     "id": "a20",
+     "rota": "principal",
+     "caso": "Jardim do tempo livre",
+     "kind": "number",
+     "titulo": "Transfira a ideia",
+     "comando": "Calcule quanto sobra de 80 minutos após 40 de leitura e 20 de prática.",
+     "antes": {
+      "title": "Transfira a ideia",
+      "command": "Calcule quanto sobra de 80 minutos após 40 de leitura e 20 de prática."
+     },
+     "estado": "aprovado_automatico",
+     "bloqueios": [],
+     "avisos": []
+    },
+    {
+     "id": "a21",
+     "rota": "principal",
+     "caso": "Observatório da conferência",
+     "kind": "number",
+     "titulo": "Confira a soma",
+     "comando": "Qual é o total de 30 + 15 + 15 minutos?",
+     "antes": {
+      "title": "Confira a soma",
+      "command": "Qual é o total de 30 + 15 + 15 minutos?"
+     },
+     "estado": "aprovado_automatico",
+     "bloqueios": [],
+     "avisos": []
+    },
+    {
+     "id": "a22",
+     "rota": "principal",
+     "caso": "Observatório da conferência",
+     "kind": "choose",
+     "titulo": "Uma soma pode enganar",
+     "comando": "Compare: 20 de leitura, 20 de prática e 20 de revisão somam 60. Isso atende à metade para leitura e um quarto para prática?",
+     "antes": {
+      "title": "Uma soma pode enganar",
+      "command": "Compare: 20 de leitura, 20 de prática e 20 de revisão somam 60. Isso atende à metade para leitura e um quarto para prática?"
+     },
+     "estado": "aprovado_automatico",
+     "bloqueios": [],
+     "avisos": []
+    },
+    {
+     "id": "a23",
+     "rota": "principal",
+     "caso": "Observatório da conferência",
+     "kind": "choose",
+     "titulo": "Escolha a conferência completa",
+     "comando": "Qual ação verifica tanto o todo quanto as partes?",
+     "antes": {
+      "title": "Escolha a conferência completa",
+      "command": "Qual ação verifica tanto o todo quanto as partes?"
+     },
+     "estado": "aprovado_automatico",
+     "bloqueios": [],
+     "avisos": []
+    },
+    {
+     "id": "a24",
+     "rota": "principal",
+     "caso": "Observatório da conferência",
+     "kind": "number",
+     "titulo": "Use o caminho de volta",
+     "comando": "Calcule 4 × 15 para conferir o total de quatro quartos de 15 minutos.",
+     "antes": {
+      "title": "Use o caminho de volta",
+      "command": "Calcule 4 × 15 para conferir o total de quatro quartos de 15 minutos."
+     },
+     "estado": "aprovado_automatico",
+     "bloqueios": [],
+     "avisos": []
+    },
+    {
+     "id": "a25",
+     "rota": "principal",
+     "caso": "Ponte dos outros encontros",
+     "kind": "number",
+     "titulo": "Nova metade",
+     "comando": "Qual é a metade de 120 minutos?",
+     "antes": {
+      "title": "Nova metade",
+      "command": "Qual é a metade de 120 minutos?"
+     },
+     "estado": "aprovado_automatico",
+     "bloqueios": [],
+     "avisos": []
+    },
+    {
+     "id": "a26",
+     "rota": "principal",
+     "caso": "Ponte dos outros encontros",
+     "kind": "number",
+     "titulo": "Novo quarto",
+     "comando": "Qual é um quarto de 120 minutos?",
+     "antes": {
+      "title": "Novo quarto",
+      "command": "Qual é um quarto de 120 minutos?"
+     },
+     "estado": "aprovado_automatico",
+     "bloqueios": [],
+     "avisos": []
+    },
+    {
+     "id": "a27",
+     "rota": "principal",
+     "caso": "Ponte dos outros encontros",
+     "kind": "number",
+     "titulo": "Novo restante",
+     "comando": "Calcule quanto sobra de 120 minutos após 60 de leitura e 30 de prática.",
+     "antes": {
+      "title": "Novo restante",
+      "command": "Calcule quanto sobra de 120 minutos após 60 de leitura e 30 de prática."
+     },
+     "estado": "aprovado_automatico",
+     "bloqueios": [],
+     "avisos": []
+    },
+    {
+     "id": "a28",
+     "rota": "principal",
+     "caso": "Ponte dos outros encontros",
+     "kind": "choose",
+     "titulo": "O que ficou igual?",
+     "comando": "O que permanece igual ao mudar o encontro de 60 para 120 minutos?",
+     "antes": {
+      "title": "O que ficou igual?",
+      "command": "O que permanece igual ao mudar o encontro de 60 para 120 minutos?"
+     },
+     "estado": "aprovado_automatico",
+     "bloqueios": [],
+     "avisos": []
+    },
+    {
+     "id": "a29",
+     "rota": "principal",
+     "caso": "Torre do relógio reconstruído",
+     "kind": "number",
+     "titulo": "Resolva um caso novo",
+     "comando": "Calcule quantos minutos de leitura correspondem à metade de 100 minutos.",
+     "antes": {
+      "title": "Resolva um caso novo",
+      "command": "Calcule quantos minutos de leitura correspondem à metade de 100 minutos."
+     },
+     "estado": "aprovado_automatico",
+     "bloqueios": [],
+     "avisos": []
+    },
+    {
+     "id": "a30",
+     "rota": "principal",
+     "caso": "Torre do relógio reconstruído",
+     "kind": "number",
+     "titulo": "Encontre a última parte",
+     "comando": "Calcule quanto sobra de 100 minutos após 50 de leitura e 25 de prática.",
+     "antes": {
+      "title": "Encontre a última parte",
+      "command": "Calcule quanto sobra de 100 minutos após 50 de leitura e 25 de prática."
+     },
+     "estado": "aprovado_automatico",
+     "bloqueios": [],
+     "avisos": []
+    },
+    {
+     "id": "a31",
+     "rota": "principal",
+     "caso": "Torre do relógio reconstruído",
+     "kind": "order",
+     "titulo": "Reconstrua a explicação",
+     "comando": "Monte uma explicação em uma ordem que outra pessoa consiga acompanhar.",
+     "antes": {
+      "title": "Reconstrua a explicação",
+      "command": "Monte uma explicação em uma ordem que outra pessoa consiga acompanhar."
+     },
+     "estado": "aprovado_automatico",
+     "bloqueios": [],
+     "avisos": []
+    },
+    {
+     "id": "a32",
+     "rota": "principal",
+     "caso": "Torre do relógio reconstruído",
+     "kind": "choose",
+     "titulo": "A pergunta que evita o erro",
+     "comando": "Qual pergunta você deve fazer antes de dizer quantos minutos vale uma fração?",
+     "antes": {
+      "title": "A pergunta que evita o erro",
+      "command": "Qual pergunta você deve fazer antes de dizer quantos minutos vale uma fração?"
+     },
+     "estado": "aprovado_automatico",
+     "bloqueios": [],
+     "avisos": []
+    }
+   ],
+   "aventura_sha256": "3533085154ab347b8dbda2eccec372f6f4fac109a5e5f2b625f64f2a5d466d4c",
+   "runtime_sha256": "94940b64b941e808280781bb10b3701ba9a9ee088fbf126b093ebede3c73a4f6"
+  }
+ },
+ "total": {
+  "atividades": 32,
+  "bloqueado": 0,
+  "revisao_humana": 0,
+  "aprovado_automatico": 32
+ }
+}

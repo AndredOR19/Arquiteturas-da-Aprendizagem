@@ -2439,6 +2439,48 @@
           "Apoio à leitura"
         ]
       }
+    },
+    {
+      "tipo": "html",
+      "origem": "aulas/academia-dos-caminhos",
+      "destino": "aulas/academia-dos-caminhos",
+      "titulo": "Academia dos Caminhos",
+      "motor": "biblioteca-aventuras-v1",
+      "interface_autonoma": true,
+      "portal": {
+        "ano_letivo": null,
+        "categoria": "aula",
+        "componentes": [
+          "Estudos Orientados"
+        ],
+        "series": [
+          "7º ano · EF"
+        ],
+        "turmas": [],
+        "escola": "ETE Bernardina Rodrigues Padilha",
+        "escola_curta": "Bernardina",
+        "palavras_chave": [
+          "frações",
+          "tempo de estudo",
+          "aventura",
+          "pistas"
+        ],
+        "descricao": "Identificar dados, repartir o tempo em partes iguais, calcular metade e um quarto, conferir e explicar em uma aventura de oito salas.",
+        "titulo_exibicao": "Academia dos Caminhos",
+        "metadados_fonte": "Retomada da referência canônica da 172; BNCC EF07MA12. Plano específico não localizado. WebGL ainda sem homologação em aparelho físico; modo leve e 32 atividades conferidos no navegador.",
+        "registro_escola_rs": {
+          "titulo": "Academia dos Caminhos · Estudos Orientados · 7º ano",
+          "resumo": "Estudos Orientados · 7º ano. Organização da resolução de problemas com frações de duração: identificar pergunta e dados, representar partes iguais, calcular metade e um quarto, encontrar o restante e conferir total e proporções. Exploração com pistas, montagem e aplicação em novo contexto. Habilidade interdisciplinar: EF07MA12 — Resolver e elaborar problemas que envolvam as operações com números racionais. Fonte: BNCC, Matemática, Ensino Fundamental. Turma 172 · planejamento para 02/12/2026; aplicação a confirmar.",
+          "habilidades": [
+            "EF07MA12 — Resolver e elaborar problemas que envolvam as operações com números racionais. Fonte: BNCC/MEC, Matemática."
+          ]
+        },
+        "rotas": [
+          "Aventura com 32 atividades",
+          "Exemplos e relações do acervo",
+          "Imagens, palavras e áudio: 96 associações e fase 2 opcional"
+        ]
+      }
     }
   ]
 }

@@ -94,6 +94,8 @@ def main():
             for w in i['avisos']:
                 regras.setdefault('aviso:' + w['regra'], 0); regras['aviso:' + w['regra']] += 1
         relatorio['aulas'][ex['aula']] = {'titulo': ex['titulo'], 'revisao': ex['revisao'], 'conteudo_sha256': ex['conteudo_sha256'], 'clareza_sha256': ex['clareza_sha256'], 'abertura': ex['abertura'], 'atividades': len(itens), 'bloqueios': sum(len(i['bloqueios']) for i in itens), 'avisos': sum(len(i['avisos']) for i in itens), **contagem, 'regras': dict(sorted(regras.items())), 'itens': itens}
+        if ex.get('kind') == 'adventure':
+            relatorio['aulas'][ex['aula']].update(aventura_sha256=ex['aventura_sha256'], runtime_sha256=ex['runtime_sha256'])
         total['atividades'] += len(itens)
         for k in contagem: total[k] += contagem[k]
         linhas.append(f"{ex['aula']}: {len(itens)} atividades · bloqueadas {contagem['bloqueado']} · revisão humana {contagem['revisao_humana']} · aprovadas automaticamente {contagem['aprovado_automatico']}")

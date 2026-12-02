@@ -8,7 +8,13 @@ function load(dir){const w={};const ctx=vm.createContext({window:w,document:{get
  vm.runInContext(fs.readFileSync(path.join(dir,'assets/conteudo.js'),'utf8'),ctx);
  const clareza=path.join(dir,'assets/clareza.js');if(fs.existsSync(clareza))vm.runInContext(fs.readFileSync(clareza,'utf8'),ctx);
  return {C:w.AULA_GEICONTEUDO,clareza:fs.existsSync(clareza)?sha(clareza):null};}
-function extract(dir){const {C,clareza}=load(dir);const P=C.plain||null;const out={aula:C.id,titulo:C.title,kind:C.kind,revisao:C.didacticRevision||null,conteudo_sha256:sha(path.join(dir,'assets/conteudo.js')),clareza_sha256:clareza,abertura:P?P.inicio:C.objective,casos:C.cases.map(c=>c.title),itens:[]};
+function extract(dir){
+ const adventure=path.join(dir,'aventura.json');
+ if(fs.existsSync(adventure)){
+  const d=JSON.parse(fs.readFileSync(adventure,'utf8'));
+  return {aula:d.id,titulo:d.title,kind:'adventure',revisao:d.version,conteudo_sha256:null,clareza_sha256:null,aventura_sha256:sha(adventure),runtime_sha256:sha(path.join(dir,'assets/app.js')),abertura:d.rooms[0].situation,casos:d.rooms.map(r=>r.title),itens:d.rooms.flatMap(r=>r.tasks.map(t=>({id:t.id,rota:'principal',caso_titulo:r.title,kind:t.kind,titulo:t.title,comando:t.prompt,original:{title:t.title,command:t.prompt},perguntas:[],opcoes:t.options||[],situacao:r.situation,exemplo:{caso:'Outro caso: '+r.title,texto:r.example,operandos_iguais:false},glossario_mostrado:[],glossario_encontrado:[]})))};
+ }
+ const {C,clareza}=load(dir);const P=C.plain||null;const out={aula:C.id,titulo:C.title,kind:C.kind,revisao:C.didacticRevision||null,conteudo_sha256:sha(path.join(dir,'assets/conteudo.js')),clareza_sha256:clareza,abertura:P?P.inicio:C.objective,casos:C.cases.map(c=>c.title),itens:[]};
  for(const rota of ['principal','exemplos'])for(const t of C.routes[rota]||[]){const d=t.data||{};
   const opcoes=t.kind==='match'?d.pairs.map(p=>p[1]):t.kind==='order'?d.parts.slice():t.kind==='sort'?[...d.yes,...d.no]:t.kind==='bars'||t.kind==='tally'?d.labels.slice():[];
   const perguntas=t.kind==='match'?d.pairs.map(p=>p[0]):t.kind==='sort'?d.labels.slice():[];
