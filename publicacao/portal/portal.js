@@ -28,7 +28,7 @@ const qrLink=node('a','Link da atividade ↗','card-qr-fallback');
 qrLink.href=x.url;if(x.url.startsWith('https://')){qrLink.target='_blank';qrLink.rel='noopener';}
 qrBox.append(qrImage,qrText,qrLink);
 body.append(bottom);
-if(['aula','demonstracao','piloto'].includes(x.categoria)&&!x.apoio_leitura_url){
+if(['aula','demonstracao','piloto'].includes(x.categoria)&&(!x.apoio_leitura_url||!Array.isArray(x.rotas)||!x.rotas.some(r=>r&&typeof r==='object'&&r.url===x.apoio_leitura_url))){
  const support=node('a','🔊 Aprender com imagens, palavras e áudio','card-literacy-link');
  const page=new URL('../alfabetizacao/index.html',script.src);
  page.searchParams.set('materia',x.componentes.join(' + ')||'Aula');
