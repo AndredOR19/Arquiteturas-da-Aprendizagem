@@ -1,0 +1,142 @@
+{
+  "id": "mensageiros-da-historia",
+  "version": "0.1.0",
+  "title": "Mensageiros da História",
+  "dialogues": [
+    {
+      "id": "convite",
+      "name": "Clara · biblioteca",
+      "lines": [
+        "Estamos montando uma exposição na escola sobre a Independência do Brasil. Falta uma mensagem que ficou na sala do arquivo, lá no alto.",
+        "O arquivo guarda pistas do passado. Você vai subir pelas plataformas, pegar o envelope e levá-lo ao professor André, no pátio.",
+        "Como exemplo: uma legenda de uma fotografia diz o que ela mostra. Nossa mensagem também vai ajudar a explicar a exposição. Não precisamos adivinhar o que está escrito: vamos descobrir juntos."
+      ]
+    },
+    {
+      "id": "lembrar",
+      "name": "Clara · biblioteca",
+      "lines": [
+        "O envelope está na plataforma mais alta do arquivo, à direita. Salte pelas três plataformas e pegue a mensagem.",
+        "Depois leve a mensagem ao professor André, no pátio. Se ficar difícil pular, use Pausa e recursos para pedir ajuda na travessia."
+      ]
+    },
+    {
+      "id": "professor-espera",
+      "name": "Professor André",
+      "lines": [
+        "Clara guardou uma mensagem para nossa exposição. Primeiro busque o envelope no arquivo, à esquerda.",
+        "A informação vai aparecer quando você encontrar o envelope. Depois podemos conversar sobre ela."
+      ]
+    },
+    {
+      "id": "entrega-1822",
+      "name": "Professor André",
+      "lines": [
+        "Você trouxe a mensagem! Ela fala da Independência do Brasil, em 1822: a ruptura política com Portugal.",
+        "Essa mudança fez parte de um processo com disputas e diferentes participantes. Não aconteceu apenas em um gesto ou em um dia.",
+        "Será que toda a vida das pessoas mudou ao mesmo tempo? Helena, no próximo arquivo, guarda outra pista. Vá conversar com ela e traga essa descoberta ao mural."
+      ]
+    },
+    {
+      "id": "professor-retomada",
+      "name": "Professor André",
+      "lines": [
+        "Nossa primeira descoberta é 1822: Independência do Brasil em relação a Portugal.",
+        "Agora procure Helena, à direita. Ela vai mostrar uma permanência importante. Você pode voltar aqui para ouvir de novo."
+      ]
+    },
+    {
+      "id": "helena-espera",
+      "name": "Helena · arquivo",
+      "lines": [
+        "Tenho uma pista para completar a exposição. Leve primeiro a mensagem de 1822 ao professor André, no pátio.",
+        "Depois volte: vamos comparar o que mudou e o que permaneceu."
+      ]
+    },
+    {
+      "id": "pista-1888",
+      "name": "Helena · arquivo",
+      "lines": [
+        "A Independência de 1822 não acabou com a escravidão. Muitas pessoas continuaram escravizadas no Brasil.",
+        "Depois de muita resistência, mobilização e leis anteriores, a abolição legal da escravidão aconteceu em 1888, com a Lei Áurea.",
+        "São mudanças diferentes: 1822 marca a Independência; 1888, a abolição legal da escravidão. Leve este cartão ao mural, à direita."
+      ]
+    },
+    {
+      "id": "helena-retomada",
+      "name": "Helena · arquivo",
+      "lines": [
+        "O cartão diz 1888: abolição legal da escravidão no Brasil.",
+        "No mural, coloque essa descoberta ao lado de 1822. As duas datas ajudam a perceber que a Independência não resolveu todas as desigualdades."
+      ]
+    },
+    {
+      "id": "mural-entrega",
+      "name": "Exposição da escola",
+      "lines": [
+        "Mensagem e cartão entregues! A exposição agora mostra duas datas diferentes.",
+        "1822: Independência política do Brasil. 1888: abolição legal da escravidão. Você descobriu que uma mudança pode acontecer enquanto outras condições permanecem.",
+        "Este é o fim da primeira parte. Se quiser, toque novamente no mural para uma retomada bem simples do que encontramos."
+      ]
+    },
+    {
+      "id": "mural-espera",
+      "name": "Exposição da escola",
+      "lines": [
+        "Nosso mural ainda precisa das duas descobertas. Procure Clara, leve a mensagem ao professor e depois visite Helena.",
+        "Nenhuma pergunta bloqueia o caminho. Sua missão é encontrar, conversar e entregar."
+      ]
+    },
+    {
+      "id": "envelope",
+      "name": "Mensagem encontrada",
+      "lines": [
+        "Você encontrou o envelope! Dentro há uma pista: 1822 — Independência do Brasil.",
+        "Essa data se refere à ruptura política com Portugal. O resumo não diz que todos os problemas sociais terminaram.",
+        "Guarde a mensagem na mochila e leve-a ao professor André, à direita. A próxima conversa vai ampliar essa descoberta."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual data apareceu na mensagem da Independência?",
+      "options": [
+        "1822",
+        "1888"
+      ],
+      "answer": 0,
+      "feedback": "Isso: a mensagem de 1822 falava da Independência.",
+      "hint": "Lembre da mensagem que você levou ao professor: 1822."
+    },
+    {
+      "prompt": "A Independência acabou com a escravidão?",
+      "options": [
+        "Não. A escravidão continuou.",
+        "Sim. Terminou naquele momento."
+      ],
+      "answer": 0,
+      "feedback": "Isso. Helena explicou que a escravidão continuou depois de 1822.",
+      "hint": "Helena mostrou duas datas diferentes: 1822 e 1888."
+    },
+    {
+      "prompt": "O cartão de 1888 se refere a qual mudança?",
+      "options": [
+        "A abolição legal da escravidão.",
+        "A Independência do Brasil."
+      ],
+      "answer": 0,
+      "feedback": "Isso: você levou ao mural o cartão da abolição legal.",
+      "hint": "Relembre o cartão de Helena: 1888, abolição legal da escravidão."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Câmara dos Deputados — O movimento da Independência",
+      "url": "https://www2.camara.leg.br/a-camara/documentos-e-pesquisa/arquivo/acervo-por-tipo/sites-tematicos/200-anos-da-assembleia-constituinte/2022"
+    },
+    {
+      "title": "Câmara dos Deputados — íntegra da Lei Áurea, 13/05/1888",
+      "url": "https://www.camara.leg.br/noticias/64000-noticia"
+    }
+  ]
+}

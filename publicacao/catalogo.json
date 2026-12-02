@@ -2481,6 +2481,50 @@
           "Imagens, palavras e áudio: 96 associações e fase 2 opcional"
         ]
       }
+    },
+    {
+      "tipo": "html",
+      "origem": "laboratorios/mensageiros-da-historia",
+      "destino": "laboratorios/mensageiros-da-historia",
+      "titulo": "Mensageiros da História — primeiro trecho jogável",
+      "interface_autonoma": true,
+      "motor": "biblioteca-plataforma-v0.1",
+      "portal": {
+        "ano_letivo": null,
+        "categoria": "piloto",
+        "componentes": [
+          "História"
+        ],
+        "series": [
+          "Ensino Fundamental · demonstração"
+        ],
+        "turmas": [],
+        "escola": "ETE Bernardina Rodrigues Padilha",
+        "escola_curta": "Bernardina",
+        "palavras_chave": [
+          "jogável",
+          "plataformas",
+          "missões",
+          "Independência",
+          "1822",
+          "1888"
+        ],
+        "descricao": "Primeiro trecho para discutir a mecânica: saltar plataformas, buscar e entregar mensagens, descobrir informações em diálogos com áudio opcional e montar uma exposição. Três perguntas fáceis somente no final.",
+        "titulo_exibicao": "Mensageiros da História — demonstração jogável",
+        "metadados_fonte": "Protótipo para revisão, sem turma/data de aplicação. História em cenário escolar fictício; resumos didáticos com fontes da Câmara. Não é aula integral nem material homologado em aparelhos físicos.",
+        "registro_escola_rs": {
+          "titulo": "Demonstração técnica — Mensageiros da História",
+          "resumo": "Piloto para discussão de personagens e jogabilidade; não registra aula aplicada. Explora Independência em 1822 e permanência da escravidão, cuja abolição legal ocorreu em 1888. Enquadramento curricular e plano diário da aula integral dependem da turma a selecionar.",
+          "habilidades": [
+            "Demonstração sem código curricular atribuído; selecionar e verificar habilidade ao transformar em aula de turma."
+          ]
+        },
+        "rotas": [
+          "Trecho de plataforma",
+          "Travessia assistida",
+          "Roteiro textual sem JavaScript"
+        ]
+      }
     }
   ]
 }
