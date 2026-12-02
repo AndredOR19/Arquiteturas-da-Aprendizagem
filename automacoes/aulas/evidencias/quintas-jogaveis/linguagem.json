@@ -9,17 +9,25 @@
       "conteudo_sha256": null,
       "clareza_sha256": null,
       "plataforma_arquivos": {
-        "conteudo.json": "005188f32cc5d68f2c727d8f6d2071a0c22fe85f8eb45676d405302effa1c3ab",
-        "index.html": "88d8a949e3e2ec22f3e215b5c36f6662eba10b87e3ed7bc0e75d2d064a40aeaf",
-        "assets/game.js": "3dbfafbc14d7e158c131a2cdd694d3fd9174cc194b3480ad70926719feba36b9",
+        "conteudo.json": "af1b5784efd2107b516e59a157bdb458e6f3cbeab8fbfa6e6dbcee21c4ae7f22",
+        "index.html": "86dc3888416f67332e4fbc511295ca7e9820ce2e7cff3d8f0137b441badf6a69",
+        "assets/style.css": "7a92c0f271b408db03f5339d3c33973897d14e446417971fbcb2765fa9efa3e7",
+        "assets/cenario-v2.webp": "c1e8ccd3bf9044c4ec2245a447cf6e12b485bef6a9e29fca70fac18f001ca32d",
+        "assets/personagens-v2.webp": "2c9e3197806b4edcc9cac191a28b0b676161add2f35a5f1b0147788af52f45a3",
+        "assets/game.js": "1e23c842ba77d1f19d00c4e5c57f8da2dec4cc2a668a879c5c0fb7170d02c767",
+        "apoio/apoio.css": "40feb49744c0cd3587b84aff31fe3f1f40a36dcf028b37633797887fc8fc86fd",
         "apoio/banco.json": "8854b805cc80f65f79e5810615b42da5558c25edfaf65226848da61e67512bf1",
         "apoio/apoio.js": "9be8a37d7d27b1b3ad86cbe44f25c5fe88ef353e13e93f3b575999840f1491dd",
         "apoio/index.html": "01ed6ad15abff1766fe434293ef7a617c4dec41d2c9b1a0fdce2cdaee68cb4a2",
-        "exemplos/conteudo.json": "c4f1f0d754472ebd21de48dc848cd4b5d74d730abfb57619e3fd72a6ebb8fdd3",
-        "exemplos/index.html": "22bf286d0005441ac2e6609381091a4faa2ddc809014e434bd790f5aede951cf",
-        "exemplos/assets/game.js": "5117ab079518abfb94da5670f4b9fa62467f93facfb7b3e4f98c44492ce3680e"
+        "exemplos/conteudo.json": "0aa228274478b8d292dc985d42a5708357450d1f52c0dfbb510dc72b27065731",
+        "exemplos/index.html": "0b7073aed5e846545bb028cf0a7521c517651ad795494106fcedd8ea971ff16d",
+        "exemplos/assets/style.css": "7a92c0f271b408db03f5339d3c33973897d14e446417971fbcb2765fa9efa3e7",
+        "exemplos/assets/cenario-v2.webp": "c1e8ccd3bf9044c4ec2245a447cf6e12b485bef6a9e29fca70fac18f001ca32d",
+        "exemplos/assets/personagens-v2.webp": "2c9e3197806b4edcc9cac191a28b0b676161add2f35a5f1b0147788af52f45a3",
+        "exemplos/assets/game.js": "9bdc64c6a864ec4d22784d685c069e52db15a5c1dd3185da6b1868a6987a7c75"
       },
-      "revisao_humana": "Relações e exemplos revistos na autoria; compreensão em sala e aparelho físico pendentes."
+      "revisao_humana": "Relações e exemplos revistos na autoria; compreensão em sala e aparelho físico pendentes.",
+      "revisao_visual": "Fundos por tema e sprite sheet gerados; missões, versões, bancos e chave de progresso comparados ao estado anterior."
     },
     "expedicao-do-tempo": {
       "bloqueado": 0,
@@ -28,17 +36,25 @@
       "conteudo_sha256": null,
       "clareza_sha256": null,
       "plataforma_arquivos": {
-        "conteudo.json": "9b011352db218daa56d68426faff368ddc2f65f311157da09af45a86f06251cd",
-        "index.html": "315d42d6c07f3d57ef5acd6c5d23ae1b40f1434d217419b7daba3f5d794b664b",
-        "assets/game.js": "3dbfafbc14d7e158c131a2cdd694d3fd9174cc194b3480ad70926719feba36b9",
+        "conteudo.json": "2fc29b172a85031a2bbf7da57b3a58fb0f8999a7257d36cbd8ff714303dbda19",
+        "index.html": "bf6d90b1dc3113522775ede13414ba4d66b07132f91388fbef647a94f75e3d95",
+        "assets/style.css": "7a92c0f271b408db03f5339d3c33973897d14e446417971fbcb2765fa9efa3e7",
+        "assets/cenario-v2.webp": "ff01ecd6674c0fa3a7063d3cb0b3da7930fe5a31d47a924c9fde4e54c1f87d7d",
+        "assets/personagens-v2.webp": "2c9e3197806b4edcc9cac191a28b0b676161add2f35a5f1b0147788af52f45a3",
+        "assets/game.js": "1e23c842ba77d1f19d00c4e5c57f8da2dec4cc2a668a879c5c0fb7170d02c767",
+        "apoio/apoio.css": "e683c3568d6c67b46ebfe461caf4bacc5cc541245a05411e697b4b31f8b933b6",
         "apoio/banco.json": "b89032319e32db3e94bd1662d00459db9a069497c20309bf28d813a59c7061ed",
         "apoio/apoio.js": "9be8a37d7d27b1b3ad86cbe44f25c5fe88ef353e13e93f3b575999840f1491dd",
         "apoio/index.html": "500083c1fe750e04c6dc755d3963921cf850112bf32b68a26631a9c3f217853b",
-        "exemplos/conteudo.json": "1e815e29b95c30c53dd3f35f36f4735ccd9f7d2ead73039f6b09d4d65f659909",
-        "exemplos/index.html": "5ab844dbeda52e67f521b9c4e8f7be52e98b11b4d2d8657f182832629f4df6fc",
-        "exemplos/assets/game.js": "5117ab079518abfb94da5670f4b9fa62467f93facfb7b3e4f98c44492ce3680e"
+        "exemplos/conteudo.json": "f41e7dace563db2b0a858c4213a153df4a7208c61e55a6bc55b6f49492dcc086",
+        "exemplos/index.html": "c2c91dab7c7906f17001019c58addd3ceb75fe8b60b9ccee36b063e3f4be6b28",
+        "exemplos/assets/style.css": "7a92c0f271b408db03f5339d3c33973897d14e446417971fbcb2765fa9efa3e7",
+        "exemplos/assets/cenario-v2.webp": "ff01ecd6674c0fa3a7063d3cb0b3da7930fe5a31d47a924c9fde4e54c1f87d7d",
+        "exemplos/assets/personagens-v2.webp": "2c9e3197806b4edcc9cac191a28b0b676161add2f35a5f1b0147788af52f45a3",
+        "exemplos/assets/game.js": "9bdc64c6a864ec4d22784d685c069e52db15a5c1dd3185da6b1868a6987a7c75"
       },
-      "revisao_humana": "Relações e exemplos revistos na autoria; compreensão em sala e aparelho físico pendentes."
+      "revisao_humana": "Relações e exemplos revistos na autoria; compreensão em sala e aparelho físico pendentes.",
+      "revisao_visual": "Fundos por tema e sprite sheet gerados; missões, versões, bancos e chave de progresso comparados ao estado anterior."
     },
     "observatorio-das-sombras": {
       "bloqueado": 0,
@@ -47,17 +63,25 @@
       "conteudo_sha256": null,
       "clareza_sha256": null,
       "plataforma_arquivos": {
-        "conteudo.json": "cf6047da61bc489a68c121c81eadeab6b812ed87cb3c2ee1d0492044be7bb9d2",
-        "index.html": "3355ed60428fd2744b294a459ba6c5379c440129ced9a223c06788bfef1d0322",
-        "assets/game.js": "3dbfafbc14d7e158c131a2cdd694d3fd9174cc194b3480ad70926719feba36b9",
+        "conteudo.json": "753fa4fe48c4c897039696b2b39d39995dd2154f43f92cdc8a2966baf2ffc567",
+        "index.html": "bb1ce64ec3ecde25d90125ef451e7f4a706ba75fde507e304f12fdc456fd76fb",
+        "assets/style.css": "7a92c0f271b408db03f5339d3c33973897d14e446417971fbcb2765fa9efa3e7",
+        "assets/cenario-v2.webp": "39c22c455b600827fec0b6d0ce68ddb6eb146994a4b86c28d673732cbdb6065f",
+        "assets/personagens-v2.webp": "2c9e3197806b4edcc9cac191a28b0b676161add2f35a5f1b0147788af52f45a3",
+        "assets/game.js": "1e23c842ba77d1f19d00c4e5c57f8da2dec4cc2a668a879c5c0fb7170d02c767",
+        "apoio/apoio.css": "e5e13dcc94f52a103384d20c8f7b8e67b9075d55e89863f37cf0d5ef54ff94a2",
         "apoio/banco.json": "e462994e4f46d322716a2988ca51c5cbfb9e9b958c945e96c4f9b44bb7719422",
         "apoio/apoio.js": "9be8a37d7d27b1b3ad86cbe44f25c5fe88ef353e13e93f3b575999840f1491dd",
         "apoio/index.html": "a4a6f36b3bb7270892266db331ba9e936d83a411ca6e19829cfe33454773ca6a",
-        "exemplos/conteudo.json": "a012ed587f6a7bd7ab3052e36e22c8b301a13036becef1bf8e728b44680c697f",
-        "exemplos/index.html": "cda320f7c035e623dad440c8f606f0084dff9427f3137a6bad0438178ad1956a",
-        "exemplos/assets/game.js": "5117ab079518abfb94da5670f4b9fa62467f93facfb7b3e4f98c44492ce3680e"
+        "exemplos/conteudo.json": "ecaccf14f6a9bf4f197ad119561eb70a69f9f2058c2bf1c445eb63a6f0094e2b",
+        "exemplos/index.html": "514904ced8e60f9c0c8f2ef8c2c9330b39e89ec2167cacfc16563bee05338f0a",
+        "exemplos/assets/style.css": "7a92c0f271b408db03f5339d3c33973897d14e446417971fbcb2765fa9efa3e7",
+        "exemplos/assets/cenario-v2.webp": "39c22c455b600827fec0b6d0ce68ddb6eb146994a4b86c28d673732cbdb6065f",
+        "exemplos/assets/personagens-v2.webp": "2c9e3197806b4edcc9cac191a28b0b676161add2f35a5f1b0147788af52f45a3",
+        "exemplos/assets/game.js": "9bdc64c6a864ec4d22784d685c069e52db15a5c1dd3185da6b1868a6987a7c75"
       },
-      "revisao_humana": "Relações e exemplos revistos na autoria; compreensão em sala e aparelho físico pendentes."
+      "revisao_humana": "Relações e exemplos revistos na autoria; compreensão em sala e aparelho físico pendentes.",
+      "revisao_visual": "Fundos por tema e sprite sheet gerados; missões, versões, bancos e chave de progresso comparados ao estado anterior."
     },
     "oficina-do-calor": {
       "bloqueado": 0,
@@ -66,17 +90,25 @@
       "conteudo_sha256": null,
       "clareza_sha256": null,
       "plataforma_arquivos": {
-        "conteudo.json": "7a25e53172e4a1cb02fb44f50c233fd13a58ffc0f2ad3f0ff91d558f5d4dc29c",
-        "index.html": "b8395137c61c5e924ee0bcd9bb6557361bf61923d93f153056000d06046a34fc",
-        "assets/game.js": "3dbfafbc14d7e158c131a2cdd694d3fd9174cc194b3480ad70926719feba36b9",
+        "conteudo.json": "68c622bb5cdc93da6255bb951710da699bc797587a6a99dac6cf397a268d9ceb",
+        "index.html": "92a7b58ffb92f0cb760ebcc2ae2d613976640f9beb9c69dc8702a8691dadfefa",
+        "assets/style.css": "7a92c0f271b408db03f5339d3c33973897d14e446417971fbcb2765fa9efa3e7",
+        "assets/cenario-v2.webp": "a73c898890e78140305728681d3f00ed6a9c97ca28a88e891b7a30febf9d1566",
+        "assets/personagens-v2.webp": "2c9e3197806b4edcc9cac191a28b0b676161add2f35a5f1b0147788af52f45a3",
+        "assets/game.js": "1e23c842ba77d1f19d00c4e5c57f8da2dec4cc2a668a879c5c0fb7170d02c767",
+        "apoio/apoio.css": "45cc460f0916b23c8f875a104c95ed6d68c87e3e96175408beeb6adb499fa23d",
         "apoio/banco.json": "0bb3fd56cbbd93dfa6ace2f967541914ad168ffd20263fc7fee7cd1276f74dd2",
         "apoio/apoio.js": "9be8a37d7d27b1b3ad86cbe44f25c5fe88ef353e13e93f3b575999840f1491dd",
         "apoio/index.html": "ae1807eb8667639e20523b6d2571683b88b0a37fd42004fe0e5f509eb51a0459",
-        "exemplos/conteudo.json": "bbc9c0d348c08065468f9a8f38f8226d237f2433e9e66031618d80fce6143050",
-        "exemplos/index.html": "c35c8f5b1544da3c435c045a82684623b635a913cbcbfe23268fb01dde883786",
-        "exemplos/assets/game.js": "5117ab079518abfb94da5670f4b9fa62467f93facfb7b3e4f98c44492ce3680e"
+        "exemplos/conteudo.json": "aa61641ebd94d47bdc3a95db7b2dc8a566a4473d1e56dfa8d843cab0c6cb3408",
+        "exemplos/index.html": "1f963381664e242fd5495915e6e5c27ec56524e4bfde5176b1a1ccffbb74e409",
+        "exemplos/assets/style.css": "7a92c0f271b408db03f5339d3c33973897d14e446417971fbcb2765fa9efa3e7",
+        "exemplos/assets/cenario-v2.webp": "a73c898890e78140305728681d3f00ed6a9c97ca28a88e891b7a30febf9d1566",
+        "exemplos/assets/personagens-v2.webp": "2c9e3197806b4edcc9cac191a28b0b676161add2f35a5f1b0147788af52f45a3",
+        "exemplos/assets/game.js": "9bdc64c6a864ec4d22784d685c069e52db15a5c1dd3185da6b1868a6987a7c75"
       },
-      "revisao_humana": "Relações e exemplos revistos na autoria; compreensão em sala e aparelho físico pendentes."
+      "revisao_humana": "Relações e exemplos revistos na autoria; compreensão em sala e aparelho físico pendentes.",
+      "revisao_visual": "Fundos por tema e sprite sheet gerados; missões, versões, bancos e chave de progresso comparados ao estado anterior."
     }
   }
 }

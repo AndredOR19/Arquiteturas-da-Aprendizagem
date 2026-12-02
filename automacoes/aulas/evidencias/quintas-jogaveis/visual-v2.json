@@ -1,0 +1,110 @@
+{
+  "cidade-dos-direitos": {
+    "content_unchanged": true,
+    "version": "1.0.0",
+    "frames": [
+      [
+        0,
+        12,
+        591,
+        861
+      ],
+      [
+        591,
+        13,
+        592,
+        874
+      ],
+      [
+        1183,
+        0,
+        577,
+        887
+      ]
+    ],
+    "background_bytes": 481242,
+    "actors_bytes": 734520,
+    "apoio_banco_sha256": "8854b805cc80f65f79e5810615b42da5558c25edfaf65226848da61e67512bf1"
+  },
+  "expedicao-do-tempo": {
+    "content_unchanged": true,
+    "version": "1.0.0",
+    "frames": [
+      [
+        0,
+        12,
+        591,
+        861
+      ],
+      [
+        591,
+        13,
+        592,
+        874
+      ],
+      [
+        1183,
+        0,
+        577,
+        887
+      ]
+    ],
+    "background_bytes": 441804,
+    "actors_bytes": 734520,
+    "apoio_banco_sha256": "b89032319e32db3e94bd1662d00459db9a069497c20309bf28d813a59c7061ed"
+  },
+  "observatorio-das-sombras": {
+    "content_unchanged": true,
+    "version": "1.0.0",
+    "frames": [
+      [
+        0,
+        12,
+        591,
+        861
+      ],
+      [
+        591,
+        13,
+        592,
+        874
+      ],
+      [
+        1183,
+        0,
+        577,
+        887
+      ]
+    ],
+    "background_bytes": 489240,
+    "actors_bytes": 734520,
+    "apoio_banco_sha256": "e462994e4f46d322716a2988ca51c5cbfb9e9b958c945e96c4f9b44bb7719422"
+  },
+  "oficina-do-calor": {
+    "content_unchanged": true,
+    "version": "1.0.0",
+    "frames": [
+      [
+        0,
+        12,
+        591,
+        861
+      ],
+      [
+        591,
+        13,
+        592,
+        874
+      ],
+      [
+        1183,
+        0,
+        577,
+        887
+      ]
+    ],
+    "background_bytes": 432682,
+    "actors_bytes": 734520,
+    "apoio_banco_sha256": "0bb3fd56cbbd93dfa6ace2f967541914ad168ffd20263fc7fee7cd1276f74dd2"
+  }
+}

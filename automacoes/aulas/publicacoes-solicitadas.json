@@ -245,7 +245,7 @@
     {
       "aula": "cidade-dos-direitos",
       "destino": "aulas/quintas-jogaveis/cidade-dos-direitos",
-      "pacote_sha256": "9e6f33170d2c382e09eb21499cb01b562bbad9a002fb969e8cf12a2c38728239",
+      "pacote_sha256": "1eff37981a7fffbfb280b50417d9e976cf79c378eef0446fef8fe0252cbb12dd",
       "estado": "publicacao_solicitada_com_revisoes_pendentes",
       "solicitacao_usuario": "02/12/2026: Prof. André pediu as quatro aulas de quinta 03/12 jogáveis, confirmou turmas e publicação integra o padrão autorizado.",
       "linguagem_relatorio": "automacoes/aulas/evidencias/quintas-jogaveis/linguagem.json",
@@ -260,7 +260,7 @@
     {
       "aula": "expedicao-do-tempo",
       "destino": "aulas/quintas-jogaveis/expedicao-do-tempo",
-      "pacote_sha256": "67a485871a37ebe9d76255764b544fb6a3bafd36c6513664612dc6bceb35bab1",
+      "pacote_sha256": "6d4acbdc4fab225c93d5408532e1734dc0c9f2affdee62dc735d78567f11bc75",
       "estado": "publicacao_solicitada_com_revisoes_pendentes",
       "solicitacao_usuario": "02/12/2026: Prof. André pediu as quatro aulas de quinta 03/12 jogáveis, confirmou turmas e publicação integra o padrão autorizado.",
       "linguagem_relatorio": "automacoes/aulas/evidencias/quintas-jogaveis/linguagem.json",
@@ -275,7 +275,7 @@
     {
       "aula": "observatorio-das-sombras",
       "destino": "aulas/quintas-jogaveis/observatorio-das-sombras",
-      "pacote_sha256": "159c9db06c9c931722e88c0d6e42959f2f4570a0c986bed3561f7eeaf5af83c0",
+      "pacote_sha256": "12d050fd2e718fa16a69dc291d59e89e1da998a9bf1a755fe6e6a612c267ebd0",
       "estado": "publicacao_solicitada_com_revisoes_pendentes",
       "solicitacao_usuario": "02/12/2026: Prof. André pediu as quatro aulas de quinta 03/12 jogáveis, confirmou turmas e publicação integra o padrão autorizado.",
       "linguagem_relatorio": "automacoes/aulas/evidencias/quintas-jogaveis/linguagem.json",
@@ -290,7 +290,7 @@
     {
       "aula": "oficina-do-calor",
       "destino": "aulas/quintas-jogaveis/oficina-do-calor",
-      "pacote_sha256": "17c273965f774db05b294c9a0c3c08654968585e614b099ce68553021e06448b",
+      "pacote_sha256": "e1f7af379b8d77f654faca82fe12cc2c56ad3926a407465f515578c840b4db25",
       "estado": "publicacao_solicitada_com_revisoes_pendentes",
       "solicitacao_usuario": "02/12/2026: Prof. André pediu as quatro aulas de quinta 03/12 jogáveis, confirmou turmas e publicação integra o padrão autorizado.",
       "linguagem_relatorio": "automacoes/aulas/evidencias/quintas-jogaveis/linguagem.json",

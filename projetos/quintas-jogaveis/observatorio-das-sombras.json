@@ -645,5 +645,30 @@
       "hint": "Reveja a missão da tabela."
     }
   ],
-  "summary": "A sombra depende da luz e do objeto. A rotação explica variações diárias; inclinação do eixo e translação ajudam a explicar variações anuais. Medidas precisam de horário e condições."
+  "summary": "A sombra depende da luz e do objeto. A rotação explica variações diárias; inclinação do eixo e translação ajudam a explicar variações anuais. Medidas precisam de horário e condições.",
+  "visual": {
+    "revision": "visual-2",
+    "background": "assets/cenario-v2.webp",
+    "characters": "assets/personagens-v2.webp",
+    "frames": [
+      [
+        0,
+        12,
+        591,
+        861
+      ],
+      [
+        591,
+        13,
+        592,
+        874
+      ],
+      [
+        1183,
+        0,
+        577,
+        887
+      ]
+    ]
+  }
 }

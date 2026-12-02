@@ -649,5 +649,30 @@
       "hint": "Lembre da biblioteca com apenas escadas."
     }
   ],
-  "summary": "Direitos civis protegem liberdades; políticos se relacionam à participação; sociais se ligam às condições de vida. Cidadania exige enfrentar barreiras e preconceitos."
+  "summary": "Direitos civis protegem liberdades; políticos se relacionam à participação; sociais se ligam às condições de vida. Cidadania exige enfrentar barreiras e preconceitos.",
+  "visual": {
+    "revision": "visual-2",
+    "background": "assets/cenario-v2.webp",
+    "characters": "assets/personagens-v2.webp",
+    "frames": [
+      [
+        0,
+        12,
+        591,
+        861
+      ],
+      [
+        591,
+        13,
+        592,
+        874
+      ],
+      [
+        1183,
+        0,
+        577,
+        887
+      ]
+    ]
+  }
 }

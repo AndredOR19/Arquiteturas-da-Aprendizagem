@@ -4,3 +4,5 @@
 
 
 body{background:linear-gradient(135deg,#b9c7e7,#f2e0c7)}
+/* Cenário ilustrado v2 */
+body{background-image:linear-gradient(#f2f2e9d9,#f2f2e9e8),url(../assets/cenario-v2.webp);background-size:cover;background-attachment:fixed}.calm{background-image:none!important}.night{background-image:linear-gradient(#122d3de8,#122d3def),url(../assets/cenario-v2.webp)}

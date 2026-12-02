@@ -1,0 +1,14 @@
+{
+  "revision": "visual-2",
+  "origin": "Generated with OpenAI image generation on 2026-12-02; original fictional environments and characters.",
+  "purpose": "Decorative backgrounds and character art; not historical photos, scientific measurements, or diagrams.",
+  "characters": "Fictional students and teacher; no likeness of actual students or teacher supplied.",
+  "preserved": "Missions, questions, feedback, support bank, content version and storage key unchanged.",
+  "assets": {
+    "personagens.webp": "2c9e3197806b4edcc9cac191a28b0b676161add2f35a5f1b0147788af52f45a3",
+    "solar.webp": "39c22c455b600827fec0b6d0ce68ddb6eb146994a4b86c28d673732cbdb6065f",
+    "math.webp": "ff01ecd6674c0fa3a7063d3cb0b3da7930fe5a31d47a924c9fde4e54c1f87d7d",
+    "heat.webp": "a73c898890e78140305728681d3f00ed6a9c97ca28a88e891b7a30febf9d1566",
+    "history.webp": "c1e8ccd3bf9044c4ec2245a447cf6e12b485bef6a9e29fca70fac18f001ca32d"
+  }
+}
