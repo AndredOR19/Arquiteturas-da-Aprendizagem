@@ -67,3 +67,7 @@ A revisão didática das turmas 172, 182 e 191 no commit `4cb5f548657e963b00b006
 - Preservar a exploração visual e a arena temática com personagens ilustrados, os 32 percursos principais, a recuperação adaptativa e a conclusão condicionada às atividades exigidas. Conferir o fluxo no material que chega ao estudante.
 
 Somente um upgrade explicitamente aprovado pelo Prof. André pode substituir esta referência. Propostas e pilotos ficam separados até aprovação. Ao aprovar um upgrade, registrar neste ponto o novo commit e as diferenças em relação à versão anterior.
+
+
+## Aula jogável — pedido expresso de 02/12/2026
+Consultar [protocolo 3.10.0](prompts/ADENDO_AULA_JOGAVEL_3_10_0.md) em futuros pedidos “aula jogável”. O próprio jogo é a âncora cognitiva: diálogos curtos com ouvir opcional, missões jogáveis, saltos/plataformas, mensagens e objetos entre personagens/salas; descobertas reveladas durante as ações. Perguntas muito fáceis somente ao final. Preservar apoio associativo e acessibilidade motora; nenhum teste físico altera nota de História. O motor de caminhada anterior não implementa por si só plataforma: implementar/testar adaptador central. Registro documental não é implantação nem memória automática fora de consultas ao repositório.

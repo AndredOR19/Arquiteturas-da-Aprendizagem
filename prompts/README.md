@@ -38,3 +38,7 @@ Para novas explorações EIE e revisões solicitadas, ler [consulta obrigatória
 
 ## Adendo obrigatório 3.9.7 — Registro para Escola RS
 Aplicar [o adendo de registro para o Escola RS](ADENDO_REGISTRO_ESCOLA_RS_3_9_7.md) junto à seção 15.1 do Prompt Mestre em toda aula nova ou revisada. A entrega exige registro copiável e códigos oficiais das habilidades verificadas no acervo e na aula.
+
+
+## Aula jogável — 3.10.0
+Pedidos com essa expressão seguem [o protocolo de missões no próprio jogo](ADENDO_AULA_JOGAVEL_3_10_0.md). É uma modalidade solicitada pelo professor, com perguntas simples no final, não substituição automática de todas as aulas pelos jogos.
