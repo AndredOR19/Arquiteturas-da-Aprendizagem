@@ -2532,12 +2532,39 @@
       "destino": "aulas/quintas-jogaveis/cidade-dos-direitos",
       "titulo": "Cidade dos Direitos",
       "portal": {
-        "serie": "9º ano",
-        "componente": "História",
-        "tema": "Cidade dos Direitos",
+        "ano_letivo": null,
+        "categoria": "aula",
+        "componentes": [
+          "História"
+        ],
+        "series": [
+          "9º ano · EF"
+        ],
+        "turmas": [],
+        "escola": "ETE Bernardina Rodrigues Padilha",
+        "escola_curta": "Bernardina",
+        "palavras_chave": [
+          "aula jogável",
+          "missões",
+          "Cidade dos Direitos"
+        ],
+        "descricao": "Explore o arquivo, encontre mensagens e ajude personagens a montar uma cidade com direitos e participação.",
         "titulo_exibicao": "Cidade dos Direitos",
-        "metadados_fonte": "Continuidade temática do plano de História da 192 para 30/11–04/12: cidadania e Brasil contemporâneo. Códigos corrigidos pela BNCC oficial: EF09HI23; o plano recebido traz associações diferentes. Cenário ficcional, resumos didáticos da Constituição. Publicação solicitada; homologação física e em sala pendentes."
-      }
+        "registro_escola_rs": {
+          "titulo": "Cidade dos Direitos · História · 9º ano",
+          "resumo": "Identificar direitos civis, políticos e sociais na Constituição de 1988; relacionar situações de acesso, participação e combate ao preconceito à cidadania por meio de missões de exploração, seleção e entrega de evidências. Sistematizar as descobertas em retomada final.",
+          "habilidades": [
+            "EF09HI23 — Identificar direitos civis, políticos e sociais expressos na Constituição de 1988 e relacioná-los à noção de cidadania e ao pacto da sociedade brasileira de combate a diversas formas de preconceito, como o racismo."
+          ]
+        },
+        "rotas": [
+          "32 missões",
+          "96 exemplos e relações",
+          "96 associações +96 frases opcionais"
+        ]
+      },
+      "interface_autonoma": true,
+      "motor": "biblioteca-plataforma-v1"
     },
     {
       "tipo": "html",
@@ -2545,12 +2572,39 @@
       "destino": "aulas/quintas-jogaveis/expedicao-do-tempo",
       "titulo": "Expedição do Tempo",
       "portal": {
-        "serie": "7º ano",
-        "componente": "Estudos Orientados",
-        "tema": "Expedição do Tempo",
+        "ano_letivo": null,
+        "categoria": "aula",
+        "componentes": [
+          "Estudos Orientados"
+        ],
+        "series": [
+          "7º ano · EF"
+        ],
+        "turmas": [],
+        "escola": "ETE Bernardina Rodrigues Padilha",
+        "escola_curta": "Bernardina",
+        "palavras_chave": [
+          "aula jogável",
+          "missões",
+          "Expedição do Tempo"
+        ],
+        "descricao": "Caminhe entre oficinas, monte durações e leve a cada personagem a peça que resolve sua organização de estudo.",
         "titulo_exibicao": "Expedição do Tempo",
-        "metadados_fonte": "Retomada e ampliação da Academia dos Caminhos da 172, produzida para 02/12; aplicação anterior não confirmada. Sem plano específico de Estudos Orientados localizado. EF07MA12 como vínculo interdisciplinar com Matemática. Publicação solicitada; homologação física e em sala pendentes."
-      }
+        "registro_escola_rs": {
+          "titulo": "Expedição do Tempo · Estudos Orientados · 7º ano",
+          "resumo": "Organizar a resolução de problemas com frações de duração: identificar o total, representar partes iguais, calcular metade, quarto e três quartos, somar etapas e conferir o restante. Resolver situações novas com apoio gradual e registrar estratégias.",
+          "habilidades": [
+            "EF07MA12 — Resolver e elaborar problemas que envolvam as operações com números racionais."
+          ]
+        },
+        "rotas": [
+          "32 missões",
+          "96 exemplos e relações",
+          "96 associações +96 frases opcionais"
+        ]
+      },
+      "interface_autonoma": true,
+      "motor": "biblioteca-plataforma-v1"
     },
     {
       "tipo": "html",
@@ -2558,12 +2612,39 @@
       "destino": "aulas/quintas-jogaveis/observatorio-das-sombras",
       "titulo": "Observatório das Sombras",
       "portal": {
-        "serie": "6º ano",
-        "componente": "Práticas Experimentais",
-        "tema": "Observatório das Sombras",
+        "ano_letivo": null,
+        "categoria": "aula",
+        "componentes": [
+          "Práticas Experimentais"
+        ],
+        "series": [
+          "6º ano · EF"
+        ],
+        "turmas": [],
+        "escola": "ETE Bernardina Rodrigues Padilha",
+        "escola_curta": "Bernardina",
+        "palavras_chave": [
+          "aula jogável",
+          "missões",
+          "Observatório das Sombras"
+        ],
+        "descricao": "Explore um observatório escolar, recolha instrumentos e reconstrua as descobertas de um gnômon.",
         "titulo_exibicao": "Observatório das Sombras",
-        "metadados_fonte": "Tema previsto no planejamento da turma 162 para 03/12. Dados numéricos são simulações didáticas, não medições realizadas em Vacaria. Nunca observar o Sol diretamente. Publicação solicitada; homologação física e em sala pendentes."
-      }
+        "registro_escola_rs": {
+          "titulo": "Observatório das Sombras · Práticas Experimentais · 6º ano",
+          "resumo": "Observar e comparar sombras em um gnômon; registrar horário, posição e comprimento; relacionar variações diárias à rotação da Terra e variações anuais à translação e à inclinação do eixo. Utilizar modelos e dados simulados, diferenciando observação e explicação.",
+          "habilidades": [
+            "EF06CI14 — Inferir que as mudanças na sombra de uma vara (gnômon) ao longo do dia em diferentes períodos do ano são uma evidência dos movimentos relativos entre a Terra e o Sol, que podem ser explicados por meio dos movimentos de rotação e translação da Terra e da inclinação de seu eixo de rotação em relação ao plano de sua órbita em torno do Sol."
+          ]
+        },
+        "rotas": [
+          "32 missões",
+          "96 exemplos e relações",
+          "96 associações +96 frases opcionais"
+        ]
+      },
+      "interface_autonoma": true,
+      "motor": "biblioteca-plataforma-v1"
     },
     {
       "tipo": "html",
@@ -2571,18 +2652,68 @@
       "destino": "aulas/quintas-jogaveis/oficina-do-calor",
       "titulo": "Oficina do Calor",
       "portal": {
-        "serie": "7º ano",
-        "componente": "Práticas Experimentais",
-        "tema": "Oficina do Calor",
+        "ano_letivo": null,
+        "categoria": "aula",
+        "componentes": [
+          "Práticas Experimentais"
+        ],
+        "series": [
+          "7º ano · EF"
+        ],
+        "turmas": [],
+        "escola": "ETE Bernardina Rodrigues Padilha",
+        "escola_curta": "Bernardina",
+        "palavras_chave": [
+          "aula jogável",
+          "missões",
+          "Oficina do Calor"
+        ],
+        "descricao": "Ajude a equipe a escolher materiais, interpretar modelos e montar soluções para conservar ou transferir energia térmica.",
         "titulo_exibicao": "Oficina do Calor",
-        "metadados_fonte": "Proposta diária para a turma 171: plano específico da regente não localizado. Situações de aquecimento são simulações; não usar fogo, água quente ou eletricidade nesta aventura. Publicação solicitada; homologação física e em sala pendentes."
-      }
+        "registro_escola_rs": {
+          "titulo": "Oficina do Calor · Práticas Experimentais · 7º ano",
+          "resumo": "Investigar condução, convecção e radiação térmica em situações cotidianas e modelos; selecionar materiais condutores e isolantes, interpretar o funcionamento de uma garrafa térmica e planejar comparações com controle de variáveis.",
+          "habilidades": [
+            "EF07CI03 — Utilizar o conhecimento das formas de propagação do calor para justificar a utilização de determinados materiais (condutores e isolantes) na vida cotidiana, explicar o princípio de funcionamento de alguns equipamentos (garrafa térmica, coletor solar etc.) e/ou construir soluções tecnológicas a partir desse conhecimento."
+          ]
+        },
+        "rotas": [
+          "32 missões",
+          "96 exemplos e relações",
+          "96 associações +96 frases opcionais"
+        ]
+      },
+      "interface_autonoma": true,
+      "motor": "biblioteca-plataforma-v1"
     },
     {
       "tipo": "html",
       "origem": "laboratorios/rotas-de-descoberta",
       "destino": "laboratorios/rotas-de-descoberta",
-      "titulo": "Rotas de Descoberta · aulas jogáveis"
+      "titulo": "Rotas de Descoberta · aulas jogáveis",
+      "interface_autonoma": true,
+      "portal": {
+        "ano_letivo": null,
+        "categoria": "aula",
+        "componentes": [
+          "História",
+          "Práticas Experimentais",
+          "Estudos Orientados"
+        ],
+        "series": [
+          "6º ano · EF",
+          "7º ano · EF",
+          "9º ano · EF"
+        ],
+        "turmas": [],
+        "escola": "ETE Bernardina Rodrigues Padilha",
+        "escola_curta": "Bernardina",
+        "palavras_chave": [
+          "jogável",
+          "missões"
+        ],
+        "descricao": "Quatro aventuras com personagens, descobertas e apoio por imagens e palavras."
+      }
     }
   ]
 }

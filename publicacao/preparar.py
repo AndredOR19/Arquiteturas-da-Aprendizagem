@@ -127,7 +127,7 @@ def main():
                 # Exposições e mapas autônomos de laboratorios/ preservam a interface
                 # testada. Não recebem os apoios genéricos de uma aula avaliativa.
                 # O catalog_gate acima continua conferindo todas as aulas existentes.
-                if item.get('interface_autonoma') and (item['origem'].startswith('laboratorios/') or item.get('motor') == 'biblioteca-aventuras-v1'):
+                if item.get('interface_autonoma') and (item['origem'].startswith('laboratorios/') or item.get('motor') in {'biblioteca-aventuras-v1','biblioteca-plataforma-v1'}):
                     continue
                 integrated_gei = 'data-escolher-rotas' in text and 'assets/aula.js' in text
                 if page == dest / 'index.html' and 'data-apoio-local' not in text and not integrated_gei:

@@ -1831,6 +1831,583 @@
       "data_catalogo": "",
       "acesso": "aberto",
       "formato": "AULA DIGITAL"
+    },
+    {
+      "ano_letivo": null,
+      "categoria": "aula",
+      "componentes": [
+        "História"
+      ],
+      "series": [
+        "3ª série"
+      ],
+      "turmas": [],
+      "escola": "ETE Bernardina Rodrigues Padilha",
+      "escola_curta": "Bernardina",
+      "palavras_chave": [
+        "Da Constituição à vida cotidiana: direitos, participação e democracia"
+      ],
+      "id": "aulas/cidadania-direitos-e-participacao-3serie",
+      "titulo": "Direitos em movimento",
+      "descricao": "Distinguir direito escrito, condição de acesso e ação coletiva; explicar uma conquista democrática com uma fonte e reconhecer limites.",
+      "url": "aulas/cidadania-direitos-e-participacao-3serie/",
+      "data_catalogo": "",
+      "acesso": "aberto",
+      "formato": "AULA DIGITAL"
+    },
+    {
+      "ano_letivo": null,
+      "categoria": "aula",
+      "componentes": [
+        "Estudos Orientados"
+      ],
+      "series": [
+        "8º ano"
+      ],
+      "turmas": [],
+      "escola": "ETE Bernardina Rodrigues Padilha",
+      "escola_curta": "Bernardina",
+      "palavras_chave": [
+        "Ler tabelas, comparar informações e explicar uma conclusão"
+      ],
+      "id": "aulas/leitura-tabelas-e-sintese-8ano",
+      "titulo": "O que a tabela mostra?",
+      "descricao": "Ler título, colunas e unidades de uma tabela, fazer comparações e escrever uma conclusão que os dados permitem.",
+      "url": "aulas/leitura-tabelas-e-sintese-8ano/",
+      "data_catalogo": "",
+      "acesso": "aberto",
+      "formato": "AULA DIGITAL"
+    },
+    {
+      "ano_letivo": null,
+      "categoria": "aula",
+      "componentes": [
+        "Eletiva de Base"
+      ],
+      "series": [
+        "9º ano"
+      ],
+      "turmas": [],
+      "escola": "ETE Bernardina Rodrigues Padilha",
+      "escola_curta": "Bernardina",
+      "palavras_chave": [
+        "Heranças africanas no cotidiano: saberes, autoria e cultura viva"
+      ],
+      "id": "aulas/herancas-africanas-cotidiano-9ano",
+      "titulo": "Saberes que seguem vivos",
+      "descricao": "Relacionar uma prática afro-brasileira a pessoas, saberes, transmissão e contexto, evitando tratar África como uma cultura única.",
+      "url": "aulas/herancas-africanas-cotidiano-9ano/",
+      "data_catalogo": "",
+      "acesso": "aberto",
+      "formato": "AULA DIGITAL"
+    },
+    {
+      "ano_letivo": null,
+      "categoria": "aula",
+      "componentes": [
+        "Estudos Orientados"
+      ],
+      "series": [
+        "7º ano"
+      ],
+      "turmas": [],
+      "escola": "ETE Bernardina Rodrigues Padilha",
+      "escola_curta": "Bernardina",
+      "palavras_chave": [
+        "Planejar, resolver e conferir: problemas de tempo e frações"
+      ],
+      "id": "aulas/planejar-resolver-conferir-7ano",
+      "titulo": "Oficina do tempo",
+      "descricao": "Separar pergunta e dados, representar partes de uma duração e conferir se uma resposta é coerente com o total.",
+      "url": "aulas/planejar-resolver-conferir-7ano/",
+      "data_catalogo": "",
+      "acesso": "aberto",
+      "formato": "AULA DIGITAL"
+    },
+    {
+      "ano_letivo": null,
+      "categoria": "aula",
+      "componentes": [
+        "Práticas Experimentais em Ciências e Matemática"
+      ],
+      "series": [
+        "6º ano"
+      ],
+      "turmas": [],
+      "escola": "ETE Bernardina Rodrigues Padilha",
+      "escola_curta": "Bernardina",
+      "palavras_chave": [
+        "Oficina dos quadrados"
+      ],
+      "id": "aulas/potencias-raizes-e-arranjos-6ano",
+      "titulo": "Oficina dos quadrados",
+      "descricao": "Relacionar arranjos, multiplicação, potências e raízes quadradas exatas, explicando e conferindo cada resultado.",
+      "url": "aulas/potencias-raizes-e-arranjos-6ano/",
+      "data_catalogo": "",
+      "acesso": "aberto",
+      "formato": "AULA DIGITAL"
+    },
+    {
+      "ano_letivo": null,
+      "categoria": "aula",
+      "componentes": [
+        "Práticas Experimentais de Matemática"
+      ],
+      "series": [
+        "7º ano"
+      ],
+      "turmas": [],
+      "escola": "ETE Bernardina Rodrigues Padilha",
+      "escola_curta": "Bernardina",
+      "palavras_chave": [
+        "Da pesquisa à conclusão"
+      ],
+      "id": "aulas/pesquisa-do-registro-a-conclusao-7ano",
+      "titulo": "Da pesquisa à conclusão",
+      "descricao": "Planejar uma pesquisa, conferir frequências e gráficos e comunicar uma conclusão limitada ao grupo que respondeu.",
+      "url": "aulas/pesquisa-do-registro-a-conclusao-7ano/",
+      "data_catalogo": "",
+      "acesso": "aberto",
+      "formato": "AULA DIGITAL"
+    },
+    {
+      "ano_letivo": null,
+      "categoria": "aula",
+      "componentes": [
+        "Estudos Orientados"
+      ],
+      "series": [
+        "7º ano"
+      ],
+      "turmas": [],
+      "escola": "ETE Bernardina Rodrigues Padilha",
+      "escola_curta": "Bernardina",
+      "palavras_chave": [
+        "Duas estratégias, uma resposta"
+      ],
+      "id": "aulas/comparar-estrategias-e-revisar-7ano",
+      "titulo": "Duas estratégias, uma resposta",
+      "descricao": "Comparar representações de frações de uma duração, localizar erros e justificar uma solução por dois caminhos.",
+      "url": "aulas/comparar-estrategias-e-revisar-7ano/",
+      "data_catalogo": "",
+      "acesso": "aberto",
+      "formato": "AULA DIGITAL"
+    },
+    {
+      "ano_letivo": null,
+      "categoria": "aula",
+      "componentes": [
+        "Práticas Experimentais em Ciências e Matemática"
+      ],
+      "series": [
+        "6º ano"
+      ],
+      "turmas": [],
+      "escola": "ETE Bernardina Rodrigues Padilha",
+      "escola_curta": "Bernardina",
+      "palavras_chave": [
+        "Expedição: as histórias das rochas"
+      ],
+      "id": "aulas/expedicao-rochas-e-fosseis-6ano",
+      "titulo": "Expedição: as histórias das rochas",
+      "descricao": "Relacionar os três grupos de rochas aos seus processos de formação e explicar por que fósseis são encontrados principalmente em rochas sedimentares.",
+      "url": "aulas/expedicao-rochas-e-fosseis-6ano/",
+      "data_catalogo": "",
+      "acesso": "aberto",
+      "formato": "AULA DIGITAL"
+    },
+    {
+      "ano_letivo": null,
+      "categoria": "apresentacao",
+      "componentes": [
+        "Práticas Experimentais em Ciências e Matemática"
+      ],
+      "series": [
+        "6º ano"
+      ],
+      "turmas": [],
+      "escola": "ETE Bernardina Rodrigues Padilha",
+      "escola_curta": "Bernardina",
+      "palavras_chave": [
+        "Rochas",
+        "Fósseis",
+        "Magmáticas",
+        "Sedimentares",
+        "Metamórficas",
+        "Imersiva"
+      ],
+      "id": "laboratorios/expedicao-rochas-6ano",
+      "titulo": "Expedição pelas rochas · 6º ano",
+      "descricao": "Exploração 2D ilustrada de vulcão, rio, montanha e laboratório, com áudio e acesso aos percursos de rochas e fósseis.",
+      "url": "laboratorios/expedicao-rochas-6ano/",
+      "data_catalogo": "",
+      "acesso": "aberto",
+      "formato": "AULA DIGITAL"
+    },
+    {
+      "ano_letivo": null,
+      "categoria": "aula",
+      "componentes": [
+        "Estudos Orientados"
+      ],
+      "series": [
+        "8º ano · EF"
+      ],
+      "turmas": [],
+      "escola": "Bernardina Rodrigues Padilha",
+      "escola_curta": "Bernardina",
+      "palavras_chave": [
+        "imersiva",
+        "pesquisa",
+        "investigação"
+      ],
+      "id": "aulas/23-11-2026-exploracao-imersiva-182",
+      "titulo": "Agência de Investigação — pistas, dados e decisões",
+      "descricao": "Comparação de fontes e leitura de tabelas de pesquisa. Localização de valores e unidades, comparação de resultados e elaboração de conclusões apoiadas nos dados.",
+      "url": "aulas/23-11-2026-exploracao-imersiva-182/",
+      "data_catalogo": "",
+      "acesso": "aberto",
+      "formato": "AULA DIGITAL",
+      "registro_escola_rs": {
+        "titulo": "Agência de Investigação — pistas, dados e decisões · turma 182 · 23/11/2026",
+        "resumo": "Comparação de fontes e leitura de tabelas de pesquisa. Localização de valores e unidades, comparação de resultados e elaboração de conclusões apoiadas nos dados.",
+        "habilidades": [
+          "Articulação com Matemática (BNCC): leitura e interpretação de tabelas. Código específico do componente pendente de confirmação."
+        ]
+      },
+      "rotas": [
+        "Aula principal",
+        "Aprender de outro jeito",
+        "Apoio à leitura"
+      ]
+    },
+    {
+      "ano_letivo": null,
+      "categoria": "aula",
+      "componentes": [
+        "Práticas Experimentais"
+      ],
+      "series": [
+        "9º ano · EF"
+      ],
+      "turmas": [],
+      "escola": "Bernardina Rodrigues Padilha",
+      "escola_curta": "Bernardina",
+      "palavras_chave": [
+        "imersiva",
+        "pesquisa",
+        "investigação"
+      ],
+      "id": "aulas/23-11-2026-exploracao-imersiva-191",
+      "titulo": "Laboratório do Solo Vivo — o caminho da água",
+      "descricao": "Investigação da erosão: comparação de superfícies com e sem cobertura, controle das condições de uma chuva simulada e interpretação de evidências sobre o deslocamento de sedimentos.",
+      "url": "aulas/23-11-2026-exploracao-imersiva-191/",
+      "data_catalogo": "",
+      "acesso": "aberto",
+      "formato": "AULA DIGITAL",
+      "registro_escola_rs": {
+        "titulo": "Laboratório do Solo Vivo — o caminho da água · turma 191 · 23/11/2026",
+        "resumo": "Investigação da erosão: comparação de superfícies com e sem cobertura, controle das condições de uma chuva simulada e interpretação de evidências sobre o deslocamento de sedimentos.",
+        "habilidades": [
+          "Competência geral 2 da BNCC — investigação e análise crítica. Código específico do componente pendente de confirmação."
+        ]
+      },
+      "rotas": [
+        "Aula principal",
+        "Aprender de outro jeito",
+        "Apoio à leitura"
+      ]
+    },
+    {
+      "ano_letivo": null,
+      "categoria": "aula",
+      "componentes": [
+        "Estudos Orientados"
+      ],
+      "series": [
+        "7º ano · EF"
+      ],
+      "turmas": [],
+      "escola": "Bernardina Rodrigues Padilha",
+      "escola_curta": "Bernardina",
+      "palavras_chave": [
+        "imersiva",
+        "pesquisa",
+        "investigação"
+      ],
+      "id": "aulas/23-11-2026-exploracao-imersiva-172",
+      "titulo": "Detetives do Estudo — decifrar, resolver e explicar",
+      "descricao": "Resolução de problemas com números racionais e frações de duração. Identificação de dados, escolha de operações e conferência das respostas.",
+      "url": "aulas/23-11-2026-exploracao-imersiva-172/",
+      "data_catalogo": "",
+      "acesso": "aberto",
+      "formato": "AULA DIGITAL",
+      "registro_escola_rs": {
+        "titulo": "Detetives do Estudo — decifrar, resolver e explicar · turma 172 · 23/11/2026",
+        "resumo": "Resolução de problemas com números racionais e frações de duração. Identificação de dados, escolha de operações e conferência das respostas.",
+        "habilidades": [
+          "EF07MA12 (Matemática, BNCC) — resolver e elaborar problemas com operações envolvendo números racionais."
+        ]
+      },
+      "rotas": [
+        "Aula principal",
+        "Aprender de outro jeito",
+        "Apoio à leitura"
+      ]
+    },
+    {
+      "ano_letivo": null,
+      "categoria": "aula",
+      "componentes": [
+        "Estudos Orientados"
+      ],
+      "series": [
+        "7º ano · EF"
+      ],
+      "turmas": [],
+      "escola": "ETE Bernardina Rodrigues Padilha",
+      "escola_curta": "Bernardina",
+      "palavras_chave": [
+        "frações",
+        "tempo de estudo",
+        "aventura",
+        "pistas"
+      ],
+      "id": "aulas/academia-dos-caminhos",
+      "titulo": "Academia dos Caminhos",
+      "descricao": "Identificar dados, repartir o tempo em partes iguais, calcular metade e um quarto, conferir e explicar em uma aventura de oito salas.",
+      "url": "aulas/academia-dos-caminhos/",
+      "data_catalogo": "",
+      "acesso": "aberto",
+      "formato": "AULA DIGITAL",
+      "registro_escola_rs": {
+        "titulo": "Academia dos Caminhos · Estudos Orientados · 7º ano",
+        "resumo": "Estudos Orientados · 7º ano. Organização da resolução de problemas com frações de duração: identificar pergunta e dados, representar partes iguais, calcular metade e um quarto, encontrar o restante e conferir total e proporções. Exploração com pistas, montagem e aplicação em novo contexto. Habilidade interdisciplinar: EF07MA12 — Resolver e elaborar problemas que envolvam as operações com números racionais. Fonte: BNCC, Matemática, Ensino Fundamental. Turma 172 · planejamento para 02/12/2026; aplicação a confirmar.",
+        "habilidades": [
+          "EF07MA12 — Resolver e elaborar problemas que envolvam as operações com números racionais. Fonte: BNCC/MEC, Matemática."
+        ]
+      },
+      "rotas": [
+        "Aventura com 32 atividades",
+        "Exemplos e relações do acervo",
+        "Imagens, palavras e áudio: 96 associações e fase 2 opcional"
+      ]
+    },
+    {
+      "ano_letivo": null,
+      "categoria": "piloto",
+      "componentes": [
+        "História"
+      ],
+      "series": [
+        "Ensino Fundamental · demonstração"
+      ],
+      "turmas": [],
+      "escola": "ETE Bernardina Rodrigues Padilha",
+      "escola_curta": "Bernardina",
+      "palavras_chave": [
+        "jogável",
+        "plataformas",
+        "missões",
+        "Independência",
+        "1822",
+        "1888"
+      ],
+      "id": "laboratorios/mensageiros-da-historia",
+      "titulo": "Mensageiros da História — demonstração jogável",
+      "descricao": "Primeiro trecho para discutir a mecânica: saltar plataformas, buscar e entregar mensagens, descobrir informações em diálogos com áudio opcional e montar uma exposição. Três perguntas fáceis somente no final.",
+      "url": "laboratorios/mensageiros-da-historia/",
+      "data_catalogo": "",
+      "acesso": "aberto",
+      "formato": "AULA DIGITAL",
+      "registro_escola_rs": {
+        "titulo": "Demonstração técnica — Mensageiros da História",
+        "resumo": "Piloto para discussão de personagens e jogabilidade; não registra aula aplicada. Explora Independência em 1822 e permanência da escravidão, cuja abolição legal ocorreu em 1888. Enquadramento curricular e plano diário da aula integral dependem da turma a selecionar.",
+        "habilidades": [
+          "Demonstração sem código curricular atribuído; selecionar e verificar habilidade ao transformar em aula de turma."
+        ]
+      },
+      "rotas": [
+        "Trecho de plataforma",
+        "Travessia assistida",
+        "Roteiro textual sem JavaScript"
+      ]
+    },
+    {
+      "ano_letivo": null,
+      "categoria": "aula",
+      "componentes": [
+        "História"
+      ],
+      "series": [
+        "9º ano · EF"
+      ],
+      "turmas": [],
+      "escola": "ETE Bernardina Rodrigues Padilha",
+      "escola_curta": "Bernardina",
+      "palavras_chave": [
+        "aula jogável",
+        "missões",
+        "Cidade dos Direitos"
+      ],
+      "id": "aulas/quintas-jogaveis/cidade-dos-direitos",
+      "titulo": "Cidade dos Direitos",
+      "descricao": "Explore o arquivo, encontre mensagens e ajude personagens a montar uma cidade com direitos e participação.",
+      "url": "aulas/quintas-jogaveis/cidade-dos-direitos/",
+      "data_catalogo": "",
+      "acesso": "aberto",
+      "formato": "AULA DIGITAL",
+      "registro_escola_rs": {
+        "titulo": "Cidade dos Direitos · História · 9º ano",
+        "resumo": "Identificar direitos civis, políticos e sociais na Constituição de 1988; relacionar situações de acesso, participação e combate ao preconceito à cidadania por meio de missões de exploração, seleção e entrega de evidências. Sistematizar as descobertas em retomada final.",
+        "habilidades": [
+          "EF09HI23 — Identificar direitos civis, políticos e sociais expressos na Constituição de 1988 e relacioná-los à noção de cidadania e ao pacto da sociedade brasileira de combate a diversas formas de preconceito, como o racismo."
+        ]
+      },
+      "rotas": [
+        "32 missões",
+        "96 exemplos e relações",
+        "96 associações +96 frases opcionais"
+      ]
+    },
+    {
+      "ano_letivo": null,
+      "categoria": "aula",
+      "componentes": [
+        "Estudos Orientados"
+      ],
+      "series": [
+        "7º ano · EF"
+      ],
+      "turmas": [],
+      "escola": "ETE Bernardina Rodrigues Padilha",
+      "escola_curta": "Bernardina",
+      "palavras_chave": [
+        "aula jogável",
+        "missões",
+        "Expedição do Tempo"
+      ],
+      "id": "aulas/quintas-jogaveis/expedicao-do-tempo",
+      "titulo": "Expedição do Tempo",
+      "descricao": "Caminhe entre oficinas, monte durações e leve a cada personagem a peça que resolve sua organização de estudo.",
+      "url": "aulas/quintas-jogaveis/expedicao-do-tempo/",
+      "data_catalogo": "",
+      "acesso": "aberto",
+      "formato": "AULA DIGITAL",
+      "registro_escola_rs": {
+        "titulo": "Expedição do Tempo · Estudos Orientados · 7º ano",
+        "resumo": "Organizar a resolução de problemas com frações de duração: identificar o total, representar partes iguais, calcular metade, quarto e três quartos, somar etapas e conferir o restante. Resolver situações novas com apoio gradual e registrar estratégias.",
+        "habilidades": [
+          "EF07MA12 — Resolver e elaborar problemas que envolvam as operações com números racionais."
+        ]
+      },
+      "rotas": [
+        "32 missões",
+        "96 exemplos e relações",
+        "96 associações +96 frases opcionais"
+      ]
+    },
+    {
+      "ano_letivo": null,
+      "categoria": "aula",
+      "componentes": [
+        "Práticas Experimentais"
+      ],
+      "series": [
+        "6º ano · EF"
+      ],
+      "turmas": [],
+      "escola": "ETE Bernardina Rodrigues Padilha",
+      "escola_curta": "Bernardina",
+      "palavras_chave": [
+        "aula jogável",
+        "missões",
+        "Observatório das Sombras"
+      ],
+      "id": "aulas/quintas-jogaveis/observatorio-das-sombras",
+      "titulo": "Observatório das Sombras",
+      "descricao": "Explore um observatório escolar, recolha instrumentos e reconstrua as descobertas de um gnômon.",
+      "url": "aulas/quintas-jogaveis/observatorio-das-sombras/",
+      "data_catalogo": "",
+      "acesso": "aberto",
+      "formato": "AULA DIGITAL",
+      "registro_escola_rs": {
+        "titulo": "Observatório das Sombras · Práticas Experimentais · 6º ano",
+        "resumo": "Observar e comparar sombras em um gnômon; registrar horário, posição e comprimento; relacionar variações diárias à rotação da Terra e variações anuais à translação e à inclinação do eixo. Utilizar modelos e dados simulados, diferenciando observação e explicação.",
+        "habilidades": [
+          "EF06CI14 — Inferir que as mudanças na sombra de uma vara (gnômon) ao longo do dia em diferentes períodos do ano são uma evidência dos movimentos relativos entre a Terra e o Sol, que podem ser explicados por meio dos movimentos de rotação e translação da Terra e da inclinação de seu eixo de rotação em relação ao plano de sua órbita em torno do Sol."
+        ]
+      },
+      "rotas": [
+        "32 missões",
+        "96 exemplos e relações",
+        "96 associações +96 frases opcionais"
+      ]
+    },
+    {
+      "ano_letivo": null,
+      "categoria": "aula",
+      "componentes": [
+        "Práticas Experimentais"
+      ],
+      "series": [
+        "7º ano · EF"
+      ],
+      "turmas": [],
+      "escola": "ETE Bernardina Rodrigues Padilha",
+      "escola_curta": "Bernardina",
+      "palavras_chave": [
+        "aula jogável",
+        "missões",
+        "Oficina do Calor"
+      ],
+      "id": "aulas/quintas-jogaveis/oficina-do-calor",
+      "titulo": "Oficina do Calor",
+      "descricao": "Ajude a equipe a escolher materiais, interpretar modelos e montar soluções para conservar ou transferir energia térmica.",
+      "url": "aulas/quintas-jogaveis/oficina-do-calor/",
+      "data_catalogo": "",
+      "acesso": "aberto",
+      "formato": "AULA DIGITAL",
+      "registro_escola_rs": {
+        "titulo": "Oficina do Calor · Práticas Experimentais · 7º ano",
+        "resumo": "Investigar condução, convecção e radiação térmica em situações cotidianas e modelos; selecionar materiais condutores e isolantes, interpretar o funcionamento de uma garrafa térmica e planejar comparações com controle de variáveis.",
+        "habilidades": [
+          "EF07CI03 — Utilizar o conhecimento das formas de propagação do calor para justificar a utilização de determinados materiais (condutores e isolantes) na vida cotidiana, explicar o princípio de funcionamento de alguns equipamentos (garrafa térmica, coletor solar etc.) e/ou construir soluções tecnológicas a partir desse conhecimento."
+        ]
+      },
+      "rotas": [
+        "32 missões",
+        "96 exemplos e relações",
+        "96 associações +96 frases opcionais"
+      ]
+    },
+    {
+      "ano_letivo": null,
+      "categoria": "aula",
+      "componentes": [
+        "História",
+        "Práticas Experimentais",
+        "Estudos Orientados"
+      ],
+      "series": [
+        "6º ano · EF",
+        "7º ano · EF",
+        "9º ano · EF"
+      ],
+      "turmas": [],
+      "escola": "ETE Bernardina Rodrigues Padilha",
+      "escola_curta": "Bernardina",
+      "palavras_chave": [
+        "jogável",
+        "missões"
+      ],
+      "id": "laboratorios/rotas-de-descoberta",
+      "titulo": "Rotas de Descoberta · aulas jogáveis",
+      "descricao": "Quatro aventuras com personagens, descobertas e apoio por imagens e palavras.",
+      "url": "laboratorios/rotas-de-descoberta/",
+      "data_catalogo": "",
+      "acesso": "aberto",
+      "formato": "AULA DIGITAL"
     }
   ]
 }
