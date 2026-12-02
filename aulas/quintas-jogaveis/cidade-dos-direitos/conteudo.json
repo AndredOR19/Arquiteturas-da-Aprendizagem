@@ -1,0 +1,653 @@
+{
+  "id": "cidade-dos-direitos",
+  "version": "1.0.0",
+  "route": "principal",
+  "kind": "history",
+  "title": "Cidade dos Direitos",
+  "grade": "9º ano",
+  "subject": "História",
+  "tagline": "Uma cidade precisa transformar direitos em ações.",
+  "intro": "Explore o arquivo, encontre mensagens e ajude personagens a montar uma cidade com direitos e participação.",
+  "record": "Identificar direitos civis, políticos e sociais na Constituição de 1988; relacionar situações de acesso, participação e combate ao preconceito à cidadania por meio de missões de exploração, seleção e entrega de evidências. Sistematizar as descobertas em retomada final.",
+  "context": "Continuidade temática do plano de História da 192 para 30/11–04/12: cidadania e Brasil contemporâneo. Códigos corrigidos pela BNCC oficial: EF09HI23; o plano recebido traz associações diferentes. Cenário ficcional, resumos didáticos da Constituição.",
+  "palette": [
+    "#abc7d2",
+    "#e9d9c3",
+    "#dfc9a8",
+    "#746c88",
+    "#82a992"
+  ],
+  "sceneLabels": [
+    "ARQUIVO CIDADÃO",
+    "PRAÇA DO DIÁLOGO",
+    "CASA DOS DIREITOS",
+    "MURAL DA CIDADE"
+  ],
+  "skills": [
+    {
+      "code": "EF09HI23",
+      "text": "Identificar direitos civis, políticos e sociais expressos na Constituição de 1988 e relacioná-los à noção de cidadania e ao pacto da sociedade brasileira de combate a diversas formas de preconceito, como o racismo."
+    }
+  ],
+  "sources": [
+    {
+      "title": "MEC — BNCC, Ensino Fundamental",
+      "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf"
+    },
+    {
+      "title": "Presidência da República — Constituição de 1988, arts. 5º, 6º, 14, 196 e 205",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    }
+  ],
+  "missions": [
+    {
+      "id": "cidade-dos-direitos-01",
+      "chapter": "Direitos civis",
+      "title": "Biblioteca aberta",
+      "situation": "Uma moradora quer escolher um livro sem sofrer censura por sua opinião.",
+      "teach": "Direitos civis protegem liberdades e a igualdade perante a lei. Não dependem da riqueza ou da crença de alguém.",
+      "example": "A liberdade de crença protege também quem não segue religião.",
+      "action": "Encontre a peça «Liberdade de expressão» e leve-a ao professor.",
+      "correct": "Liberdade de expressão",
+      "objects": [
+        "Silenciar opiniões",
+        "Privilégio por renda",
+        "Liberdade de expressão"
+      ],
+      "feedback": "Direitos civis protegem liberdades e a igualdade perante a lei. Não dependem da riqueza ou da crença de alguém.",
+      "correction": "Direitos civis protegem liberdades e a igualdade perante a lei. Não dependem da riqueza ou da crença de alguém.",
+      "visual": {}
+    },
+    {
+      "id": "cidade-dos-direitos-02",
+      "chapter": "Direitos civis",
+      "title": "Crenças diferentes",
+      "situation": "Dois vizinhos seguem crenças diferentes e desejam conviver com respeito.",
+      "teach": "Direitos civis protegem liberdades e a igualdade perante a lei. Não dependem da riqueza ou da crença de alguém.",
+      "example": "A liberdade de crença protege também quem não segue religião.",
+      "action": "Encontre a peça «Liberdade de crença» e leve-a ao professor.",
+      "correct": "Liberdade de crença",
+      "objects": [
+        "Excluir quem discorda",
+        "Liberdade de crença",
+        "Religião obrigatória"
+      ],
+      "feedback": "Direitos civis protegem liberdades e a igualdade perante a lei. Não dependem da riqueza ou da crença de alguém.",
+      "correction": "Direitos civis protegem liberdades e a igualdade perante a lei. Não dependem da riqueza ou da crença de alguém.",
+      "visual": {}
+    },
+    {
+      "id": "cidade-dos-direitos-03",
+      "chapter": "Direitos civis",
+      "title": "Proteção da casa",
+      "situation": "Um personagem explica que a moradia também tem proteção constitucional.",
+      "teach": "Direitos civis protegem liberdades e a igualdade perante a lei. Não dependem da riqueza ou da crença de alguém.",
+      "example": "A liberdade de crença protege também quem não segue religião.",
+      "action": "Encontre a peça «Proteção da intimidade» e leve-a ao professor.",
+      "correct": "Proteção da intimidade",
+      "objects": [
+        "Proteção da intimidade",
+        "Exposição sem limites",
+        "Direito só de ricos"
+      ],
+      "feedback": "Direitos civis protegem liberdades e a igualdade perante a lei. Não dependem da riqueza ou da crença de alguém.",
+      "correction": "Direitos civis protegem liberdades e a igualdade perante a lei. Não dependem da riqueza ou da crença de alguém.",
+      "visual": {}
+    },
+    {
+      "id": "cidade-dos-direitos-04",
+      "chapter": "Direitos civis",
+      "title": "Igualdade na fila",
+      "situation": "A cidade quer atender as pessoas sem favorecer a origem familiar.",
+      "teach": "Direitos civis protegem liberdades e a igualdade perante a lei. Não dependem da riqueza ou da crença de alguém.",
+      "example": "A liberdade de crença protege também quem não segue religião.",
+      "action": "Encontre a peça «Igualdade perante a lei» e leve-a ao professor.",
+      "correct": "Igualdade perante a lei",
+      "objects": [
+        "Privilégio familiar",
+        "Exclusão por origem",
+        "Igualdade perante a lei"
+      ],
+      "feedback": "Direitos civis protegem liberdades e a igualdade perante a lei. Não dependem da riqueza ou da crença de alguém.",
+      "correction": "Direitos civis protegem liberdades e a igualdade perante a lei. Não dependem da riqueza ou da crença de alguém.",
+      "visual": {}
+    },
+    {
+      "id": "cidade-dos-direitos-05",
+      "chapter": "Direitos políticos",
+      "title": "Conselho da praça",
+      "situation": "Moradores precisam escolher representantes para discutir melhorias.",
+      "teach": "Direitos políticos se relacionam à participação na vida pública. Votar é uma forma de participação, mas não é a única.",
+      "example": "Uma reunião aberta sobre a praça permite apresentar propostas.",
+      "action": "Encontre a peça «Participação política» e leve-a ao professor.",
+      "correct": "Participação política",
+      "objects": [
+        "Silêncio obrigatório",
+        "Participação política",
+        "Favor pessoal"
+      ],
+      "feedback": "Direitos políticos se relacionam à participação na vida pública. Votar é uma forma de participação, mas não é a única.",
+      "correction": "Direitos políticos se relacionam à participação na vida pública. Votar é uma forma de participação, mas não é a única.",
+      "visual": {}
+    },
+    {
+      "id": "cidade-dos-direitos-06",
+      "chapter": "Direitos políticos",
+      "title": "Urna da cidade",
+      "situation": "Uma exposição mostra a escolha de representantes pelo voto.",
+      "teach": "Direitos políticos se relacionam à participação na vida pública. Votar é uma forma de participação, mas não é a única.",
+      "example": "Uma reunião aberta sobre a praça permite apresentar propostas.",
+      "action": "Encontre a peça «Voto» e leve-a ao professor.",
+      "correct": "Voto",
+      "objects": [
+        "Voto",
+        "Herança do cargo",
+        "Compra de apoio"
+      ],
+      "feedback": "Direitos políticos se relacionam à participação na vida pública. Votar é uma forma de participação, mas não é a única.",
+      "correction": "Direitos políticos se relacionam à participação na vida pública. Votar é uma forma de participação, mas não é a única.",
+      "visual": {}
+    },
+    {
+      "id": "cidade-dos-direitos-07",
+      "chapter": "Direitos políticos",
+      "title": "Proposta coletiva",
+      "situation": "Jovens organizam uma proposta sobre o transporte do bairro.",
+      "teach": "Direitos políticos se relacionam à participação na vida pública. Votar é uma forma de participação, mas não é a única.",
+      "example": "Uma reunião aberta sobre a praça permite apresentar propostas.",
+      "action": "Encontre a peça «Organização coletiva» e leve-a ao professor.",
+      "correct": "Organização coletiva",
+      "objects": [
+        "Decisão secreta",
+        "Excluir o bairro",
+        "Organização coletiva"
+      ],
+      "feedback": "Direitos políticos se relacionam à participação na vida pública. Votar é uma forma de participação, mas não é a única.",
+      "correction": "Direitos políticos se relacionam à participação na vida pública. Votar é uma forma de participação, mas não é a única.",
+      "visual": {}
+    },
+    {
+      "id": "cidade-dos-direitos-08",
+      "chapter": "Direitos políticos",
+      "title": "Fiscalizar decisões",
+      "situation": "A comunidade quer acompanhar o uso de recursos na escola.",
+      "teach": "Direitos políticos se relacionam à participação na vida pública. Votar é uma forma de participação, mas não é a única.",
+      "example": "Uma reunião aberta sobre a praça permite apresentar propostas.",
+      "action": "Encontre a peça «Controle social» e leve-a ao professor.",
+      "correct": "Controle social",
+      "objects": [
+        "Privilégio do gestor",
+        "Controle social",
+        "Proibição de perguntar"
+      ],
+      "feedback": "Direitos políticos se relacionam à participação na vida pública. Votar é uma forma de participação, mas não é a única.",
+      "correction": "Direitos políticos se relacionam à participação na vida pública. Votar é uma forma de participação, mas não é a única.",
+      "visual": {}
+    },
+    {
+      "id": "cidade-dos-direitos-09",
+      "chapter": "Direitos sociais",
+      "title": "Porta da escola",
+      "situation": "Uma estudante precisa de vaga e condições para permanecer estudando.",
+      "teach": "Direitos sociais se relacionam às condições de vida, como educação, saúde, moradia e trabalho. Estar na lei exige ações para se tornar acesso real.",
+      "example": "Ter escola próxima ajuda, mas materiais e acessibilidade também importam.",
+      "action": "Encontre a peça «Educação» e leve-a ao professor.",
+      "correct": "Educação",
+      "objects": [
+        "Educação",
+        "Favor de campanha",
+        "Prêmio de sorte"
+      ],
+      "feedback": "Direitos sociais se relacionam às condições de vida, como educação, saúde, moradia e trabalho. Estar na lei exige ações para se tornar acesso real.",
+      "correction": "Direitos sociais se relacionam às condições de vida, como educação, saúde, moradia e trabalho. Estar na lei exige ações para se tornar acesso real.",
+      "visual": {}
+    },
+    {
+      "id": "cidade-dos-direitos-10",
+      "chapter": "Direitos sociais",
+      "title": "Centro de saúde",
+      "situation": "Um morador precisa de prevenção e atendimento em saúde.",
+      "teach": "Direitos sociais se relacionam às condições de vida, como educação, saúde, moradia e trabalho. Estar na lei exige ações para se tornar acesso real.",
+      "example": "Ter escola próxima ajuda, mas materiais e acessibilidade também importam.",
+      "action": "Encontre a peça «Saúde» e leve-a ao professor.",
+      "correct": "Saúde",
+      "objects": [
+        "Brinde comercial",
+        "Direito só de quem paga",
+        "Saúde"
+      ],
+      "feedback": "Direitos sociais se relacionam às condições de vida, como educação, saúde, moradia e trabalho. Estar na lei exige ações para se tornar acesso real.",
+      "correction": "Direitos sociais se relacionam às condições de vida, como educação, saúde, moradia e trabalho. Estar na lei exige ações para se tornar acesso real.",
+      "visual": {}
+    },
+    {
+      "id": "cidade-dos-direitos-11",
+      "chapter": "Direitos sociais",
+      "title": "Moradia digna",
+      "situation": "Uma família busca condições dignas de habitação.",
+      "teach": "Direitos sociais se relacionam às condições de vida, como educação, saúde, moradia e trabalho. Estar na lei exige ações para se tornar acesso real.",
+      "example": "Ter escola próxima ajuda, mas materiais e acessibilidade também importam.",
+      "action": "Encontre a peça «Moradia» e leve-a ao professor.",
+      "correct": "Moradia",
+      "objects": [
+        "Favor hereditário",
+        "Moradia",
+        "Luxo obrigatório"
+      ],
+      "feedback": "Direitos sociais se relacionam às condições de vida, como educação, saúde, moradia e trabalho. Estar na lei exige ações para se tornar acesso real.",
+      "correction": "Direitos sociais se relacionam às condições de vida, como educação, saúde, moradia e trabalho. Estar na lei exige ações para se tornar acesso real.",
+      "visual": {}
+    },
+    {
+      "id": "cidade-dos-direitos-12",
+      "chapter": "Direitos sociais",
+      "title": "Trabalho protegido",
+      "situation": "Uma pessoa procura trabalho com direitos e proteção.",
+      "teach": "Direitos sociais se relacionam às condições de vida, como educação, saúde, moradia e trabalho. Estar na lei exige ações para se tornar acesso real.",
+      "example": "Ter escola próxima ajuda, mas materiais e acessibilidade também importam.",
+      "action": "Encontre a peça «Trabalho» e leve-a ao professor.",
+      "correct": "Trabalho",
+      "objects": [
+        "Trabalho",
+        "Trabalho sem direitos",
+        "Privilégio familiar"
+      ],
+      "feedback": "Direitos sociais se relacionam às condições de vida, como educação, saúde, moradia e trabalho. Estar na lei exige ações para se tornar acesso real.",
+      "correction": "Direitos sociais se relacionam às condições de vida, como educação, saúde, moradia e trabalho. Estar na lei exige ações para se tornar acesso real.",
+      "visual": {}
+    },
+    {
+      "id": "cidade-dos-direitos-13",
+      "chapter": "Direito e acesso",
+      "title": "Escada da biblioteca",
+      "situation": "O livro está disponível, mas a entrada tem só escadas.",
+      "teach": "Reconhecer um direito e garantir seu acesso são coisas relacionadas, mas diferentes. Barreiras precisam ser identificadas e enfrentadas.",
+      "example": "Uma rampa dá acesso onde havia apenas escadas.",
+      "action": "Encontre a peça «Remover barreira de acesso» e leve-a ao professor.",
+      "correct": "Remover barreira de acesso",
+      "objects": [
+        "Declarar acesso completo",
+        "Culpar o leitor",
+        "Remover barreira de acesso"
+      ],
+      "feedback": "Reconhecer um direito e garantir seu acesso são coisas relacionadas, mas diferentes. Barreiras precisam ser identificadas e enfrentadas.",
+      "correction": "Reconhecer um direito e garantir seu acesso são coisas relacionadas, mas diferentes. Barreiras precisam ser identificadas e enfrentadas.",
+      "visual": {}
+    },
+    {
+      "id": "cidade-dos-direitos-14",
+      "chapter": "Direito e acesso",
+      "title": "Distância da escola",
+      "situation": "Existe escola, mas estudantes do bairro não conseguem chegar.",
+      "teach": "Reconhecer um direito e garantir seu acesso são coisas relacionadas, mas diferentes. Barreiras precisam ser identificadas e enfrentadas.",
+      "example": "Uma rampa dá acesso onde havia apenas escadas.",
+      "action": "Encontre a peça «Organizar acesso e transporte» e leve-a ao professor.",
+      "correct": "Organizar acesso e transporte",
+      "objects": [
+        "Desistir da matrícula",
+        "Organizar acesso e transporte",
+        "Ignorar a distância"
+      ],
+      "feedback": "Reconhecer um direito e garantir seu acesso são coisas relacionadas, mas diferentes. Barreiras precisam ser identificadas e enfrentadas.",
+      "correction": "Reconhecer um direito e garantir seu acesso são coisas relacionadas, mas diferentes. Barreiras precisam ser identificadas e enfrentadas.",
+      "visual": {}
+    },
+    {
+      "id": "cidade-dos-direitos-15",
+      "chapter": "Direito e acesso",
+      "title": "Informação invisível",
+      "situation": "O atendimento existe, mas o aviso não pode ser lido por parte do público.",
+      "teach": "Reconhecer um direito e garantir seu acesso são coisas relacionadas, mas diferentes. Barreiras precisam ser identificadas e enfrentadas.",
+      "example": "Uma rampa dá acesso onde havia apenas escadas.",
+      "action": "Encontre a peça «Informação acessível» e leve-a ao professor.",
+      "correct": "Informação acessível",
+      "objects": [
+        "Informação acessível",
+        "Esconder o aviso",
+        "Excluir o público"
+      ],
+      "feedback": "Reconhecer um direito e garantir seu acesso são coisas relacionadas, mas diferentes. Barreiras precisam ser identificadas e enfrentadas.",
+      "correction": "Reconhecer um direito e garantir seu acesso são coisas relacionadas, mas diferentes. Barreiras precisam ser identificadas e enfrentadas.",
+      "visual": {}
+    },
+    {
+      "id": "cidade-dos-direitos-16",
+      "chapter": "Direito e acesso",
+      "title": "Fila do posto",
+      "situation": "A comunidade relata demora e precisa documentar o problema.",
+      "teach": "Reconhecer um direito e garantir seu acesso são coisas relacionadas, mas diferentes. Barreiras precisam ser identificadas e enfrentadas.",
+      "example": "Uma rampa dá acesso onde havia apenas escadas.",
+      "action": "Encontre a peça «Registrar a demanda» e leve-a ao professor.",
+      "correct": "Registrar a demanda",
+      "objects": [
+        "Negar o problema",
+        "Tratar direito como favor",
+        "Registrar a demanda"
+      ],
+      "feedback": "Reconhecer um direito e garantir seu acesso são coisas relacionadas, mas diferentes. Barreiras precisam ser identificadas e enfrentadas.",
+      "correction": "Reconhecer um direito e garantir seu acesso são coisas relacionadas, mas diferentes. Barreiras precisam ser identificadas e enfrentadas.",
+      "visual": {}
+    },
+    {
+      "id": "cidade-dos-direitos-17",
+      "chapter": "Combate ao preconceito",
+      "title": "Sotaques",
+      "situation": "Um colega é afastado da conversa por falar de outra forma.",
+      "teach": "O combate ao preconceito integra a cidadania. Uma regra aparentemente igual pode manter uma barreira; é preciso observar seus efeitos.",
+      "example": "Respeitar sotaques impede que diferenças de fala sejam usadas para excluir.",
+      "action": "Encontre a peça «Respeitar diferenças» e leve-a ao professor.",
+      "correct": "Respeitar diferenças",
+      "objects": [
+        "Excluir o colega",
+        "Respeitar diferenças",
+        "Ridicularizar a fala"
+      ],
+      "feedback": "O combate ao preconceito integra a cidadania. Uma regra aparentemente igual pode manter uma barreira; é preciso observar seus efeitos.",
+      "correction": "O combate ao preconceito integra a cidadania. Uma regra aparentemente igual pode manter uma barreira; é preciso observar seus efeitos.",
+      "visual": {}
+    },
+    {
+      "id": "cidade-dos-direitos-18",
+      "chapter": "Combate ao preconceito",
+      "title": "Racismo",
+      "situation": "Uma personagem relata discriminação racial no atendimento.",
+      "teach": "O combate ao preconceito integra a cidadania. Uma regra aparentemente igual pode manter uma barreira; é preciso observar seus efeitos.",
+      "example": "Respeitar sotaques impede que diferenças de fala sejam usadas para excluir.",
+      "action": "Encontre a peça «Enfrentar o racismo» e leve-a ao professor.",
+      "correct": "Enfrentar o racismo",
+      "objects": [
+        "Enfrentar o racismo",
+        "Normalizar a ofensa",
+        "Culpar a vítima"
+      ],
+      "feedback": "O combate ao preconceito integra a cidadania. Uma regra aparentemente igual pode manter uma barreira; é preciso observar seus efeitos.",
+      "correction": "O combate ao preconceito integra a cidadania. Uma regra aparentemente igual pode manter uma barreira; é preciso observar seus efeitos.",
+      "visual": {}
+    },
+    {
+      "id": "cidade-dos-direitos-19",
+      "chapter": "Combate ao preconceito",
+      "title": "Acesso de todos",
+      "situation": "Uma equipe quer incluir quem usa comunicação alternativa.",
+      "teach": "O combate ao preconceito integra a cidadania. Uma regra aparentemente igual pode manter uma barreira; é preciso observar seus efeitos.",
+      "example": "Respeitar sotaques impede que diferenças de fala sejam usadas para excluir.",
+      "action": "Encontre a peça «Comunicação acessível» e leve-a ao professor.",
+      "correct": "Comunicação acessível",
+      "objects": [
+        "Aceitar só fala oral",
+        "Proibir mediação",
+        "Comunicação acessível"
+      ],
+      "feedback": "O combate ao preconceito integra a cidadania. Uma regra aparentemente igual pode manter uma barreira; é preciso observar seus efeitos.",
+      "correction": "O combate ao preconceito integra a cidadania. Uma regra aparentemente igual pode manter uma barreira; é preciso observar seus efeitos.",
+      "visual": {}
+    },
+    {
+      "id": "cidade-dos-direitos-20",
+      "chapter": "Combate ao preconceito",
+      "title": "Regra da equipe",
+      "situation": "Uma brincadeira exclui pessoas pela origem.",
+      "teach": "O combate ao preconceito integra a cidadania. Uma regra aparentemente igual pode manter uma barreira; é preciso observar seus efeitos.",
+      "example": "Respeitar sotaques impede que diferenças de fala sejam usadas para excluir.",
+      "action": "Encontre a peça «Rever a regra excludente» e leve-a ao professor.",
+      "correct": "Rever a regra excludente",
+      "objects": [
+        "Transformar ofensa em prêmio",
+        "Rever a regra excludente",
+        "Manter a exclusão"
+      ],
+      "feedback": "O combate ao preconceito integra a cidadania. Uma regra aparentemente igual pode manter uma barreira; é preciso observar seus efeitos.",
+      "correction": "O combate ao preconceito integra a cidadania. Uma regra aparentemente igual pode manter uma barreira; é preciso observar seus efeitos.",
+      "visual": {}
+    },
+    {
+      "id": "cidade-dos-direitos-21",
+      "chapter": "Evidências e cidadania",
+      "title": "Horário do posto",
+      "situation": "O grupo investiga se o posto abre no horário divulgado.",
+      "teach": "Uma afirmação precisa ser ligada a uma evidência pertinente. Opinião isolada não descreve todas as condições do bairro.",
+      "example": "Uma lista de horários ajuda a verificar se um serviço abre no período anunciado.",
+      "action": "Encontre a peça «Registro de horários» e leve-a ao professor.",
+      "correct": "Registro de horários",
+      "objects": [
+        "Registro de horários",
+        "Boato sem fonte",
+        "Foto sem data"
+      ],
+      "feedback": "Uma afirmação precisa ser ligada a uma evidência pertinente. Opinião isolada não descreve todas as condições do bairro.",
+      "correction": "Uma afirmação precisa ser ligada a uma evidência pertinente. Opinião isolada não descreve todas as condições do bairro.",
+      "visual": {}
+    },
+    {
+      "id": "cidade-dos-direitos-22",
+      "chapter": "Evidências e cidadania",
+      "title": "Mapa das rampas",
+      "situation": "A equipe quer saber quais prédios têm entrada acessível.",
+      "teach": "Uma afirmação precisa ser ligada a uma evidência pertinente. Opinião isolada não descreve todas as condições do bairro.",
+      "example": "Uma lista de horários ajuda a verificar se um serviço abre no período anunciado.",
+      "action": "Encontre a peça «Mapa de acessibilidade» e leve-a ao professor.",
+      "correct": "Mapa de acessibilidade",
+      "objects": [
+        "Número de curtidas",
+        "Preferência pessoal",
+        "Mapa de acessibilidade"
+      ],
+      "feedback": "Uma afirmação precisa ser ligada a uma evidência pertinente. Opinião isolada não descreve todas as condições do bairro.",
+      "correction": "Uma afirmação precisa ser ligada a uma evidência pertinente. Opinião isolada não descreve todas as condições do bairro.",
+      "visual": {}
+    },
+    {
+      "id": "cidade-dos-direitos-23",
+      "chapter": "Evidências e cidadania",
+      "title": "Vozes do bairro",
+      "situation": "Moradores descrevem dificuldades diferentes para chegar à escola.",
+      "teach": "Uma afirmação precisa ser ligada a uma evidência pertinente. Opinião isolada não descreve todas as condições do bairro.",
+      "example": "Uma lista de horários ajuda a verificar se um serviço abre no período anunciado.",
+      "action": "Encontre a peça «Ouvir diferentes moradores» e leve-a ao professor.",
+      "correct": "Ouvir diferentes moradores",
+      "objects": [
+        "Inventar depoimentos",
+        "Ouvir diferentes moradores",
+        "Ouvir só um amigo"
+      ],
+      "feedback": "Uma afirmação precisa ser ligada a uma evidência pertinente. Opinião isolada não descreve todas as condições do bairro.",
+      "correction": "Uma afirmação precisa ser ligada a uma evidência pertinente. Opinião isolada não descreve todas as condições do bairro.",
+      "visual": {}
+    },
+    {
+      "id": "cidade-dos-direitos-24",
+      "chapter": "Evidências e cidadania",
+      "title": "Fonte de um direito",
+      "situation": "A exposição deve ligar um direito à sua referência pública.",
+      "teach": "Uma afirmação precisa ser ligada a uma evidência pertinente. Opinião isolada não descreve todas as condições do bairro.",
+      "example": "Uma lista de horários ajuda a verificar se um serviço abre no período anunciado.",
+      "action": "Encontre a peça «Texto constitucional» e leve-a ao professor.",
+      "correct": "Texto constitucional",
+      "objects": [
+        "Texto constitucional",
+        "Mensagem anônima",
+        "Propaganda sem fonte"
+      ],
+      "feedback": "Uma afirmação precisa ser ligada a uma evidência pertinente. Opinião isolada não descreve todas as condições do bairro.",
+      "correction": "Uma afirmação precisa ser ligada a uma evidência pertinente. Opinião isolada não descreve todas as condições do bairro.",
+      "visual": {}
+    },
+    {
+      "id": "cidade-dos-direitos-25",
+      "chapter": "Participar e agir",
+      "title": "Primeiro passo",
+      "situation": "O bairro quer organizar uma proposta sobre a praça.",
+      "teach": "Participar envolve conhecer o problema, reunir informações, dialogar e apresentar propostas. Uma ação isolada não resolve todos os obstáculos.",
+      "example": "Para melhorar uma travessia, moradores registram o local e apresentam uma demanda.",
+      "action": "Encontre a peça «Identificar o problema» e leve-a ao professor.",
+      "correct": "Identificar o problema",
+      "objects": [
+        "Prometer sem observar",
+        "Acusar sem evidência",
+        "Identificar o problema"
+      ],
+      "feedback": "Participar envolve conhecer o problema, reunir informações, dialogar e apresentar propostas. Uma ação isolada não resolve todos os obstáculos.",
+      "correction": "Participar envolve conhecer o problema, reunir informações, dialogar e apresentar propostas. Uma ação isolada não resolve todos os obstáculos.",
+      "visual": {}
+    },
+    {
+      "id": "cidade-dos-direitos-26",
+      "chapter": "Participar e agir",
+      "title": "Organizar dados",
+      "situation": "Há relatos e horários espalhados em papéis.",
+      "teach": "Participar envolve conhecer o problema, reunir informações, dialogar e apresentar propostas. Uma ação isolada não resolve todos os obstáculos.",
+      "example": "Para melhorar uma travessia, moradores registram o local e apresentam uma demanda.",
+      "action": "Encontre a peça «Reunir as informações» e leve-a ao professor.",
+      "correct": "Reunir as informações",
+      "objects": [
+        "Escolher só o conveniente",
+        "Reunir as informações",
+        "Apagar os registros"
+      ],
+      "feedback": "Participar envolve conhecer o problema, reunir informações, dialogar e apresentar propostas. Uma ação isolada não resolve todos os obstáculos.",
+      "correction": "Participar envolve conhecer o problema, reunir informações, dialogar e apresentar propostas. Uma ação isolada não resolve todos os obstáculos.",
+      "visual": {}
+    },
+    {
+      "id": "cidade-dos-direitos-27",
+      "chapter": "Participar e agir",
+      "title": "Levar a proposta",
+      "situation": "A comunidade quer apresentar uma solução discutida.",
+      "teach": "Participar envolve conhecer o problema, reunir informações, dialogar e apresentar propostas. Uma ação isolada não resolve todos os obstáculos.",
+      "example": "Para melhorar uma travessia, moradores registram o local e apresentam uma demanda.",
+      "action": "Encontre a peça «Dialogar com responsáveis» e leve-a ao professor.",
+      "correct": "Dialogar com responsáveis",
+      "objects": [
+        "Dialogar com responsáveis",
+        "Impor sem escutar",
+        "Ocultar a demanda"
+      ],
+      "feedback": "Participar envolve conhecer o problema, reunir informações, dialogar e apresentar propostas. Uma ação isolada não resolve todos os obstáculos.",
+      "correction": "Participar envolve conhecer o problema, reunir informações, dialogar e apresentar propostas. Uma ação isolada não resolve todos os obstáculos.",
+      "visual": {}
+    },
+    {
+      "id": "cidade-dos-direitos-28",
+      "chapter": "Participar e agir",
+      "title": "Acompanhar",
+      "situation": "Uma resposta foi prometida e precisa ser acompanhada.",
+      "teach": "Participar envolve conhecer o problema, reunir informações, dialogar e apresentar propostas. Uma ação isolada não resolve todos os obstáculos.",
+      "example": "Para melhorar uma travessia, moradores registram o local e apresentam uma demanda.",
+      "action": "Encontre a peça «Verificar os resultados» e leve-a ao professor.",
+      "correct": "Verificar os resultados",
+      "objects": [
+        "Supor sucesso automático",
+        "Abandonar os registros",
+        "Verificar os resultados"
+      ],
+      "feedback": "Participar envolve conhecer o problema, reunir informações, dialogar e apresentar propostas. Uma ação isolada não resolve todos os obstáculos.",
+      "correction": "Participar envolve conhecer o problema, reunir informações, dialogar e apresentar propostas. Uma ação isolada não resolve todos os obstáculos.",
+      "visual": {}
+    },
+    {
+      "id": "cidade-dos-direitos-29",
+      "chapter": "Síntese da cidade",
+      "title": "Três direitos",
+      "situation": "A exposição reúne liberdade de crença, voto e educação.",
+      "teach": "Cidadania reúne direitos, participação e respeito à diversidade. Garantias legais e práticas sociais precisam ser relacionadas.",
+      "example": "Uma escola acessível e aberta ao diálogo aproxima direito e vida cotidiana.",
+      "action": "Encontre a peça «Civis, políticos e sociais» e leve-a ao professor.",
+      "correct": "Civis, políticos e sociais",
+      "objects": [
+        "Só regras do mercado",
+        "Civis, políticos e sociais",
+        "Só privilégios pessoais"
+      ],
+      "feedback": "Cidadania reúne direitos, participação e respeito à diversidade. Garantias legais e práticas sociais precisam ser relacionadas.",
+      "correction": "Cidadania reúne direitos, participação e respeito à diversidade. Garantias legais e práticas sociais precisam ser relacionadas.",
+      "visual": {}
+    },
+    {
+      "id": "cidade-dos-direitos-30",
+      "chapter": "Síntese da cidade",
+      "title": "Mural da cidade",
+      "situation": "O grupo compara a lei com obstáculos observados no bairro.",
+      "teach": "Cidadania reúne direitos, participação e respeito à diversidade. Garantias legais e práticas sociais precisam ser relacionadas.",
+      "example": "Uma escola acessível e aberta ao diálogo aproxima direito e vida cotidiana.",
+      "action": "Encontre a peça «Direito e acesso real» e leve-a ao professor.",
+      "correct": "Direito e acesso real",
+      "objects": [
+        "Direito e acesso real",
+        "Lei elimina todo problema",
+        "Barreira não importa"
+      ],
+      "feedback": "Cidadania reúne direitos, participação e respeito à diversidade. Garantias legais e práticas sociais precisam ser relacionadas.",
+      "correction": "Cidadania reúne direitos, participação e respeito à diversidade. Garantias legais e práticas sociais precisam ser relacionadas.",
+      "visual": {}
+    },
+    {
+      "id": "cidade-dos-direitos-31",
+      "chapter": "Síntese da cidade",
+      "title": "Convivência",
+      "situation": "Personagens discordam de uma proposta sem se ofender.",
+      "teach": "Cidadania reúne direitos, participação e respeito à diversidade. Garantias legais e práticas sociais precisam ser relacionadas.",
+      "example": "Uma escola acessível e aberta ao diálogo aproxima direito e vida cotidiana.",
+      "action": "Encontre a peça «Diálogo com respeito» e leve-a ao professor.",
+      "correct": "Diálogo com respeito",
+      "objects": [
+        "Concordância obrigatória",
+        "Violência para decidir",
+        "Diálogo com respeito"
+      ],
+      "feedback": "Cidadania reúne direitos, participação e respeito à diversidade. Garantias legais e práticas sociais precisam ser relacionadas.",
+      "correction": "Cidadania reúne direitos, participação e respeito à diversidade. Garantias legais e práticas sociais precisam ser relacionadas.",
+      "visual": {}
+    },
+    {
+      "id": "cidade-dos-direitos-32",
+      "chapter": "Síntese da cidade",
+      "title": "Compromisso final",
+      "situation": "A cidade quer transformar as descobertas em participação.",
+      "teach": "Cidadania reúne direitos, participação e respeito à diversidade. Garantias legais e práticas sociais precisam ser relacionadas.",
+      "example": "Uma escola acessível e aberta ao diálogo aproxima direito e vida cotidiana.",
+      "action": "Encontre a peça «Informar, dialogar e acompanhar» e leve-a ao professor.",
+      "correct": "Informar, dialogar e acompanhar",
+      "objects": [
+        "Desistir dos direitos",
+        "Informar, dialogar e acompanhar",
+        "Esperar solução mágica"
+      ],
+      "feedback": "Cidadania reúne direitos, participação e respeito à diversidade. Garantias legais e práticas sociais precisam ser relacionadas.",
+      "correction": "Cidadania reúne direitos, participação e respeito à diversidade. Garantias legais e práticas sociais precisam ser relacionadas.",
+      "visual": {}
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "A educação é um direito social?",
+      "options": [
+        "Sim.",
+        "Não."
+      ],
+      "answer": 0,
+      "feedback": "Sim: educação é um direito social.",
+      "hint": "Lembre da missão da escola: educação é direito social."
+    },
+    {
+      "prompt": "Participar da vida pública faz parte da cidadania?",
+      "options": [
+        "Sim.",
+        "Não."
+      ],
+      "answer": 0,
+      "feedback": "Sim. Voto, organização e diálogo são formas de participação.",
+      "hint": "Lembre do conselho da praça."
+    },
+    {
+      "prompt": "Um direito escrito pode encontrar barreiras na prática?",
+      "options": [
+        "Não.",
+        "Sim."
+      ],
+      "answer": 1,
+      "feedback": "Sim. A missão da rampa mostrou uma barreira de acesso.",
+      "hint": "Lembre da biblioteca com apenas escadas."
+    }
+  ],
+  "summary": "Direitos civis protegem liberdades; políticos se relacionam à participação; sociais se ligam às condições de vida. Cidadania exige enfrentar barreiras e preconceitos."
+}

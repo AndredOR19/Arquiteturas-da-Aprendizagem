@@ -1,0 +1,649 @@
+{
+  "id": "oficina-do-calor",
+  "version": "1.0.0",
+  "route": "principal",
+  "kind": "heat",
+  "title": "Oficina do Calor",
+  "grade": "7º ano",
+  "subject": "Práticas Experimentais",
+  "tagline": "Uma oficina, três caminhos para o calor.",
+  "intro": "Ajude a equipe a escolher materiais, interpretar modelos e montar soluções para conservar ou transferir energia térmica.",
+  "record": "Investigar condução, convecção e radiação térmica em situações cotidianas e modelos; selecionar materiais condutores e isolantes, interpretar o funcionamento de uma garrafa térmica e planejar comparações com controle de variáveis.",
+  "context": "Proposta diária para a turma 171: plano específico da regente não localizado. Situações de aquecimento são simulações; não usar fogo, água quente ou eletricidade nesta aventura.",
+  "palette": [
+    "#b9d7d0",
+    "#f5d6ad",
+    "#dcbb8a",
+    "#b1765b",
+    "#71998c"
+  ],
+  "sceneLabels": [
+    "OFICINA TÉRMICA",
+    "LABORATÓRIO",
+    "SALA DOS MATERIAIS",
+    "ESTAÇÃO DO PROJETO"
+  ],
+  "skills": [
+    {
+      "code": "EF07CI03",
+      "text": "Utilizar o conhecimento das formas de propagação do calor para justificar a utilização de determinados materiais (condutores e isolantes) na vida cotidiana, explicar o princípio de funcionamento de alguns equipamentos (garrafa térmica, coletor solar etc.) e/ou construir soluções tecnológicas a partir desse conhecimento."
+    }
+  ],
+  "sources": [
+    {
+      "title": "MEC — BNCC, Ensino Fundamental",
+      "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf"
+    }
+  ],
+  "missions": [
+    {
+      "id": "oficina-do-calor-01",
+      "chapter": "Calor e temperatura",
+      "title": "Mão e caneca",
+      "situation": "Uma caneca está mais quente que a mão, sem contato real no jogo.",
+      "teach": "Temperatura descreve o estado térmico. Calor é energia em transferência por diferença de temperatura; espontaneamente, passa do corpo mais quente para o mais frio.",
+      "example": "Uma xícara mais quente que a mesa transfere energia para o ambiente.",
+      "action": "Encontre a peça «Da caneca para a mão» e leve-a ao professor.",
+      "correct": "Da caneca para a mão",
+      "objects": [
+        "Da mão para a caneca",
+        "Sem diferença térmica",
+        "Da caneca para a mão"
+      ],
+      "feedback": "Temperatura descreve o estado térmico. Calor é energia em transferência por diferença de temperatura; espontaneamente, passa do corpo mais quente para o mais frio.",
+      "correction": "Temperatura descreve o estado térmico. Calor é energia em transferência por diferença de temperatura; espontaneamente, passa do corpo mais quente para o mais frio.",
+      "visual": {}
+    },
+    {
+      "id": "oficina-do-calor-02",
+      "chapter": "Calor e temperatura",
+      "title": "Termômetro",
+      "situation": "O grupo quer registrar a temperatura de dois recipientes.",
+      "teach": "Temperatura descreve o estado térmico. Calor é energia em transferência por diferença de temperatura; espontaneamente, passa do corpo mais quente para o mais frio.",
+      "example": "Uma xícara mais quente que a mesa transfere energia para o ambiente.",
+      "action": "Encontre a peça «Termômetro» e leve-a ao professor.",
+      "correct": "Termômetro",
+      "objects": [
+        "Bússola",
+        "Termômetro",
+        "Régua"
+      ],
+      "feedback": "Temperatura descreve o estado térmico. Calor é energia em transferência por diferença de temperatura; espontaneamente, passa do corpo mais quente para o mais frio.",
+      "correction": "Temperatura descreve o estado térmico. Calor é energia em transferência por diferença de temperatura; espontaneamente, passa do corpo mais quente para o mais frio.",
+      "visual": {}
+    },
+    {
+      "id": "oficina-do-calor-03",
+      "chapter": "Calor e temperatura",
+      "title": "Gelo e ar",
+      "situation": "O ar está mais quente que um cubo de gelo.",
+      "teach": "Temperatura descreve o estado térmico. Calor é energia em transferência por diferença de temperatura; espontaneamente, passa do corpo mais quente para o mais frio.",
+      "example": "Uma xícara mais quente que a mesa transfere energia para o ambiente.",
+      "action": "Encontre a peça «Do ar para o gelo» e leve-a ao professor.",
+      "correct": "Do ar para o gelo",
+      "objects": [
+        "Do ar para o gelo",
+        "Do gelo para o ar",
+        "Frio como substância"
+      ],
+      "feedback": "Temperatura descreve o estado térmico. Calor é energia em transferência por diferença de temperatura; espontaneamente, passa do corpo mais quente para o mais frio.",
+      "correction": "Temperatura descreve o estado térmico. Calor é energia em transferência por diferença de temperatura; espontaneamente, passa do corpo mais quente para o mais frio.",
+      "visual": {}
+    },
+    {
+      "id": "oficina-do-calor-04",
+      "chapter": "Calor e temperatura",
+      "title": "Equilíbrio",
+      "situation": "Dois objetos atingiram a mesma temperatura no modelo.",
+      "teach": "Temperatura descreve o estado térmico. Calor é energia em transferência por diferença de temperatura; espontaneamente, passa do corpo mais quente para o mais frio.",
+      "example": "Uma xícara mais quente que a mesa transfere energia para o ambiente.",
+      "action": "Encontre a peça «Equilíbrio térmico» e leve-a ao professor.",
+      "correct": "Equilíbrio térmico",
+      "objects": [
+        "Calor sempre crescente",
+        "Temperaturas opostas",
+        "Equilíbrio térmico"
+      ],
+      "feedback": "Temperatura descreve o estado térmico. Calor é energia em transferência por diferença de temperatura; espontaneamente, passa do corpo mais quente para o mais frio.",
+      "correction": "Temperatura descreve o estado térmico. Calor é energia em transferência por diferença de temperatura; espontaneamente, passa do corpo mais quente para o mais frio.",
+      "visual": {}
+    },
+    {
+      "id": "oficina-do-calor-05",
+      "chapter": "Condução",
+      "title": "Colher",
+      "situation": "No modelo, o calor se propaga ao longo de uma colher metálica.",
+      "teach": "Na condução, energia se propaga por interações na matéria, sem transporte macroscópico do material. Metais costumam conduzir calor melhor que madeira ou plástico.",
+      "example": "A ponta de uma colher metálica pode aquecer quando a outra fica em contato com um líquido quente.",
+      "action": "Encontre a peça «Condução» e leve-a ao professor.",
+      "correct": "Condução",
+      "objects": [
+        "Translação",
+        "Condução",
+        "Vento transportando a colher"
+      ],
+      "feedback": "Na condução, energia se propaga por interações na matéria, sem transporte macroscópico do material. Metais costumam conduzir calor melhor que madeira ou plástico.",
+      "correction": "Na condução, energia se propaga por interações na matéria, sem transporte macroscópico do material. Metais costumam conduzir calor melhor que madeira ou plástico.",
+      "visual": {}
+    },
+    {
+      "id": "oficina-do-calor-06",
+      "chapter": "Condução",
+      "title": "Metal",
+      "situation": "A oficina precisa de material que transfira calor com facilidade.",
+      "teach": "Na condução, energia se propaga por interações na matéria, sem transporte macroscópico do material. Metais costumam conduzir calor melhor que madeira ou plástico.",
+      "example": "A ponta de uma colher metálica pode aquecer quando a outra fica em contato com um líquido quente.",
+      "action": "Encontre a peça «Metal» e leve-a ao professor.",
+      "correct": "Metal",
+      "objects": [
+        "Metal",
+        "Madeira seca",
+        "Espuma"
+      ],
+      "feedback": "Na condução, energia se propaga por interações na matéria, sem transporte macroscópico do material. Metais costumam conduzir calor melhor que madeira ou plástico.",
+      "correction": "Na condução, energia se propaga por interações na matéria, sem transporte macroscópico do material. Metais costumam conduzir calor melhor que madeira ou plástico.",
+      "visual": {}
+    },
+    {
+      "id": "oficina-do-calor-07",
+      "chapter": "Condução",
+      "title": "Contato",
+      "situation": "Dois blocos com temperaturas diferentes se encostam.",
+      "teach": "Na condução, energia se propaga por interações na matéria, sem transporte macroscópico do material. Metais costumam conduzir calor melhor que madeira ou plástico.",
+      "example": "A ponta de uma colher metálica pode aquecer quando a outra fica em contato com um líquido quente.",
+      "action": "Encontre a peça «Transferência por contato» e leve-a ao professor.",
+      "correct": "Transferência por contato",
+      "objects": [
+        "Som aquecendo",
+        "Sem transferência possível",
+        "Transferência por contato"
+      ],
+      "feedback": "Na condução, energia se propaga por interações na matéria, sem transporte macroscópico do material. Metais costumam conduzir calor melhor que madeira ou plástico.",
+      "correction": "Na condução, energia se propaga por interações na matéria, sem transporte macroscópico do material. Metais costumam conduzir calor melhor que madeira ou plástico.",
+      "visual": {}
+    },
+    {
+      "id": "oficina-do-calor-08",
+      "chapter": "Condução",
+      "title": "Fundo da panela",
+      "situation": "A equipe escolhe um material condutor para o fundo de uma panela.",
+      "teach": "Na condução, energia se propaga por interações na matéria, sem transporte macroscópico do material. Metais costumam conduzir calor melhor que madeira ou plástico.",
+      "example": "A ponta de uma colher metálica pode aquecer quando a outra fica em contato com um líquido quente.",
+      "action": "Encontre a peça «Bom condutor térmico» e leve-a ao professor.",
+      "correct": "Bom condutor térmico",
+      "objects": [
+        "Papel solto",
+        "Bom condutor térmico",
+        "Isolante espesso"
+      ],
+      "feedback": "Na condução, energia se propaga por interações na matéria, sem transporte macroscópico do material. Metais costumam conduzir calor melhor que madeira ou plástico.",
+      "correction": "Na condução, energia se propaga por interações na matéria, sem transporte macroscópico do material. Metais costumam conduzir calor melhor que madeira ou plástico.",
+      "visual": {}
+    },
+    {
+      "id": "oficina-do-calor-09",
+      "chapter": "Isolantes",
+      "title": "Cabo",
+      "situation": "A oficina quer reduzir o aquecimento do cabo da panela.",
+      "teach": "Isolantes reduzem a taxa de transferência de calor. Eles não impedem toda transferência nem produzem calor por si mesmos.",
+      "example": "Um cabo de madeira reduz a rapidez com que a mão recebe energia da panela.",
+      "action": "Encontre a peça «Cabo isolante» e leve-a ao professor.",
+      "correct": "Cabo isolante",
+      "objects": [
+        "Cabo isolante",
+        "Cabo de metal sem proteção",
+        "Cabo sempre invisível"
+      ],
+      "feedback": "Isolantes reduzem a taxa de transferência de calor. Eles não impedem toda transferência nem produzem calor por si mesmos.",
+      "correction": "Isolantes reduzem a taxa de transferência de calor. Eles não impedem toda transferência nem produzem calor por si mesmos.",
+      "visual": {}
+    },
+    {
+      "id": "oficina-do-calor-10",
+      "chapter": "Isolantes",
+      "title": "Caixa térmica",
+      "situation": "O grupo deseja retardar a entrada de calor numa caixa fria.",
+      "teach": "Isolantes reduzem a taxa de transferência de calor. Eles não impedem toda transferência nem produzem calor por si mesmos.",
+      "example": "Um cabo de madeira reduz a rapidez com que a mão recebe energia da panela.",
+      "action": "Encontre a peça «Camada isolante» e leve-a ao professor.",
+      "correct": "Camada isolante",
+      "objects": [
+        "Parede condutora fina",
+        "Abrir a tampa",
+        "Camada isolante"
+      ],
+      "feedback": "Isolantes reduzem a taxa de transferência de calor. Eles não impedem toda transferência nem produzem calor por si mesmos.",
+      "correction": "Isolantes reduzem a taxa de transferência de calor. Eles não impedem toda transferência nem produzem calor por si mesmos.",
+      "visual": {}
+    },
+    {
+      "id": "oficina-do-calor-11",
+      "chapter": "Isolantes",
+      "title": "Cobertor",
+      "situation": "Um cobertor ajuda a reduzir perdas de energia do corpo.",
+      "teach": "Isolantes reduzem a taxa de transferência de calor. Eles não impedem toda transferência nem produzem calor por si mesmos.",
+      "example": "Um cabo de madeira reduz a rapidez com que a mão recebe energia da panela.",
+      "action": "Encontre a peça «Reduzir perda de calor» e leve-a ao professor.",
+      "correct": "Reduzir perda de calor",
+      "objects": [
+        "Criar frio",
+        "Reduzir perda de calor",
+        "Fabricar calor do nada"
+      ],
+      "feedback": "Isolantes reduzem a taxa de transferência de calor. Eles não impedem toda transferência nem produzem calor por si mesmos.",
+      "correction": "Isolantes reduzem a taxa de transferência de calor. Eles não impedem toda transferência nem produzem calor por si mesmos.",
+      "visual": {}
+    },
+    {
+      "id": "oficina-do-calor-12",
+      "chapter": "Isolantes",
+      "title": "Limite",
+      "situation": "Uma caixa isolada permaneceu tempo suficiente no ambiente.",
+      "teach": "Isolantes reduzem a taxa de transferência de calor. Eles não impedem toda transferência nem produzem calor por si mesmos.",
+      "example": "Um cabo de madeira reduz a rapidez com que a mão recebe energia da panela.",
+      "action": "Encontre a peça «Troca reduzida, não nula» e leve-a ao professor.",
+      "correct": "Troca reduzida, não nula",
+      "objects": [
+        "Troca reduzida, não nula",
+        "Troca impossível para sempre",
+        "Temperatura nunca muda"
+      ],
+      "feedback": "Isolantes reduzem a taxa de transferência de calor. Eles não impedem toda transferência nem produzem calor por si mesmos.",
+      "correction": "Isolantes reduzem a taxa de transferência de calor. Eles não impedem toda transferência nem produzem calor por si mesmos.",
+      "visual": {}
+    },
+    {
+      "id": "oficina-do-calor-13",
+      "chapter": "Convecção",
+      "title": "Água",
+      "situation": "No desenho, porções de água aquecida sobem no recipiente.",
+      "teach": "Convecção envolve movimento de porções de fluidos, como ar e água. Diferenças de densidade podem organizar correntes durante o aquecimento.",
+      "example": "Num modelo, água aquecida embaixo sobe e água mais fria pode descer.",
+      "action": "Encontre a peça «Convecção» e leve-a ao professor.",
+      "correct": "Convecção",
+      "objects": [
+        "Condução sem movimento do fluido",
+        "Órbita",
+        "Convecção"
+      ],
+      "feedback": "Convecção envolve movimento de porções de fluidos, como ar e água. Diferenças de densidade podem organizar correntes durante o aquecimento.",
+      "correction": "Convecção envolve movimento de porções de fluidos, como ar e água. Diferenças de densidade podem organizar correntes durante o aquecimento.",
+      "visual": {}
+    },
+    {
+      "id": "oficina-do-calor-14",
+      "chapter": "Convecção",
+      "title": "Ar",
+      "situation": "O modelo mostra circulação de ar numa sala aquecida.",
+      "teach": "Convecção envolve movimento de porções de fluidos, como ar e água. Diferenças de densidade podem organizar correntes durante o aquecimento.",
+      "example": "Num modelo, água aquecida embaixo sobe e água mais fria pode descer.",
+      "action": "Encontre a peça «Correntes de ar» e leve-a ao professor.",
+      "correct": "Correntes de ar",
+      "objects": [
+        "Sombra",
+        "Correntes de ar",
+        "Bloco sólido subindo"
+      ],
+      "feedback": "Convecção envolve movimento de porções de fluidos, como ar e água. Diferenças de densidade podem organizar correntes durante o aquecimento.",
+      "correction": "Convecção envolve movimento de porções de fluidos, como ar e água. Diferenças de densidade podem organizar correntes durante o aquecimento.",
+      "visual": {}
+    },
+    {
+      "id": "oficina-do-calor-15",
+      "chapter": "Convecção",
+      "title": "Fluidos",
+      "situation": "O grupo procura materiais em que há correntes de convecção.",
+      "teach": "Convecção envolve movimento de porções de fluidos, como ar e água. Diferenças de densidade podem organizar correntes durante o aquecimento.",
+      "example": "Num modelo, água aquecida embaixo sobe e água mais fria pode descer.",
+      "action": "Encontre a peça «Líquidos e gases» e leve-a ao professor.",
+      "correct": "Líquidos e gases",
+      "objects": [
+        "Líquidos e gases",
+        "Somente metal sólido",
+        "Somente vidro rígido"
+      ],
+      "feedback": "Convecção envolve movimento de porções de fluidos, como ar e água. Diferenças de densidade podem organizar correntes durante o aquecimento.",
+      "correction": "Convecção envolve movimento de porções de fluidos, como ar e água. Diferenças de densidade podem organizar correntes durante o aquecimento.",
+      "visual": {}
+    },
+    {
+      "id": "oficina-do-calor-16",
+      "chapter": "Convecção",
+      "title": "Circulação",
+      "situation": "A equipe precisa representar energia levada pelo movimento do fluido.",
+      "teach": "Convecção envolve movimento de porções de fluidos, como ar e água. Diferenças de densidade podem organizar correntes durante o aquecimento.",
+      "example": "Num modelo, água aquecida embaixo sobe e água mais fria pode descer.",
+      "action": "Encontre a peça «Movimento do fluido» e leve-a ao professor.",
+      "correct": "Movimento do fluido",
+      "objects": [
+        "Só contato no sólido",
+        "Só reflexão da luz",
+        "Movimento do fluido"
+      ],
+      "feedback": "Convecção envolve movimento de porções de fluidos, como ar e água. Diferenças de densidade podem organizar correntes durante o aquecimento.",
+      "correction": "Convecção envolve movimento de porções de fluidos, como ar e água. Diferenças de densidade podem organizar correntes durante o aquecimento.",
+      "visual": {}
+    },
+    {
+      "id": "oficina-do-calor-17",
+      "chapter": "Radiação",
+      "title": "Sol",
+      "situation": "Energia solar chega ao planeta através do espaço.",
+      "teach": "A radiação térmica transfere energia por ondas eletromagnéticas. Ela pode atravessar o vácuo e não exige contato entre os corpos.",
+      "example": "A energia do Sol chega à Terra atravessando o espaço.",
+      "action": "Encontre a peça «Radiação» e leve-a ao professor.",
+      "correct": "Radiação",
+      "objects": [
+        "Contato com o Sol",
+        "Radiação",
+        "Convecção no vácuo"
+      ],
+      "feedback": "A radiação térmica transfere energia por ondas eletromagnéticas. Ela pode atravessar o vácuo e não exige contato entre os corpos.",
+      "correction": "A radiação térmica transfere energia por ondas eletromagnéticas. Ela pode atravessar o vácuo e não exige contato entre os corpos.",
+      "visual": {}
+    },
+    {
+      "id": "oficina-do-calor-18",
+      "chapter": "Radiação",
+      "title": "Sem contato",
+      "situation": "Um detector recebe energia térmica de uma fonte sem tocá-la.",
+      "teach": "A radiação térmica transfere energia por ondas eletromagnéticas. Ela pode atravessar o vácuo e não exige contato entre os corpos.",
+      "example": "A energia do Sol chega à Terra atravessando o espaço.",
+      "action": "Encontre a peça «Ondas eletromagnéticas» e leve-a ao professor.",
+      "correct": "Ondas eletromagnéticas",
+      "objects": [
+        "Ondas eletromagnéticas",
+        "Só condução por contato",
+        "Som obrigatório"
+      ],
+      "feedback": "A radiação térmica transfere energia por ondas eletromagnéticas. Ela pode atravessar o vácuo e não exige contato entre os corpos.",
+      "correction": "A radiação térmica transfere energia por ondas eletromagnéticas. Ela pode atravessar o vácuo e não exige contato entre os corpos.",
+      "visual": {}
+    },
+    {
+      "id": "oficina-do-calor-19",
+      "chapter": "Radiação",
+      "title": "Vácuo",
+      "situation": "A equipe representa o espaço entre Terra e Sol.",
+      "teach": "A radiação térmica transfere energia por ondas eletromagnéticas. Ela pode atravessar o vácuo e não exige contato entre os corpos.",
+      "example": "A energia do Sol chega à Terra atravessando o espaço.",
+      "action": "Encontre a peça «Radiação atravessa vácuo» e leve-a ao professor.",
+      "correct": "Radiação atravessa vácuo",
+      "objects": [
+        "Ar é sempre necessário",
+        "Água é necessária",
+        "Radiação atravessa vácuo"
+      ],
+      "feedback": "A radiação térmica transfere energia por ondas eletromagnéticas. Ela pode atravessar o vácuo e não exige contato entre os corpos.",
+      "correction": "A radiação térmica transfere energia por ondas eletromagnéticas. Ela pode atravessar o vácuo e não exige contato entre os corpos.",
+      "visual": {}
+    },
+    {
+      "id": "oficina-do-calor-20",
+      "chapter": "Radiação",
+      "title": "Superfície",
+      "situation": "Uma superfície adequada pode refletir parte da radiação incidente.",
+      "teach": "A radiação térmica transfere energia por ondas eletromagnéticas. Ela pode atravessar o vácuo e não exige contato entre os corpos.",
+      "example": "A energia do Sol chega à Terra atravessando o espaço.",
+      "action": "Encontre a peça «Reflexão de radiação» e leve-a ao professor.",
+      "correct": "Reflexão de radiação",
+      "objects": [
+        "Eliminação de toda troca",
+        "Reflexão de radiação",
+        "Criação de energia"
+      ],
+      "feedback": "A radiação térmica transfere energia por ondas eletromagnéticas. Ela pode atravessar o vácuo e não exige contato entre os corpos.",
+      "correction": "A radiação térmica transfere energia por ondas eletromagnéticas. Ela pode atravessar o vácuo e não exige contato entre os corpos.",
+      "visual": {}
+    },
+    {
+      "id": "oficina-do-calor-21",
+      "chapter": "Garrafa térmica",
+      "title": "Parede dupla",
+      "situation": "O projeto reduz contato entre as paredes.",
+      "teach": "Uma garrafa térmica combina recursos para reduzir transferências. O vácuo entre paredes reduz condução e convecção; superfícies refletoras reduzem trocas por radiação; a tampa limita trocas pela abertura.",
+      "example": "Uma caixa com tampa perde energia mais devagar que a mesma caixa aberta, em condições comparáveis.",
+      "action": "Encontre a peça «Espaço com vácuo» e leve-a ao professor.",
+      "correct": "Espaço com vácuo",
+      "objects": [
+        "Espaço com vácuo",
+        "Metal unindo tudo",
+        "Abertura permanente"
+      ],
+      "feedback": "Uma garrafa térmica combina recursos para reduzir transferências. O vácuo entre paredes reduz condução e convecção; superfícies refletoras reduzem trocas por radiação; a tampa limita trocas pela abertura.",
+      "correction": "Uma garrafa térmica combina recursos para reduzir transferências. O vácuo entre paredes reduz condução e convecção; superfícies refletoras reduzem trocas por radiação; a tampa limita trocas pela abertura.",
+      "visual": {}
+    },
+    {
+      "id": "oficina-do-calor-22",
+      "chapter": "Garrafa térmica",
+      "title": "Superfície refletora",
+      "situation": "O revestimento reflete parte da radiação térmica.",
+      "teach": "Uma garrafa térmica combina recursos para reduzir transferências. O vácuo entre paredes reduz condução e convecção; superfícies refletoras reduzem trocas por radiação; a tampa limita trocas pela abertura.",
+      "example": "Uma caixa com tampa perde energia mais devagar que a mesma caixa aberta, em condições comparáveis.",
+      "action": "Encontre a peça «Reduzir radiação» e leve-a ao professor.",
+      "correct": "Reduzir radiação",
+      "objects": [
+        "Aumentar convecção",
+        "Gerar frio",
+        "Reduzir radiação"
+      ],
+      "feedback": "Uma garrafa térmica combina recursos para reduzir transferências. O vácuo entre paredes reduz condução e convecção; superfícies refletoras reduzem trocas por radiação; a tampa limita trocas pela abertura.",
+      "correction": "Uma garrafa térmica combina recursos para reduzir transferências. O vácuo entre paredes reduz condução e convecção; superfícies refletoras reduzem trocas por radiação; a tampa limita trocas pela abertura.",
+      "visual": {}
+    },
+    {
+      "id": "oficina-do-calor-23",
+      "chapter": "Garrafa térmica",
+      "title": "Tampa",
+      "situation": "Uma abertura deixa o conteúdo trocar energia com o ambiente.",
+      "teach": "Uma garrafa térmica combina recursos para reduzir transferências. O vácuo entre paredes reduz condução e convecção; superfícies refletoras reduzem trocas por radiação; a tampa limita trocas pela abertura.",
+      "example": "Uma caixa com tampa perde energia mais devagar que a mesma caixa aberta, em condições comparáveis.",
+      "action": "Encontre a peça «Fechar com tampa adequada» e leve-a ao professor.",
+      "correct": "Fechar com tampa adequada",
+      "objects": [
+        "Retirar o isolamento",
+        "Fechar com tampa adequada",
+        "Manter aberta"
+      ],
+      "feedback": "Uma garrafa térmica combina recursos para reduzir transferências. O vácuo entre paredes reduz condução e convecção; superfícies refletoras reduzem trocas por radiação; a tampa limita trocas pela abertura.",
+      "correction": "Uma garrafa térmica combina recursos para reduzir transferências. O vácuo entre paredes reduz condução e convecção; superfícies refletoras reduzem trocas por radiação; a tampa limita trocas pela abertura.",
+      "visual": {}
+    },
+    {
+      "id": "oficina-do-calor-24",
+      "chapter": "Garrafa térmica",
+      "title": "Conjunto",
+      "situation": "Uma única peça não resolve todas as formas de transferência.",
+      "teach": "Uma garrafa térmica combina recursos para reduzir transferências. O vácuo entre paredes reduz condução e convecção; superfícies refletoras reduzem trocas por radiação; a tampa limita trocas pela abertura.",
+      "example": "Uma caixa com tampa perde energia mais devagar que a mesma caixa aberta, em condições comparáveis.",
+      "action": "Encontre a peça «Combinar estratégias» e leve-a ao professor.",
+      "correct": "Combinar estratégias",
+      "objects": [
+        "Combinar estratégias",
+        "Prometer isolamento perfeito",
+        "Ignorar a abertura"
+      ],
+      "feedback": "Uma garrafa térmica combina recursos para reduzir transferências. O vácuo entre paredes reduz condução e convecção; superfícies refletoras reduzem trocas por radiação; a tampa limita trocas pela abertura.",
+      "correction": "Uma garrafa térmica combina recursos para reduzir transferências. O vácuo entre paredes reduz condução e convecção; superfícies refletoras reduzem trocas por radiação; a tampa limita trocas pela abertura.",
+      "visual": {}
+    },
+    {
+      "id": "oficina-do-calor-25",
+      "chapter": "Comparar materiais",
+      "title": "Variável",
+      "situation": "O grupo compara coberturas diferentes em recipientes iguais.",
+      "teach": "Uma comparação justa muda uma variável de cada vez e mantém as demais semelhantes. Registre condições, tempo e temperatura sem realizar aquecimento perigoso.",
+      "example": "Para comparar duas capas, use recipientes iguais e a mesma temperatura inicial.",
+      "action": "Encontre a peça «Mudar só a cobertura» e leve-a ao professor.",
+      "correct": "Mudar só a cobertura",
+      "objects": [
+        "Mudar tudo",
+        "Inventar o resultado",
+        "Mudar só a cobertura"
+      ],
+      "feedback": "Uma comparação justa muda uma variável de cada vez e mantém as demais semelhantes. Registre condições, tempo e temperatura sem realizar aquecimento perigoso.",
+      "correction": "Uma comparação justa muda uma variável de cada vez e mantém as demais semelhantes. Registre condições, tempo e temperatura sem realizar aquecimento perigoso.",
+      "visual": {}
+    },
+    {
+      "id": "oficina-do-calor-26",
+      "chapter": "Comparar materiais",
+      "title": "Início",
+      "situation": "Um recipiente começou muito mais quente que o outro.",
+      "teach": "Uma comparação justa muda uma variável de cada vez e mantém as demais semelhantes. Registre condições, tempo e temperatura sem realizar aquecimento perigoso.",
+      "example": "Para comparar duas capas, use recipientes iguais e a mesma temperatura inicial.",
+      "action": "Encontre a peça «Igualar condições iniciais» e leve-a ao professor.",
+      "correct": "Igualar condições iniciais",
+      "objects": [
+        "Comparar só a cor",
+        "Igualar condições iniciais",
+        "Ignorar a diferença"
+      ],
+      "feedback": "Uma comparação justa muda uma variável de cada vez e mantém as demais semelhantes. Registre condições, tempo e temperatura sem realizar aquecimento perigoso.",
+      "correction": "Uma comparação justa muda uma variável de cada vez e mantém as demais semelhantes. Registre condições, tempo e temperatura sem realizar aquecimento perigoso.",
+      "visual": {}
+    },
+    {
+      "id": "oficina-do-calor-27",
+      "chapter": "Comparar materiais",
+      "title": "Tempo",
+      "situation": "Dois recipientes foram medidos após intervalos diferentes.",
+      "teach": "Uma comparação justa muda uma variável de cada vez e mantém as demais semelhantes. Registre condições, tempo e temperatura sem realizar aquecimento perigoso.",
+      "example": "Para comparar duas capas, use recipientes iguais e a mesma temperatura inicial.",
+      "action": "Encontre a peça «Mesmo intervalo» e leve-a ao professor.",
+      "correct": "Mesmo intervalo",
+      "objects": [
+        "Mesmo intervalo",
+        "Tempos aleatórios",
+        "Sem relógio"
+      ],
+      "feedback": "Uma comparação justa muda uma variável de cada vez e mantém as demais semelhantes. Registre condições, tempo e temperatura sem realizar aquecimento perigoso.",
+      "correction": "Uma comparação justa muda uma variável de cada vez e mantém as demais semelhantes. Registre condições, tempo e temperatura sem realizar aquecimento perigoso.",
+      "visual": {}
+    },
+    {
+      "id": "oficina-do-calor-28",
+      "chapter": "Comparar materiais",
+      "title": "Registro",
+      "situation": "O grupo precisa sustentar a comparação.",
+      "teach": "Uma comparação justa muda uma variável de cada vez e mantém as demais semelhantes. Registre condições, tempo e temperatura sem realizar aquecimento perigoso.",
+      "example": "Para comparar duas capas, use recipientes iguais e a mesma temperatura inicial.",
+      "action": "Encontre a peça «Tabela de temperaturas» e leve-a ao professor.",
+      "correct": "Tabela de temperaturas",
+      "objects": [
+        "Só preferência pessoal",
+        "Memória sem medidas",
+        "Tabela de temperaturas"
+      ],
+      "feedback": "Uma comparação justa muda uma variável de cada vez e mantém as demais semelhantes. Registre condições, tempo e temperatura sem realizar aquecimento perigoso.",
+      "correction": "Uma comparação justa muda uma variável de cada vez e mantém as demais semelhantes. Registre condições, tempo e temperatura sem realizar aquecimento perigoso.",
+      "visual": {}
+    },
+    {
+      "id": "oficina-do-calor-29",
+      "chapter": "Projeto e revisão",
+      "title": "Transferir",
+      "situation": "Uma peça deve facilitar a transferência de calor.",
+      "teach": "Escolha um material a partir da função e das evidências. Um bom condutor é útil para transferir energia; um isolante, para retardar a troca. Nenhum material é a melhor escolha para tudo.",
+      "example": "Um utensílio pode ter corpo metálico e cabo isolante porque as funções são diferentes.",
+      "action": "Encontre a peça «Material condutor» e leve-a ao professor.",
+      "correct": "Material condutor",
+      "objects": [
+        "Abertura sem peça",
+        "Material condutor",
+        "Isolante espesso"
+      ],
+      "feedback": "Escolha um material a partir da função e das evidências. Um bom condutor é útil para transferir energia; um isolante, para retardar a troca. Nenhum material é a melhor escolha para tudo.",
+      "correction": "Escolha um material a partir da função e das evidências. Um bom condutor é útil para transferir energia; um isolante, para retardar a troca. Nenhum material é a melhor escolha para tudo.",
+      "visual": {}
+    },
+    {
+      "id": "oficina-do-calor-30",
+      "chapter": "Projeto e revisão",
+      "title": "Conservar",
+      "situation": "Uma caixa deve retardar o aquecimento do conteúdo frio.",
+      "teach": "Escolha um material a partir da função e das evidências. Um bom condutor é útil para transferir energia; um isolante, para retardar a troca. Nenhum material é a melhor escolha para tudo.",
+      "example": "Um utensílio pode ter corpo metálico e cabo isolante porque as funções são diferentes.",
+      "action": "Encontre a peça «Material isolante» e leve-a ao professor.",
+      "correct": "Material isolante",
+      "objects": [
+        "Material isolante",
+        "Parede condutora fina",
+        "Tampa removida"
+      ],
+      "feedback": "Escolha um material a partir da função e das evidências. Um bom condutor é útil para transferir energia; um isolante, para retardar a troca. Nenhum material é a melhor escolha para tudo.",
+      "correction": "Escolha um material a partir da função e das evidências. Um bom condutor é útil para transferir energia; um isolante, para retardar a troca. Nenhum material é a melhor escolha para tudo.",
+      "visual": {}
+    },
+    {
+      "id": "oficina-do-calor-31",
+      "chapter": "Projeto e revisão",
+      "title": "Rever",
+      "situation": "O resultado não correspondeu ao previsto.",
+      "teach": "Escolha um material a partir da função e das evidências. Um bom condutor é útil para transferir energia; um isolante, para retardar a troca. Nenhum material é a melhor escolha para tudo.",
+      "example": "Um utensílio pode ter corpo metálico e cabo isolante porque as funções são diferentes.",
+      "action": "Encontre a peça «Rever hipótese e condições» e leve-a ao professor.",
+      "correct": "Rever hipótese e condições",
+      "objects": [
+        "Apagar dados",
+        "Declarar sucesso",
+        "Rever hipótese e condições"
+      ],
+      "feedback": "Escolha um material a partir da função e das evidências. Um bom condutor é útil para transferir energia; um isolante, para retardar a troca. Nenhum material é a melhor escolha para tudo.",
+      "correction": "Escolha um material a partir da função e das evidências. Um bom condutor é útil para transferir energia; um isolante, para retardar a troca. Nenhum material é a melhor escolha para tudo.",
+      "visual": {}
+    },
+    {
+      "id": "oficina-do-calor-32",
+      "chapter": "Projeto e revisão",
+      "title": "Síntese",
+      "situation": "O mural reúne os três modos de propagação.",
+      "teach": "Escolha um material a partir da função e das evidências. Um bom condutor é útil para transferir energia; um isolante, para retardar a troca. Nenhum material é a melhor escolha para tudo.",
+      "example": "Um utensílio pode ter corpo metálico e cabo isolante porque as funções são diferentes.",
+      "action": "Encontre a peça «Condução, convecção e radiação» e leve-a ao professor.",
+      "correct": "Condução, convecção e radiação",
+      "objects": [
+        "Rotação e translação",
+        "Condução, convecção e radiação",
+        "Só temperatura e peso"
+      ],
+      "feedback": "Escolha um material a partir da função e das evidências. Um bom condutor é útil para transferir energia; um isolante, para retardar a troca. Nenhum material é a melhor escolha para tudo.",
+      "correction": "Escolha um material a partir da função e das evidências. Um bom condutor é útil para transferir energia; um isolante, para retardar a troca. Nenhum material é a melhor escolha para tudo.",
+      "visual": {}
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "O metal costuma ser bom condutor de calor?",
+      "options": [
+        "Sim.",
+        "Não."
+      ],
+      "answer": 0,
+      "feedback": "Sim. Metais costumam conduzir calor bem.",
+      "hint": "Lembre da colher metálica."
+    },
+    {
+      "prompt": "Correntes de água são exemplo de qual processo?",
+      "options": [
+        "Convecção.",
+        "Translação."
+      ],
+      "answer": 0,
+      "feedback": "Convecção envolve movimento do fluido.",
+      "hint": "Lembre da água subindo no modelo."
+    },
+    {
+      "prompt": "O isolante reduz a rapidez da troca de calor?",
+      "options": [
+        "Não.",
+        "Sim."
+      ],
+      "answer": 1,
+      "feedback": "Sim. Reduz a taxa, sem impedir toda troca.",
+      "hint": "Lembre da caixa térmica."
+    }
+  ],
+  "summary": "Calor é energia em transferência. Condução ocorre na matéria, convecção envolve fluidos em movimento e radiação usa ondas eletromagnéticas. A escolha do material depende da função."
+}

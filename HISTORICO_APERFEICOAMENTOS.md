@@ -1,3 +1,7 @@
+## 3.10.1 — 02/12/2026 — Quatro aulas jogáveis de quinta
+
+Produzidas para o horário confirmado da192,171,162 e172. Adaptador central com32 missões,96 exemplos e apoio96+96; testes DOM de512 missões e768 associações/frases, erro e correção, devolutiva e relatórios. PDFs ilustrados e aula expositiva separada. Publicação solicitada com pendências de homologação física/em sala e planos específicos171/172. Sem migração de sessões anteriores. Ver projetos/quintas-jogaveis/COMPOSICAO.md.
+
 ## 3.10.0 — 02/12/2026 — Aula jogável como percurso de descobertas
 Pedido do Prof. André: registrar a modalidade para futuras aulas; personagens escolares aprimorados, caixas de diálogo com ouvir, missões com saltos/plataformas e transporte de mensagens/objetos. Informações surgem durante o percurso e poucas perguntas muito fáceis ficam para o final. Mecânica e acessibilidade documentadas no adendo; não migra aulas ou notas. Novo adaptador em piloto separado para discussão. Licenças Phaser MIT, recursos Kenney CC0 e projeto Godot Kenney MIT/CC0 consultadas em fontes primárias. Base do Prompt Mestre 3.9.0 preservada para manter hashes legados.
 

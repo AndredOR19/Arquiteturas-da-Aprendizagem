@@ -1,0 +1,649 @@
+{
+  "id": "observatorio-das-sombras",
+  "version": "1.0.0",
+  "route": "principal",
+  "kind": "solar",
+  "title": "Observatório das Sombras",
+  "grade": "6º ano",
+  "subject": "Práticas Experimentais",
+  "tagline": "O pátio guarda pistas do movimento da Terra.",
+  "intro": "Explore um observatório escolar, recolha instrumentos e reconstrua as descobertas de um gnômon.",
+  "record": "Observar e comparar sombras em um gnômon; registrar horário, posição e comprimento; relacionar variações diárias à rotação da Terra e variações anuais à translação e à inclinação do eixo. Utilizar modelos e dados simulados, diferenciando observação e explicação.",
+  "context": "Tema previsto no planejamento da turma 162 para 03/12. Dados numéricos são simulações didáticas, não medições realizadas em Vacaria. Nunca observar o Sol diretamente.",
+  "palette": [
+    "#b5dce0",
+    "#fae8bd",
+    "#e5d3aa",
+    "#957853",
+    "#72a496"
+  ],
+  "sceneLabels": [
+    "PÁTIO DO GNÔMON",
+    "SALA DO SOL",
+    "OBSERVATÓRIO",
+    "MESA DOS REGISTROS"
+  ],
+  "skills": [
+    {
+      "code": "EF06CI14",
+      "text": "Inferir que as mudanças na sombra de uma vara (gnômon) ao longo do dia em diferentes períodos do ano são uma evidência dos movimentos relativos entre a Terra e o Sol, que podem ser explicados por meio dos movimentos de rotação e translação da Terra e da inclinação de seu eixo de rotação em relação ao plano de sua órbita em torno do Sol."
+    }
+  ],
+  "sources": [
+    {
+      "title": "MEC — BNCC, Ensino Fundamental",
+      "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf"
+    }
+  ],
+  "missions": [
+    {
+      "id": "observatorio-das-sombras-01",
+      "chapter": "Montar o gnômon",
+      "title": "Haste",
+      "situation": "A equipe precisa de um objeto que bloqueie parte da luz.",
+      "teach": "Um gnômon é uma haste que projeta sombra. Para comparar medidas, mantenha a haste vertical, a base estável e o mesmo local.",
+      "example": "Um lápis bem preso numa base permite acompanhar a sombra sem mudar o instrumento.",
+      "action": "Encontre a peça «Haste opaca» e leve-a ao professor.",
+      "correct": "Haste opaca",
+      "objects": [
+        "Folha transparente",
+        "Reflexo na água",
+        "Haste opaca"
+      ],
+      "feedback": "Um gnômon é uma haste que projeta sombra. Para comparar medidas, mantenha a haste vertical, a base estável e o mesmo local.",
+      "correction": "Um gnômon é uma haste que projeta sombra. Para comparar medidas, mantenha a haste vertical, a base estável e o mesmo local.",
+      "visual": {}
+    },
+    {
+      "id": "observatorio-das-sombras-02",
+      "chapter": "Montar o gnômon",
+      "title": "Base",
+      "situation": "O vento pode deslocar o instrumento e atrapalhar a comparação.",
+      "teach": "Um gnômon é uma haste que projeta sombra. Para comparar medidas, mantenha a haste vertical, a base estável e o mesmo local.",
+      "example": "Um lápis bem preso numa base permite acompanhar a sombra sem mudar o instrumento.",
+      "action": "Encontre a peça «Base estável» e leve-a ao professor.",
+      "correct": "Base estável",
+      "objects": [
+        "Haste na mão",
+        "Base estável",
+        "Base solta"
+      ],
+      "feedback": "Um gnômon é uma haste que projeta sombra. Para comparar medidas, mantenha a haste vertical, a base estável e o mesmo local.",
+      "correction": "Um gnômon é uma haste que projeta sombra. Para comparar medidas, mantenha a haste vertical, a base estável e o mesmo local.",
+      "visual": {}
+    },
+    {
+      "id": "observatorio-das-sombras-03",
+      "chapter": "Montar o gnômon",
+      "title": "Vertical",
+      "situation": "A haste inclinada mudou entre duas observações.",
+      "teach": "Um gnômon é uma haste que projeta sombra. Para comparar medidas, mantenha a haste vertical, a base estável e o mesmo local.",
+      "example": "Um lápis bem preso numa base permite acompanhar a sombra sem mudar o instrumento.",
+      "action": "Encontre a peça «Manter a haste vertical» e leve-a ao professor.",
+      "correct": "Manter a haste vertical",
+      "objects": [
+        "Manter a haste vertical",
+        "Inclinar a cada medida",
+        "Mover a base"
+      ],
+      "feedback": "Um gnômon é uma haste que projeta sombra. Para comparar medidas, mantenha a haste vertical, a base estável e o mesmo local.",
+      "correction": "Um gnômon é uma haste que projeta sombra. Para comparar medidas, mantenha a haste vertical, a base estável e o mesmo local.",
+      "visual": {}
+    },
+    {
+      "id": "observatorio-das-sombras-04",
+      "chapter": "Montar o gnômon",
+      "title": "Local",
+      "situation": "O grupo quer comparar observações ao longo do dia.",
+      "teach": "Um gnômon é uma haste que projeta sombra. Para comparar medidas, mantenha a haste vertical, a base estável e o mesmo local.",
+      "example": "Um lápis bem preso numa base permite acompanhar a sombra sem mudar o instrumento.",
+      "action": "Encontre a peça «Mesmo local» e leve-a ao professor.",
+      "correct": "Mesmo local",
+      "objects": [
+        "Um local por medida",
+        "Só memória",
+        "Mesmo local"
+      ],
+      "feedback": "Um gnômon é uma haste que projeta sombra. Para comparar medidas, mantenha a haste vertical, a base estável e o mesmo local.",
+      "correction": "Um gnômon é uma haste que projeta sombra. Para comparar medidas, mantenha a haste vertical, a base estável e o mesmo local.",
+      "visual": {}
+    },
+    {
+      "id": "observatorio-das-sombras-05",
+      "chapter": "Luz e sombra",
+      "title": "Sol à direita",
+      "situation": "No desenho do observatório, a fonte de luz está à direita da haste.",
+      "teach": "A luz que encontra um objeto opaco é bloqueada em parte. A sombra aparece no lado oposto à fonte de luz.",
+      "example": "Se uma lanterna está à esquerda da haste, a sombra aparece à direita.",
+      "action": "Encontre a peça «Sombra à esquerda» e leve-a ao professor.",
+      "correct": "Sombra à esquerda",
+      "objects": [
+        "Sem sombra sempre",
+        "Sombra à esquerda",
+        "Sombra à direita"
+      ],
+      "feedback": "A luz que encontra um objeto opaco é bloqueada em parte. A sombra aparece no lado oposto à fonte de luz.",
+      "correction": "A luz que encontra um objeto opaco é bloqueada em parte. A sombra aparece no lado oposto à fonte de luz.",
+      "visual": {}
+    },
+    {
+      "id": "observatorio-das-sombras-06",
+      "chapter": "Luz e sombra",
+      "title": "Lanterna à esquerda",
+      "situation": "Na maquete, a lanterna foi colocada à esquerda.",
+      "teach": "A luz que encontra um objeto opaco é bloqueada em parte. A sombra aparece no lado oposto à fonte de luz.",
+      "example": "Se uma lanterna está à esquerda da haste, a sombra aparece à direita.",
+      "action": "Encontre a peça «Sombra à direita» e leve-a ao professor.",
+      "correct": "Sombra à direita",
+      "objects": [
+        "Sombra à direita",
+        "Sombra à esquerda",
+        "Luz atravessa a haste"
+      ],
+      "feedback": "A luz que encontra um objeto opaco é bloqueada em parte. A sombra aparece no lado oposto à fonte de luz.",
+      "correction": "A luz que encontra um objeto opaco é bloqueada em parte. A sombra aparece no lado oposto à fonte de luz.",
+      "visual": {}
+    },
+    {
+      "id": "observatorio-das-sombras-07",
+      "chapter": "Luz e sombra",
+      "title": "Fonte e obstáculo",
+      "situation": "Para formar a sombra, a equipe monta o conjunto.",
+      "teach": "A luz que encontra um objeto opaco é bloqueada em parte. A sombra aparece no lado oposto à fonte de luz.",
+      "example": "Se uma lanterna está à esquerda da haste, a sombra aparece à direita.",
+      "action": "Encontre a peça «Luz e objeto opaco» e leve-a ao professor.",
+      "correct": "Luz e objeto opaco",
+      "objects": [
+        "Som e papel",
+        "Só um relógio",
+        "Luz e objeto opaco"
+      ],
+      "feedback": "A luz que encontra um objeto opaco é bloqueada em parte. A sombra aparece no lado oposto à fonte de luz.",
+      "correction": "A luz que encontra um objeto opaco é bloqueada em parte. A sombra aparece no lado oposto à fonte de luz.",
+      "visual": {}
+    },
+    {
+      "id": "observatorio-das-sombras-08",
+      "chapter": "Luz e sombra",
+      "title": "Mapa da sombra",
+      "situation": "Um colega marcou a sombra voltada para a fonte.",
+      "teach": "A luz que encontra um objeto opaco é bloqueada em parte. A sombra aparece no lado oposto à fonte de luz.",
+      "example": "Se uma lanterna está à esquerda da haste, a sombra aparece à direita.",
+      "action": "Encontre a peça «Lado oposto à luz» e leve-a ao professor.",
+      "correct": "Lado oposto à luz",
+      "objects": [
+        "Direção aleatória",
+        "Lado oposto à luz",
+        "Mesmo lado da luz"
+      ],
+      "feedback": "A luz que encontra um objeto opaco é bloqueada em parte. A sombra aparece no lado oposto à fonte de luz.",
+      "correction": "A luz que encontra um objeto opaco é bloqueada em parte. A sombra aparece no lado oposto à fonte de luz.",
+      "visual": {}
+    },
+    {
+      "id": "observatorio-das-sombras-09",
+      "chapter": "Altura da luz",
+      "title": "Luz baixa",
+      "situation": "A lanterna está baixa em relação à haste.",
+      "teach": "Com a mesma haste, uma fonte mais baixa costuma produzir sombra mais longa; mais alta, sombra mais curta. A direção também depende da posição da fonte.",
+      "example": "Numa maquete, levantar a lanterna mantendo o resto estável encurta a sombra.",
+      "action": "Encontre a peça «Sombra longa» e leve-a ao professor.",
+      "correct": "Sombra longa",
+      "objects": [
+        "Sombra longa",
+        "Sombra sempre nula",
+        "Sombra menor sempre"
+      ],
+      "feedback": "Com a mesma haste, uma fonte mais baixa costuma produzir sombra mais longa; mais alta, sombra mais curta. A direção também depende da posição da fonte.",
+      "correction": "Com a mesma haste, uma fonte mais baixa costuma produzir sombra mais longa; mais alta, sombra mais curta. A direção também depende da posição da fonte.",
+      "visual": {}
+    },
+    {
+      "id": "observatorio-das-sombras-10",
+      "chapter": "Altura da luz",
+      "title": "Luz alta",
+      "situation": "A lanterna foi elevada na maquete.",
+      "teach": "Com a mesma haste, uma fonte mais baixa costuma produzir sombra mais longa; mais alta, sombra mais curta. A direção também depende da posição da fonte.",
+      "example": "Numa maquete, levantar a lanterna mantendo o resto estável encurta a sombra.",
+      "action": "Encontre a peça «Sombra mais curta» e leve-a ao professor.",
+      "correct": "Sombra mais curta",
+      "objects": [
+        "Sombra mais longa",
+        "A haste mudou de tamanho",
+        "Sombra mais curta"
+      ],
+      "feedback": "Com a mesma haste, uma fonte mais baixa costuma produzir sombra mais longa; mais alta, sombra mais curta. A direção também depende da posição da fonte.",
+      "correction": "Com a mesma haste, uma fonte mais baixa costuma produzir sombra mais longa; mais alta, sombra mais curta. A direção também depende da posição da fonte.",
+      "visual": {}
+    },
+    {
+      "id": "observatorio-das-sombras-11",
+      "chapter": "Altura da luz",
+      "title": "Comparar",
+      "situation": "Duas fotos mostram a mesma haste e alturas diferentes da luz.",
+      "teach": "Com a mesma haste, uma fonte mais baixa costuma produzir sombra mais longa; mais alta, sombra mais curta. A direção também depende da posição da fonte.",
+      "example": "Numa maquete, levantar a lanterna mantendo o resto estável encurta a sombra.",
+      "action": "Encontre a peça «Comparar a altura da fonte» e leve-a ao professor.",
+      "correct": "Comparar a altura da fonte",
+      "objects": [
+        "Ignorar a iluminação",
+        "Comparar a altura da fonte",
+        "Trocar a haste"
+      ],
+      "feedback": "Com a mesma haste, uma fonte mais baixa costuma produzir sombra mais longa; mais alta, sombra mais curta. A direção também depende da posição da fonte.",
+      "correction": "Com a mesma haste, uma fonte mais baixa costuma produzir sombra mais longa; mais alta, sombra mais curta. A direção também depende da posição da fonte.",
+      "visual": {}
+    },
+    {
+      "id": "observatorio-das-sombras-12",
+      "chapter": "Altura da luz",
+      "title": "Cuidado",
+      "situation": "A sombra encurtou, mas ninguém anotou a posição da luz.",
+      "teach": "Com a mesma haste, uma fonte mais baixa costuma produzir sombra mais longa; mais alta, sombra mais curta. A direção também depende da posição da fonte.",
+      "example": "Numa maquete, levantar a lanterna mantendo o resto estável encurta a sombra.",
+      "action": "Encontre a peça «Registrar as condições» e leve-a ao professor.",
+      "correct": "Registrar as condições",
+      "objects": [
+        "Registrar as condições",
+        "Afirmar qualquer causa",
+        "Apagar a observação"
+      ],
+      "feedback": "Com a mesma haste, uma fonte mais baixa costuma produzir sombra mais longa; mais alta, sombra mais curta. A direção também depende da posição da fonte.",
+      "correction": "Com a mesma haste, uma fonte mais baixa costuma produzir sombra mais longa; mais alta, sombra mais curta. A direção também depende da posição da fonte.",
+      "visual": {}
+    },
+    {
+      "id": "observatorio-das-sombras-13",
+      "chapter": "Medir e registrar",
+      "title": "Régua",
+      "situation": "O grupo quer medir o comprimento da sombra.",
+      "teach": "Uma medida ganha sentido com horário, unidade e condições de observação. Use o mesmo instrumento e compare dados registrados.",
+      "example": "Um registro completo pode dizer: 9h, sombra de 24 cm, mesma haste e local.",
+      "action": "Encontre a peça «Régua em centímetros» e leve-a ao professor.",
+      "correct": "Régua em centímetros",
+      "objects": [
+        "Balança",
+        "Termômetro",
+        "Régua em centímetros"
+      ],
+      "feedback": "Uma medida ganha sentido com horário, unidade e condições de observação. Use o mesmo instrumento e compare dados registrados.",
+      "correction": "Uma medida ganha sentido com horário, unidade e condições de observação. Use o mesmo instrumento e compare dados registrados.",
+      "visual": {}
+    },
+    {
+      "id": "observatorio-das-sombras-14",
+      "chapter": "Medir e registrar",
+      "title": "Hora",
+      "situation": "Uma tabela tem comprimentos, mas não tem quando foram medidos.",
+      "teach": "Uma medida ganha sentido com horário, unidade e condições de observação. Use o mesmo instrumento e compare dados registrados.",
+      "example": "Um registro completo pode dizer: 9h, sombra de 24 cm, mesma haste e local.",
+      "action": "Encontre a peça «Anotar o horário» e leve-a ao professor.",
+      "correct": "Anotar o horário",
+      "objects": [
+        "Apagar a unidade",
+        "Anotar o horário",
+        "Inventar a hora"
+      ],
+      "feedback": "Uma medida ganha sentido com horário, unidade e condições de observação. Use o mesmo instrumento e compare dados registrados.",
+      "correction": "Uma medida ganha sentido com horário, unidade e condições de observação. Use o mesmo instrumento e compare dados registrados.",
+      "visual": {}
+    },
+    {
+      "id": "observatorio-das-sombras-15",
+      "chapter": "Medir e registrar",
+      "title": "Unidade",
+      "situation": "Uma anotação diz apenas “sombra 18”.",
+      "teach": "Uma medida ganha sentido com horário, unidade e condições de observação. Use o mesmo instrumento e compare dados registrados.",
+      "example": "Um registro completo pode dizer: 9h, sombra de 24 cm, mesma haste e local.",
+      "action": "Encontre a peça «Acrescentar cm» e leve-a ao professor.",
+      "correct": "Acrescentar cm",
+      "objects": [
+        "Acrescentar cm",
+        "Chamar de 18 horas",
+        "Omitir a medida"
+      ],
+      "feedback": "Uma medida ganha sentido com horário, unidade e condições de observação. Use o mesmo instrumento e compare dados registrados.",
+      "correction": "Uma medida ganha sentido com horário, unidade e condições de observação. Use o mesmo instrumento e compare dados registrados.",
+      "visual": {}
+    },
+    {
+      "id": "observatorio-das-sombras-16",
+      "chapter": "Medir e registrar",
+      "title": "Comparação justa",
+      "situation": "Dois grupos usaram hastes de tamanhos diferentes.",
+      "teach": "Uma medida ganha sentido com horário, unidade e condições de observação. Use o mesmo instrumento e compare dados registrados.",
+      "example": "Um registro completo pode dizer: 9h, sombra de 24 cm, mesma haste e local.",
+      "action": "Encontre a peça «Comparar mesmas condições» e leve-a ao professor.",
+      "correct": "Comparar mesmas condições",
+      "objects": [
+        "Ignorar as hastes",
+        "Concluir só pelo número",
+        "Comparar mesmas condições"
+      ],
+      "feedback": "Uma medida ganha sentido com horário, unidade e condições de observação. Use o mesmo instrumento e compare dados registrados.",
+      "correction": "Uma medida ganha sentido com horário, unidade e condições de observação. Use o mesmo instrumento e compare dados registrados.",
+      "visual": {}
+    },
+    {
+      "id": "observatorio-das-sombras-17",
+      "chapter": "Tabela simulada",
+      "title": "Menor medida",
+      "situation": "Compare 30, 18, 12 e 22 centímetros.",
+      "teach": "Na tabela simulada do observatório, a sombra mede 30 cm às 8h, 18 cm às 10h, 12 cm às 12h e 22 cm às 15h. São dados de exemplo, não regra universal.",
+      "example": "Em outra tabela, 9 cm é menor que 14 cm: a menor medida indica a sombra mais curta daquele conjunto.",
+      "action": "Encontre a peça «12 cm» e leve-a ao professor.",
+      "correct": "12 cm",
+      "objects": [
+        "22 cm",
+        "12 cm",
+        "30 cm"
+      ],
+      "feedback": "Na tabela simulada do observatório, a sombra mede 30 cm às 8h, 18 cm às 10h, 12 cm às 12h e 22 cm às 15h. São dados de exemplo, não regra universal.",
+      "correction": "Na tabela simulada do observatório, a sombra mede 30 cm às 8h, 18 cm às 10h, 12 cm às 12h e 22 cm às 15h. São dados de exemplo, não regra universal.",
+      "visual": {}
+    },
+    {
+      "id": "observatorio-das-sombras-18",
+      "chapter": "Tabela simulada",
+      "title": "Horário da menor",
+      "situation": "A menor sombra da tabela simulada mede 12 cm.",
+      "teach": "Na tabela simulada do observatório, a sombra mede 30 cm às 8h, 18 cm às 10h, 12 cm às 12h e 22 cm às 15h. São dados de exemplo, não regra universal.",
+      "example": "Em outra tabela, 9 cm é menor que 14 cm: a menor medida indica a sombra mais curta daquele conjunto.",
+      "action": "Encontre a peça «12h» e leve-a ao professor.",
+      "correct": "12h",
+      "objects": [
+        "12h",
+        "8h",
+        "15h"
+      ],
+      "feedback": "Na tabela simulada do observatório, a sombra mede 30 cm às 8h, 18 cm às 10h, 12 cm às 12h e 22 cm às 15h. São dados de exemplo, não regra universal.",
+      "correction": "Na tabela simulada do observatório, a sombra mede 30 cm às 8h, 18 cm às 10h, 12 cm às 12h e 22 cm às 15h. São dados de exemplo, não regra universal.",
+      "visual": {}
+    },
+    {
+      "id": "observatorio-das-sombras-19",
+      "chapter": "Tabela simulada",
+      "title": "Manhã",
+      "situation": "Entre 8h e 10h, a sombra passou de 30 para 18 cm.",
+      "teach": "Na tabela simulada do observatório, a sombra mede 30 cm às 8h, 18 cm às 10h, 12 cm às 12h e 22 cm às 15h. São dados de exemplo, não regra universal.",
+      "example": "Em outra tabela, 9 cm é menor que 14 cm: a menor medida indica a sombra mais curta daquele conjunto.",
+      "action": "Encontre a peça «A sombra diminuiu» e leve-a ao professor.",
+      "correct": "A sombra diminuiu",
+      "objects": [
+        "A sombra aumentou",
+        "A haste sumiu",
+        "A sombra diminuiu"
+      ],
+      "feedback": "Na tabela simulada do observatório, a sombra mede 30 cm às 8h, 18 cm às 10h, 12 cm às 12h e 22 cm às 15h. São dados de exemplo, não regra universal.",
+      "correction": "Na tabela simulada do observatório, a sombra mede 30 cm às 8h, 18 cm às 10h, 12 cm às 12h e 22 cm às 15h. São dados de exemplo, não regra universal.",
+      "visual": {}
+    },
+    {
+      "id": "observatorio-das-sombras-20",
+      "chapter": "Tabela simulada",
+      "title": "Tarde",
+      "situation": "Entre 12h e 15h, a sombra passou de 12 para 22 cm.",
+      "teach": "Na tabela simulada do observatório, a sombra mede 30 cm às 8h, 18 cm às 10h, 12 cm às 12h e 22 cm às 15h. São dados de exemplo, não regra universal.",
+      "example": "Em outra tabela, 9 cm é menor que 14 cm: a menor medida indica a sombra mais curta daquele conjunto.",
+      "action": "Encontre a peça «A sombra aumentou» e leve-a ao professor.",
+      "correct": "A sombra aumentou",
+      "objects": [
+        "Não houve mudança",
+        "A sombra aumentou",
+        "A sombra diminuiu"
+      ],
+      "feedback": "Na tabela simulada do observatório, a sombra mede 30 cm às 8h, 18 cm às 10h, 12 cm às 12h e 22 cm às 15h. São dados de exemplo, não regra universal.",
+      "correction": "Na tabela simulada do observatório, a sombra mede 30 cm às 8h, 18 cm às 10h, 12 cm às 12h e 22 cm às 15h. São dados de exemplo, não regra universal.",
+      "visual": {}
+    },
+    {
+      "id": "observatorio-das-sombras-21",
+      "chapter": "Rotação da Terra",
+      "title": "Eixo",
+      "situation": "A maquete mostra a Terra girando em torno de si.",
+      "teach": "A Terra gira em torno de seu eixo. Essa rotação ajuda a explicar o movimento aparente diário do Sol e a mudança das sombras ao longo do dia.",
+      "example": "Ao girar um globo diante de uma lanterna fixa, um lugar passa por posições iluminadas e escuras.",
+      "action": "Encontre a peça «Rotação» e leve-a ao professor.",
+      "correct": "Rotação",
+      "objects": [
+        "Rotação",
+        "Translação",
+        "Mudança da haste"
+      ],
+      "feedback": "A Terra gira em torno de seu eixo. Essa rotação ajuda a explicar o movimento aparente diário do Sol e a mudança das sombras ao longo do dia.",
+      "correction": "A Terra gira em torno de seu eixo. Essa rotação ajuda a explicar o movimento aparente diário do Sol e a mudança das sombras ao longo do dia.",
+      "visual": {}
+    },
+    {
+      "id": "observatorio-das-sombras-22",
+      "chapter": "Rotação da Terra",
+      "title": "Dia e noite",
+      "situation": "Um ponto do globo entra e sai da região iluminada.",
+      "teach": "A Terra gira em torno de seu eixo. Essa rotação ajuda a explicar o movimento aparente diário do Sol e a mudança das sombras ao longo do dia.",
+      "example": "Ao girar um globo diante de uma lanterna fixa, um lugar passa por posições iluminadas e escuras.",
+      "action": "Encontre a peça «Alternância dia e noite» e leve-a ao professor.",
+      "correct": "Alternância dia e noite",
+      "objects": [
+        "Sol apagando",
+        "Lua criando o dia",
+        "Alternância dia e noite"
+      ],
+      "feedback": "A Terra gira em torno de seu eixo. Essa rotação ajuda a explicar o movimento aparente diário do Sol e a mudança das sombras ao longo do dia.",
+      "correction": "A Terra gira em torno de seu eixo. Essa rotação ajuda a explicar o movimento aparente diário do Sol e a mudança das sombras ao longo do dia.",
+      "visual": {}
+    },
+    {
+      "id": "observatorio-das-sombras-23",
+      "chapter": "Rotação da Terra",
+      "title": "Movimento aparente",
+      "situation": "No pátio, o Sol parece mudar de posição ao longo do dia.",
+      "teach": "A Terra gira em torno de seu eixo. Essa rotação ajuda a explicar o movimento aparente diário do Sol e a mudança das sombras ao longo do dia.",
+      "example": "Ao girar um globo diante de uma lanterna fixa, um lugar passa por posições iluminadas e escuras.",
+      "action": "Encontre a peça «Relacionar à rotação» e leve-a ao professor.",
+      "correct": "Relacionar à rotação",
+      "objects": [
+        "Haste cresce sozinha",
+        "Relacionar à rotação",
+        "Terra parada sempre"
+      ],
+      "feedback": "A Terra gira em torno de seu eixo. Essa rotação ajuda a explicar o movimento aparente diário do Sol e a mudança das sombras ao longo do dia.",
+      "correction": "A Terra gira em torno de seu eixo. Essa rotação ajuda a explicar o movimento aparente diário do Sol e a mudança das sombras ao longo do dia.",
+      "visual": {}
+    },
+    {
+      "id": "observatorio-das-sombras-24",
+      "chapter": "Rotação da Terra",
+      "title": "Modelo",
+      "situation": "A equipe vai representar a mudança diária de iluminação.",
+      "teach": "A Terra gira em torno de seu eixo. Essa rotação ajuda a explicar o movimento aparente diário do Sol e a mudança das sombras ao longo do dia.",
+      "example": "Ao girar um globo diante de uma lanterna fixa, um lugar passa por posições iluminadas e escuras.",
+      "action": "Encontre a peça «Girar o globo» e leve-a ao professor.",
+      "correct": "Girar o globo",
+      "objects": [
+        "Girar o globo",
+        "Apagar a lanterna a cada hora",
+        "Mover só a régua"
+      ],
+      "feedback": "A Terra gira em torno de seu eixo. Essa rotação ajuda a explicar o movimento aparente diário do Sol e a mudança das sombras ao longo do dia.",
+      "correction": "A Terra gira em torno de seu eixo. Essa rotação ajuda a explicar o movimento aparente diário do Sol e a mudança das sombras ao longo do dia.",
+      "visual": {}
+    },
+    {
+      "id": "observatorio-das-sombras-25",
+      "chapter": "Ano e inclinação",
+      "title": "Órbita",
+      "situation": "A maquete mostra a Terra dando a volta ao redor do Sol.",
+      "teach": "A Terra se desloca ao redor do Sol e tem eixo inclinado. A combinação desses fatores explica mudanças anuais na iluminação e nas sombras.",
+      "example": "Diferentes posições da órbita, mantendo a orientação do eixo inclinado, mudam a iluminação de cada hemisfério.",
+      "action": "Encontre a peça «Translação» e leve-a ao professor.",
+      "correct": "Translação",
+      "objects": [
+        "Rotação da régua",
+        "Sombra sem luz",
+        "Translação"
+      ],
+      "feedback": "A Terra se desloca ao redor do Sol e tem eixo inclinado. A combinação desses fatores explica mudanças anuais na iluminação e nas sombras.",
+      "correction": "A Terra se desloca ao redor do Sol e tem eixo inclinado. A combinação desses fatores explica mudanças anuais na iluminação e nas sombras.",
+      "visual": {}
+    },
+    {
+      "id": "observatorio-das-sombras-26",
+      "chapter": "Ano e inclinação",
+      "title": "Eixo inclinado",
+      "situation": "O modelo precisa representar a inclinação do planeta.",
+      "teach": "A Terra se desloca ao redor do Sol e tem eixo inclinado. A combinação desses fatores explica mudanças anuais na iluminação e nas sombras.",
+      "example": "Diferentes posições da órbita, mantendo a orientação do eixo inclinado, mudam a iluminação de cada hemisfério.",
+      "action": "Encontre a peça «Eixo inclinado» e leve-a ao professor.",
+      "correct": "Eixo inclinado",
+      "objects": [
+        "Haste sem base",
+        "Eixo inclinado",
+        "Eixo muda ao acaso"
+      ],
+      "feedback": "A Terra se desloca ao redor do Sol e tem eixo inclinado. A combinação desses fatores explica mudanças anuais na iluminação e nas sombras.",
+      "correction": "A Terra se desloca ao redor do Sol e tem eixo inclinado. A combinação desses fatores explica mudanças anuais na iluminação e nas sombras.",
+      "visual": {}
+    },
+    {
+      "id": "observatorio-das-sombras-27",
+      "chapter": "Ano e inclinação",
+      "title": "Estações",
+      "situation": "O grupo precisa explicar diferenças anuais da iluminação.",
+      "teach": "A Terra se desloca ao redor do Sol e tem eixo inclinado. A combinação desses fatores explica mudanças anuais na iluminação e nas sombras.",
+      "example": "Diferentes posições da órbita, mantendo a orientação do eixo inclinado, mudam a iluminação de cada hemisfério.",
+      "action": "Encontre a peça «Inclinação e translação» e leve-a ao professor.",
+      "correct": "Inclinação e translação",
+      "objects": [
+        "Inclinação e translação",
+        "Só distância ao Sol",
+        "Sol acende e apaga"
+      ],
+      "feedback": "A Terra se desloca ao redor do Sol e tem eixo inclinado. A combinação desses fatores explica mudanças anuais na iluminação e nas sombras.",
+      "correction": "A Terra se desloca ao redor do Sol e tem eixo inclinado. A combinação desses fatores explica mudanças anuais na iluminação e nas sombras.",
+      "visual": {}
+    },
+    {
+      "id": "observatorio-das-sombras-28",
+      "chapter": "Ano e inclinação",
+      "title": "Comparação anual",
+      "situation": "O observatório compara a sombra na mesma hora em meses diferentes.",
+      "teach": "A Terra se desloca ao redor do Sol e tem eixo inclinado. A combinação desses fatores explica mudanças anuais na iluminação e nas sombras.",
+      "example": "Diferentes posições da órbita, mantendo a orientação do eixo inclinado, mudam a iluminação de cada hemisfério.",
+      "action": "Encontre a peça «Registrar mês e condições» e leve-a ao professor.",
+      "correct": "Registrar mês e condições",
+      "objects": [
+        "Usar só uma foto sem data",
+        "Omitir o horário",
+        "Registrar mês e condições"
+      ],
+      "feedback": "A Terra se desloca ao redor do Sol e tem eixo inclinado. A combinação desses fatores explica mudanças anuais na iluminação e nas sombras.",
+      "correction": "A Terra se desloca ao redor do Sol e tem eixo inclinado. A combinação desses fatores explica mudanças anuais na iluminação e nas sombras.",
+      "visual": {}
+    },
+    {
+      "id": "observatorio-das-sombras-29",
+      "chapter": "Explicar com limites",
+      "title": "Nuvens",
+      "situation": "A sombra ficou pouco visível quando o céu nublou.",
+      "teach": "Uma observação isolada não explica tudo. Compare medidas, horários e condições e use um modelo coerente. O meio-dia do relógio não garante Sol a pino ou ausência de sombra.",
+      "example": "Nuvens e deslocamento da base podem alterar uma observação sem representar uma mudança do planeta.",
+      "action": "Encontre a peça «Registrar a nebulosidade» e leve-a ao professor.",
+      "correct": "Registrar a nebulosidade",
+      "objects": [
+        "Inventar o comprimento",
+        "Registrar a nebulosidade",
+        "Afirmar que a Terra parou"
+      ],
+      "feedback": "Uma observação isolada não explica tudo. Compare medidas, horários e condições e use um modelo coerente. O meio-dia do relógio não garante Sol a pino ou ausência de sombra.",
+      "correction": "Uma observação isolada não explica tudo. Compare medidas, horários e condições e use um modelo coerente. O meio-dia do relógio não garante Sol a pino ou ausência de sombra.",
+      "visual": {}
+    },
+    {
+      "id": "observatorio-das-sombras-30",
+      "chapter": "Explicar com limites",
+      "title": "Meio-dia",
+      "situation": "Um colega afirma que às 12h nunca existe sombra.",
+      "teach": "Uma observação isolada não explica tudo. Compare medidas, horários e condições e use um modelo coerente. O meio-dia do relógio não garante Sol a pino ou ausência de sombra.",
+      "example": "Nuvens e deslocamento da base podem alterar uma observação sem representar uma mudança do planeta.",
+      "action": "Encontre a peça «Verificar lugar e data» e leve-a ao professor.",
+      "correct": "Verificar lugar e data",
+      "objects": [
+        "Verificar lugar e data",
+        "Aceitar regra universal",
+        "Apagar os dados"
+      ],
+      "feedback": "Uma observação isolada não explica tudo. Compare medidas, horários e condições e use um modelo coerente. O meio-dia do relógio não garante Sol a pino ou ausência de sombra.",
+      "correction": "Uma observação isolada não explica tudo. Compare medidas, horários e condições e use um modelo coerente. O meio-dia do relógio não garante Sol a pino ou ausência de sombra.",
+      "visual": {}
+    },
+    {
+      "id": "observatorio-das-sombras-31",
+      "chapter": "Explicar com limites",
+      "title": "Evidência",
+      "situation": "A equipe quer defender sua explicação com o que observou.",
+      "teach": "Uma observação isolada não explica tudo. Compare medidas, horários e condições e use um modelo coerente. O meio-dia do relógio não garante Sol a pino ou ausência de sombra.",
+      "example": "Nuvens e deslocamento da base podem alterar uma observação sem representar uma mudança do planeta.",
+      "action": "Encontre a peça «Tabela com condições» e leve-a ao professor.",
+      "correct": "Tabela com condições",
+      "objects": [
+        "Palpite sem registro",
+        "Uma data inventada",
+        "Tabela com condições"
+      ],
+      "feedback": "Uma observação isolada não explica tudo. Compare medidas, horários e condições e use um modelo coerente. O meio-dia do relógio não garante Sol a pino ou ausência de sombra.",
+      "correction": "Uma observação isolada não explica tudo. Compare medidas, horários e condições e use um modelo coerente. O meio-dia do relógio não garante Sol a pino ou ausência de sombra.",
+      "visual": {}
+    },
+    {
+      "id": "observatorio-das-sombras-32",
+      "chapter": "Explicar com limites",
+      "title": "Síntese",
+      "situation": "O mural precisa reunir a explicação diária e anual.",
+      "teach": "Uma observação isolada não explica tudo. Compare medidas, horários e condições e use um modelo coerente. O meio-dia do relógio não garante Sol a pino ou ausência de sombra.",
+      "example": "Nuvens e deslocamento da base podem alterar uma observação sem representar uma mudança do planeta.",
+      "action": "Encontre a peça «Rotação; inclinação e translação» e leve-a ao professor.",
+      "correct": "Rotação; inclinação e translação",
+      "objects": [
+        "Sombra independente da luz",
+        "Rotação; inclinação e translação",
+        "Só tamanho da régua"
+      ],
+      "feedback": "Uma observação isolada não explica tudo. Compare medidas, horários e condições e use um modelo coerente. O meio-dia do relógio não garante Sol a pino ou ausência de sombra.",
+      "correction": "Uma observação isolada não explica tudo. Compare medidas, horários e condições e use um modelo coerente. O meio-dia do relógio não garante Sol a pino ou ausência de sombra.",
+      "visual": {}
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Qual instrumento usamos para medir a sombra?",
+      "options": [
+        "Régua.",
+        "Balança."
+      ],
+      "answer": 0,
+      "feedback": "A régua mede o comprimento.",
+      "hint": "Lembre da missão da medida em centímetros."
+    },
+    {
+      "prompt": "Qual movimento é a Terra girando em torno do próprio eixo?",
+      "options": [
+        "Translação.",
+        "Rotação."
+      ],
+      "answer": 1,
+      "feedback": "Rotação: giro em torno do eixo.",
+      "hint": "Lembre do globo girando diante da lanterna."
+    },
+    {
+      "prompt": "O horário deve aparecer no registro da sombra?",
+      "options": [
+        "Sim.",
+        "Não."
+      ],
+      "answer": 0,
+      "feedback": "Sim. Ele permite comparar as medidas.",
+      "hint": "Reveja a missão da tabela."
+    }
+  ],
+  "summary": "A sombra depende da luz e do objeto. A rotação explica variações diárias; inclinação do eixo e translação ajudam a explicar variações anuais. Medidas precisam de horário e condições."
+}

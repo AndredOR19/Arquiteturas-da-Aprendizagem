@@ -241,6 +241,66 @@
         "Não há recebimento automático de relatórios em servidor; entrega por exportação local."
       ],
       "verificacao_tecnica": "32 atividades percorridas em navegador; erro e acerto, recarga, nota final condicionada à avaliação da experiência e download JSON. Apoio inclusivo 96+96 preservado e primeira associação conferida. Validador: 32 atividades sem bloqueios."
+    },
+    {
+      "aula": "cidade-dos-direitos",
+      "destino": "aulas/quintas-jogaveis/cidade-dos-direitos",
+      "pacote_sha256": "9e6f33170d2c382e09eb21499cb01b562bbad9a002fb969e8cf12a2c38728239",
+      "estado": "publicacao_solicitada_com_revisoes_pendentes",
+      "solicitacao_usuario": "02/12/2026: Prof. André pediu as quatro aulas de quinta 03/12 jogáveis, confirmou turmas e publicação integra o padrão autorizado.",
+      "linguagem_relatorio": "automacoes/aulas/evidencias/quintas-jogaveis/linguagem.json",
+      "pendencias": [
+        "Observação pedagógica em sala e teste em celular/Chromebook físicos.",
+        "Escuta humana da síntese de voz dependente do dispositivo.",
+        "Plano específico da 171 e de Estudos Orientados não localizado; propostas temáticas identificadas.",
+        "Coleta remota não implementada; registros locais e entrega manual."
+      ],
+      "verificacao_tecnica": "Fluxos completos das 32/96 missões e apoio 96+96 em DOM; erro, correção, checagem e devolutiva obrigatória; PDF ilustrado renderizado."
+    },
+    {
+      "aula": "expedicao-do-tempo",
+      "destino": "aulas/quintas-jogaveis/expedicao-do-tempo",
+      "pacote_sha256": "67a485871a37ebe9d76255764b544fb6a3bafd36c6513664612dc6bceb35bab1",
+      "estado": "publicacao_solicitada_com_revisoes_pendentes",
+      "solicitacao_usuario": "02/12/2026: Prof. André pediu as quatro aulas de quinta 03/12 jogáveis, confirmou turmas e publicação integra o padrão autorizado.",
+      "linguagem_relatorio": "automacoes/aulas/evidencias/quintas-jogaveis/linguagem.json",
+      "pendencias": [
+        "Observação pedagógica em sala e teste em celular/Chromebook físicos.",
+        "Escuta humana da síntese de voz dependente do dispositivo.",
+        "Plano específico da 171 e de Estudos Orientados não localizado; propostas temáticas identificadas.",
+        "Coleta remota não implementada; registros locais e entrega manual."
+      ],
+      "verificacao_tecnica": "Fluxos completos das 32/96 missões e apoio 96+96 em DOM; erro, correção, checagem e devolutiva obrigatória; PDF ilustrado renderizado."
+    },
+    {
+      "aula": "observatorio-das-sombras",
+      "destino": "aulas/quintas-jogaveis/observatorio-das-sombras",
+      "pacote_sha256": "159c9db06c9c931722e88c0d6e42959f2f4570a0c986bed3561f7eeaf5af83c0",
+      "estado": "publicacao_solicitada_com_revisoes_pendentes",
+      "solicitacao_usuario": "02/12/2026: Prof. André pediu as quatro aulas de quinta 03/12 jogáveis, confirmou turmas e publicação integra o padrão autorizado.",
+      "linguagem_relatorio": "automacoes/aulas/evidencias/quintas-jogaveis/linguagem.json",
+      "pendencias": [
+        "Observação pedagógica em sala e teste em celular/Chromebook físicos.",
+        "Escuta humana da síntese de voz dependente do dispositivo.",
+        "Plano específico da 171 e de Estudos Orientados não localizado; propostas temáticas identificadas.",
+        "Coleta remota não implementada; registros locais e entrega manual."
+      ],
+      "verificacao_tecnica": "Fluxos completos das 32/96 missões e apoio 96+96 em DOM; erro, correção, checagem e devolutiva obrigatória; PDF ilustrado renderizado."
+    },
+    {
+      "aula": "oficina-do-calor",
+      "destino": "aulas/quintas-jogaveis/oficina-do-calor",
+      "pacote_sha256": "17c273965f774db05b294c9a0c3c08654968585e614b099ce68553021e06448b",
+      "estado": "publicacao_solicitada_com_revisoes_pendentes",
+      "solicitacao_usuario": "02/12/2026: Prof. André pediu as quatro aulas de quinta 03/12 jogáveis, confirmou turmas e publicação integra o padrão autorizado.",
+      "linguagem_relatorio": "automacoes/aulas/evidencias/quintas-jogaveis/linguagem.json",
+      "pendencias": [
+        "Observação pedagógica em sala e teste em celular/Chromebook físicos.",
+        "Escuta humana da síntese de voz dependente do dispositivo.",
+        "Plano específico da 171 e de Estudos Orientados não localizado; propostas temáticas identificadas.",
+        "Coleta remota não implementada; registros locais e entrega manual."
+      ],
+      "verificacao_tecnica": "Fluxos completos das 32/96 missões e apoio 96+96 em DOM; erro, correção, checagem e devolutiva obrigatória; PDF ilustrado renderizado."
     }
   ]
 }

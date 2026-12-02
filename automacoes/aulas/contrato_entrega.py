@@ -68,6 +68,11 @@ def clear_language_gate(receipt, policy, root, bundle):
         f=bundle/name
         if (sha(f) if f.is_file() else None)!=entry.get(key):
             errors.append('linguagem_clara: relatório desatualizado para '+name+'; reexecutar validar_linguagem.py')
+    if (bundle/'conteudo.json').is_file() and 'plataforma_arquivos' in entry:
+        for name, expected in entry['plataforma_arquivos'].items():
+            f = bundle/name
+            if not f.is_file() or sha(f) != expected:
+                errors.append('linguagem_clara: plataforma alterada depois da auditoria: '+name)
     if (bundle/'aventura.json').is_file():
         for name,key in (('aventura.json','aventura_sha256'),('assets/app.js','runtime_sha256')):
             if sha(bundle/name) != entry.get(key):

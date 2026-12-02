@@ -71,3 +71,7 @@ Somente um upgrade explicitamente aprovado pelo Prof. André pode substituir est
 
 ## Aula jogável — pedido expresso de 02/12/2026
 Consultar [protocolo 3.10.0](prompts/ADENDO_AULA_JOGAVEL_3_10_0.md) em futuros pedidos “aula jogável”. O próprio jogo é a âncora cognitiva: diálogos curtos com ouvir opcional, missões jogáveis, saltos/plataformas, mensagens e objetos entre personagens/salas; descobertas reveladas durante as ações. Perguntas muito fáceis somente ao final. Preservar apoio associativo e acessibilidade motora; nenhum teste físico altera nota de História. O motor de caminhada anterior não implementa por si só plataforma: implementar/testar adaptador central. Registro documental não é implantação nem memória automática fora de consultas ao repositório.
+
+## Lote jogável de quinta 03/12
+
+Horário confirmado pelo professor: manhã192 História,171 Práticas Experimentais; tarde162 Práticas Experimentais,172 Estudos Orientados. Conteúdos e estados reais em projetos/quintas-jogaveis; adendo3.10.1. Não confundir com a grade de terça nem com a entrega172 de02/12.

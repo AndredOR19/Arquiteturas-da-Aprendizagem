@@ -2525,6 +2525,64 @@
           "Roteiro textual sem JavaScript"
         ]
       }
+    },
+    {
+      "tipo": "html",
+      "origem": "aulas/quintas-jogaveis/cidade-dos-direitos",
+      "destino": "aulas/quintas-jogaveis/cidade-dos-direitos",
+      "titulo": "Cidade dos Direitos",
+      "portal": {
+        "serie": "9º ano",
+        "componente": "História",
+        "tema": "Cidade dos Direitos",
+        "titulo_exibicao": "Cidade dos Direitos",
+        "metadados_fonte": "Continuidade temática do plano de História da 192 para 30/11–04/12: cidadania e Brasil contemporâneo. Códigos corrigidos pela BNCC oficial: EF09HI23; o plano recebido traz associações diferentes. Cenário ficcional, resumos didáticos da Constituição. Publicação solicitada; homologação física e em sala pendentes."
+      }
+    },
+    {
+      "tipo": "html",
+      "origem": "aulas/quintas-jogaveis/expedicao-do-tempo",
+      "destino": "aulas/quintas-jogaveis/expedicao-do-tempo",
+      "titulo": "Expedição do Tempo",
+      "portal": {
+        "serie": "7º ano",
+        "componente": "Estudos Orientados",
+        "tema": "Expedição do Tempo",
+        "titulo_exibicao": "Expedição do Tempo",
+        "metadados_fonte": "Retomada e ampliação da Academia dos Caminhos da 172, produzida para 02/12; aplicação anterior não confirmada. Sem plano específico de Estudos Orientados localizado. EF07MA12 como vínculo interdisciplinar com Matemática. Publicação solicitada; homologação física e em sala pendentes."
+      }
+    },
+    {
+      "tipo": "html",
+      "origem": "aulas/quintas-jogaveis/observatorio-das-sombras",
+      "destino": "aulas/quintas-jogaveis/observatorio-das-sombras",
+      "titulo": "Observatório das Sombras",
+      "portal": {
+        "serie": "6º ano",
+        "componente": "Práticas Experimentais",
+        "tema": "Observatório das Sombras",
+        "titulo_exibicao": "Observatório das Sombras",
+        "metadados_fonte": "Tema previsto no planejamento da turma 162 para 03/12. Dados numéricos são simulações didáticas, não medições realizadas em Vacaria. Nunca observar o Sol diretamente. Publicação solicitada; homologação física e em sala pendentes."
+      }
+    },
+    {
+      "tipo": "html",
+      "origem": "aulas/quintas-jogaveis/oficina-do-calor",
+      "destino": "aulas/quintas-jogaveis/oficina-do-calor",
+      "titulo": "Oficina do Calor",
+      "portal": {
+        "serie": "7º ano",
+        "componente": "Práticas Experimentais",
+        "tema": "Oficina do Calor",
+        "titulo_exibicao": "Oficina do Calor",
+        "metadados_fonte": "Proposta diária para a turma 171: plano específico da regente não localizado. Situações de aquecimento são simulações; não usar fogo, água quente ou eletricidade nesta aventura. Publicação solicitada; homologação física e em sala pendentes."
+      }
+    },
+    {
+      "tipo": "html",
+      "origem": "laboratorios/rotas-de-descoberta",
+      "destino": "laboratorios/rotas-de-descoberta",
+      "titulo": "Rotas de Descoberta · aulas jogáveis"
     }
   ]
 }

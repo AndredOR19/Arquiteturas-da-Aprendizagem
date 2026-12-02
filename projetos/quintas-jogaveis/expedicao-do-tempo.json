@@ -1,0 +1,777 @@
+{
+  "id": "expedicao-do-tempo",
+  "version": "1.0.0",
+  "route": "principal",
+  "kind": "math",
+  "title": "Expedição do Tempo",
+  "grade": "7º ano",
+  "subject": "Estudos Orientados",
+  "tagline": "Cada peça ajuda a organizar um tempo de estudo.",
+  "intro": "Caminhe entre oficinas, monte durações e leve a cada personagem a peça que resolve sua organização de estudo.",
+  "record": "Organizar a resolução de problemas com frações de duração: identificar o total, representar partes iguais, calcular metade, quarto e três quartos, somar etapas e conferir o restante. Resolver situações novas com apoio gradual e registrar estratégias.",
+  "context": "Retomada e ampliação da Academia dos Caminhos da 172, produzida para 02/12; aplicação anterior não confirmada. Sem plano específico de Estudos Orientados localizado. EF07MA12 como vínculo interdisciplinar com Matemática.",
+  "palette": [
+    "#b9c7e7",
+    "#f2e0c7",
+    "#d2c3c7",
+    "#7d779b",
+    "#7ba49b"
+  ],
+  "sceneLabels": [
+    "OFICINA DO TEMPO",
+    "SALA DAS PARTES",
+    "BIBLIOTECA",
+    "LABORATÓRIO DO PLANO"
+  ],
+  "skills": [
+    {
+      "code": "EF07MA12",
+      "text": "Resolver e elaborar problemas que envolvam as operações com números racionais."
+    }
+  ],
+  "sources": [
+    {
+      "title": "MEC — BNCC, Ensino Fundamental",
+      "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf"
+    }
+  ],
+  "missions": [
+    {
+      "id": "expedicao-do-tempo-01",
+      "chapter": "Identificar o total",
+      "title": "Plano 1 · 24 min",
+      "situation": "O plano de estudo tem 24 minutos ao todo. Antes de separar etapas, encontre o total.",
+      "teach": "O total é a unidade inteira da situação. As partes precisam ser relacionadas a esse mesmo total.",
+      "example": "Se outro plano tem 20 minutos ao todo, esse é seu total, mesmo que tenha várias etapas.",
+      "action": "Encontre a peça «24 min» e leve-a ao professor.",
+      "correct": "24 min",
+      "objects": [
+        "12 min",
+        "34 min",
+        "24 min"
+      ],
+      "feedback": "24 minutos resolve esta etapa. O total é a unidade inteira da situação. As partes precisam ser relacionadas a esse mesmo total.",
+      "correction": "O total é a unidade inteira da situação. As partes precisam ser relacionadas a esse mesmo total.",
+      "visual": {
+        "total": 24,
+        "parts": 4,
+        "answer": 24
+      }
+    },
+    {
+      "id": "expedicao-do-tempo-02",
+      "chapter": "Identificar o total",
+      "title": "Plano 2 · 32 min",
+      "situation": "O plano de estudo tem 32 minutos ao todo. Antes de separar etapas, encontre o total.",
+      "teach": "O total é a unidade inteira da situação. As partes precisam ser relacionadas a esse mesmo total.",
+      "example": "Se outro plano tem 20 minutos ao todo, esse é seu total, mesmo que tenha várias etapas.",
+      "action": "Encontre a peça «32 min» e leve-a ao professor.",
+      "correct": "32 min",
+      "objects": [
+        "42 min",
+        "32 min",
+        "16 min"
+      ],
+      "feedback": "32 minutos resolve esta etapa. O total é a unidade inteira da situação. As partes precisam ser relacionadas a esse mesmo total.",
+      "correction": "O total é a unidade inteira da situação. As partes precisam ser relacionadas a esse mesmo total.",
+      "visual": {
+        "total": 32,
+        "parts": 4,
+        "answer": 32
+      }
+    },
+    {
+      "id": "expedicao-do-tempo-03",
+      "chapter": "Identificar o total",
+      "title": "Plano 3 · 40 min",
+      "situation": "O plano de estudo tem 40 minutos ao todo. Antes de separar etapas, encontre o total.",
+      "teach": "O total é a unidade inteira da situação. As partes precisam ser relacionadas a esse mesmo total.",
+      "example": "Se outro plano tem 20 minutos ao todo, esse é seu total, mesmo que tenha várias etapas.",
+      "action": "Encontre a peça «40 min» e leve-a ao professor.",
+      "correct": "40 min",
+      "objects": [
+        "40 min",
+        "20 min",
+        "50 min"
+      ],
+      "feedback": "40 minutos resolve esta etapa. O total é a unidade inteira da situação. As partes precisam ser relacionadas a esse mesmo total.",
+      "correction": "O total é a unidade inteira da situação. As partes precisam ser relacionadas a esse mesmo total.",
+      "visual": {
+        "total": 40,
+        "parts": 4,
+        "answer": 40
+      }
+    },
+    {
+      "id": "expedicao-do-tempo-04",
+      "chapter": "Identificar o total",
+      "title": "Plano 4 · 48 min",
+      "situation": "O plano de estudo tem 48 minutos ao todo. Antes de separar etapas, encontre o total.",
+      "teach": "O total é a unidade inteira da situação. As partes precisam ser relacionadas a esse mesmo total.",
+      "example": "Se outro plano tem 20 minutos ao todo, esse é seu total, mesmo que tenha várias etapas.",
+      "action": "Encontre a peça «48 min» e leve-a ao professor.",
+      "correct": "48 min",
+      "objects": [
+        "24 min",
+        "58 min",
+        "48 min"
+      ],
+      "feedback": "48 minutos resolve esta etapa. O total é a unidade inteira da situação. As partes precisam ser relacionadas a esse mesmo total.",
+      "correction": "O total é a unidade inteira da situação. As partes precisam ser relacionadas a esse mesmo total.",
+      "visual": {
+        "total": 48,
+        "parts": 4,
+        "answer": 48
+      }
+    },
+    {
+      "id": "expedicao-do-tempo-05",
+      "chapter": "Metade",
+      "title": "Plano 1 · 24 min",
+      "situation": "Uma personagem separa metade de 24 minutos para leitura.",
+      "teach": "Metade significa dividir o total em duas partes iguais. Calcule o total dividido por 2.",
+      "example": "Metade de 20 minutos: 20 ÷ 2 = 10 minutos.",
+      "action": "Encontre a peça «12 min» e leve-a ao professor.",
+      "correct": "12 min",
+      "objects": [
+        "24 min",
+        "12 min",
+        "6 min"
+      ],
+      "feedback": "12 minutos resolve esta etapa. Metade significa dividir o total em duas partes iguais. Calcule o total dividido por 2.",
+      "correction": "Metade significa dividir o total em duas partes iguais. Calcule o total dividido por 2.",
+      "visual": {
+        "total": 24,
+        "parts": 4,
+        "answer": 12
+      }
+    },
+    {
+      "id": "expedicao-do-tempo-06",
+      "chapter": "Metade",
+      "title": "Plano 2 · 32 min",
+      "situation": "Uma personagem separa metade de 32 minutos para leitura.",
+      "teach": "Metade significa dividir o total em duas partes iguais. Calcule o total dividido por 2.",
+      "example": "Metade de 20 minutos: 20 ÷ 2 = 10 minutos.",
+      "action": "Encontre a peça «16 min» e leve-a ao professor.",
+      "correct": "16 min",
+      "objects": [
+        "16 min",
+        "8 min",
+        "32 min"
+      ],
+      "feedback": "16 minutos resolve esta etapa. Metade significa dividir o total em duas partes iguais. Calcule o total dividido por 2.",
+      "correction": "Metade significa dividir o total em duas partes iguais. Calcule o total dividido por 2.",
+      "visual": {
+        "total": 32,
+        "parts": 4,
+        "answer": 16
+      }
+    },
+    {
+      "id": "expedicao-do-tempo-07",
+      "chapter": "Metade",
+      "title": "Plano 3 · 40 min",
+      "situation": "Uma personagem separa metade de 40 minutos para leitura.",
+      "teach": "Metade significa dividir o total em duas partes iguais. Calcule o total dividido por 2.",
+      "example": "Metade de 20 minutos: 20 ÷ 2 = 10 minutos.",
+      "action": "Encontre a peça «20 min» e leve-a ao professor.",
+      "correct": "20 min",
+      "objects": [
+        "10 min",
+        "40 min",
+        "20 min"
+      ],
+      "feedback": "20 minutos resolve esta etapa. Metade significa dividir o total em duas partes iguais. Calcule o total dividido por 2.",
+      "correction": "Metade significa dividir o total em duas partes iguais. Calcule o total dividido por 2.",
+      "visual": {
+        "total": 40,
+        "parts": 4,
+        "answer": 20
+      }
+    },
+    {
+      "id": "expedicao-do-tempo-08",
+      "chapter": "Metade",
+      "title": "Plano 4 · 48 min",
+      "situation": "Uma personagem separa metade de 48 minutos para leitura.",
+      "teach": "Metade significa dividir o total em duas partes iguais. Calcule o total dividido por 2.",
+      "example": "Metade de 20 minutos: 20 ÷ 2 = 10 minutos.",
+      "action": "Encontre a peça «24 min» e leve-a ao professor.",
+      "correct": "24 min",
+      "objects": [
+        "48 min",
+        "24 min",
+        "12 min"
+      ],
+      "feedback": "24 minutos resolve esta etapa. Metade significa dividir o total em duas partes iguais. Calcule o total dividido por 2.",
+      "correction": "Metade significa dividir o total em duas partes iguais. Calcule o total dividido por 2.",
+      "visual": {
+        "total": 48,
+        "parts": 4,
+        "answer": 24
+      }
+    },
+    {
+      "id": "expedicao-do-tempo-09",
+      "chapter": "Um quarto",
+      "title": "Plano 1 · 24 min",
+      "situation": "Um quarto de 24 minutos será usado para revisar.",
+      "teach": "Um quarto significa dividir o total em quatro partes iguais. Calcule o total dividido por 4.",
+      "example": "Um quarto de 20 minutos: 20 ÷ 4 = 5 minutos.",
+      "action": "Encontre a peça «6 min» e leve-a ao professor.",
+      "correct": "6 min",
+      "objects": [
+        "6 min",
+        "12 min",
+        "24 min"
+      ],
+      "feedback": "6 minutos resolve esta etapa. Um quarto significa dividir o total em quatro partes iguais. Calcule o total dividido por 4.",
+      "correction": "Um quarto significa dividir o total em quatro partes iguais. Calcule o total dividido por 4.",
+      "visual": {
+        "total": 24,
+        "parts": 4,
+        "answer": 6
+      }
+    },
+    {
+      "id": "expedicao-do-tempo-10",
+      "chapter": "Um quarto",
+      "title": "Plano 2 · 32 min",
+      "situation": "Um quarto de 32 minutos será usado para revisar.",
+      "teach": "Um quarto significa dividir o total em quatro partes iguais. Calcule o total dividido por 4.",
+      "example": "Um quarto de 20 minutos: 20 ÷ 4 = 5 minutos.",
+      "action": "Encontre a peça «8 min» e leve-a ao professor.",
+      "correct": "8 min",
+      "objects": [
+        "16 min",
+        "32 min",
+        "8 min"
+      ],
+      "feedback": "8 minutos resolve esta etapa. Um quarto significa dividir o total em quatro partes iguais. Calcule o total dividido por 4.",
+      "correction": "Um quarto significa dividir o total em quatro partes iguais. Calcule o total dividido por 4.",
+      "visual": {
+        "total": 32,
+        "parts": 4,
+        "answer": 8
+      }
+    },
+    {
+      "id": "expedicao-do-tempo-11",
+      "chapter": "Um quarto",
+      "title": "Plano 3 · 40 min",
+      "situation": "Um quarto de 40 minutos será usado para revisar.",
+      "teach": "Um quarto significa dividir o total em quatro partes iguais. Calcule o total dividido por 4.",
+      "example": "Um quarto de 20 minutos: 20 ÷ 4 = 5 minutos.",
+      "action": "Encontre a peça «10 min» e leve-a ao professor.",
+      "correct": "10 min",
+      "objects": [
+        "40 min",
+        "10 min",
+        "20 min"
+      ],
+      "feedback": "10 minutos resolve esta etapa. Um quarto significa dividir o total em quatro partes iguais. Calcule o total dividido por 4.",
+      "correction": "Um quarto significa dividir o total em quatro partes iguais. Calcule o total dividido por 4.",
+      "visual": {
+        "total": 40,
+        "parts": 4,
+        "answer": 10
+      }
+    },
+    {
+      "id": "expedicao-do-tempo-12",
+      "chapter": "Um quarto",
+      "title": "Plano 4 · 48 min",
+      "situation": "Um quarto de 48 minutos será usado para revisar.",
+      "teach": "Um quarto significa dividir o total em quatro partes iguais. Calcule o total dividido por 4.",
+      "example": "Um quarto de 20 minutos: 20 ÷ 4 = 5 minutos.",
+      "action": "Encontre a peça «12 min» e leve-a ao professor.",
+      "correct": "12 min",
+      "objects": [
+        "12 min",
+        "24 min",
+        "48 min"
+      ],
+      "feedback": "12 minutos resolve esta etapa. Um quarto significa dividir o total em quatro partes iguais. Calcule o total dividido por 4.",
+      "correction": "Um quarto significa dividir o total em quatro partes iguais. Calcule o total dividido por 4.",
+      "visual": {
+        "total": 48,
+        "parts": 4,
+        "answer": 12
+      }
+    },
+    {
+      "id": "expedicao-do-tempo-13",
+      "chapter": "Três quartos",
+      "title": "Plano 1 · 24 min",
+      "situation": "A equipe usa três quartos de 24 minutos em uma tarefa.",
+      "teach": "Primeiro encontre um quarto, dividindo por 4. Depois reúna três dessas partes, multiplicando por 3.",
+      "example": "Três quartos de 20 minutos: 20 ÷ 4 = 5; 5 × 3 = 15 minutos.",
+      "action": "Encontre a peça «18 min» e leve-a ao professor.",
+      "correct": "18 min",
+      "objects": [
+        "6 min",
+        "12 min",
+        "18 min"
+      ],
+      "feedback": "18 minutos resolve esta etapa. Primeiro encontre um quarto, dividindo por 4. Depois reúna três dessas partes, multiplicando por 3.",
+      "correction": "Primeiro encontre um quarto, dividindo por 4. Depois reúna três dessas partes, multiplicando por 3.",
+      "visual": {
+        "total": 24,
+        "parts": 4,
+        "answer": 18
+      }
+    },
+    {
+      "id": "expedicao-do-tempo-14",
+      "chapter": "Três quartos",
+      "title": "Plano 2 · 32 min",
+      "situation": "A equipe usa três quartos de 32 minutos em uma tarefa.",
+      "teach": "Primeiro encontre um quarto, dividindo por 4. Depois reúna três dessas partes, multiplicando por 3.",
+      "example": "Três quartos de 20 minutos: 20 ÷ 4 = 5; 5 × 3 = 15 minutos.",
+      "action": "Encontre a peça «24 min» e leve-a ao professor.",
+      "correct": "24 min",
+      "objects": [
+        "16 min",
+        "24 min",
+        "8 min"
+      ],
+      "feedback": "24 minutos resolve esta etapa. Primeiro encontre um quarto, dividindo por 4. Depois reúna três dessas partes, multiplicando por 3.",
+      "correction": "Primeiro encontre um quarto, dividindo por 4. Depois reúna três dessas partes, multiplicando por 3.",
+      "visual": {
+        "total": 32,
+        "parts": 4,
+        "answer": 24
+      }
+    },
+    {
+      "id": "expedicao-do-tempo-15",
+      "chapter": "Três quartos",
+      "title": "Plano 3 · 40 min",
+      "situation": "A equipe usa três quartos de 40 minutos em uma tarefa.",
+      "teach": "Primeiro encontre um quarto, dividindo por 4. Depois reúna três dessas partes, multiplicando por 3.",
+      "example": "Três quartos de 20 minutos: 20 ÷ 4 = 5; 5 × 3 = 15 minutos.",
+      "action": "Encontre a peça «30 min» e leve-a ao professor.",
+      "correct": "30 min",
+      "objects": [
+        "30 min",
+        "10 min",
+        "20 min"
+      ],
+      "feedback": "30 minutos resolve esta etapa. Primeiro encontre um quarto, dividindo por 4. Depois reúna três dessas partes, multiplicando por 3.",
+      "correction": "Primeiro encontre um quarto, dividindo por 4. Depois reúna três dessas partes, multiplicando por 3.",
+      "visual": {
+        "total": 40,
+        "parts": 4,
+        "answer": 30
+      }
+    },
+    {
+      "id": "expedicao-do-tempo-16",
+      "chapter": "Três quartos",
+      "title": "Plano 4 · 48 min",
+      "situation": "A equipe usa três quartos de 48 minutos em uma tarefa.",
+      "teach": "Primeiro encontre um quarto, dividindo por 4. Depois reúna três dessas partes, multiplicando por 3.",
+      "example": "Três quartos de 20 minutos: 20 ÷ 4 = 5; 5 × 3 = 15 minutos.",
+      "action": "Encontre a peça «36 min» e leve-a ao professor.",
+      "correct": "36 min",
+      "objects": [
+        "12 min",
+        "24 min",
+        "36 min"
+      ],
+      "feedback": "36 minutos resolve esta etapa. Primeiro encontre um quarto, dividindo por 4. Depois reúna três dessas partes, multiplicando por 3.",
+      "correction": "Primeiro encontre um quarto, dividindo por 4. Depois reúna três dessas partes, multiplicando por 3.",
+      "visual": {
+        "total": 48,
+        "parts": 4,
+        "answer": 36
+      }
+    },
+    {
+      "id": "expedicao-do-tempo-17",
+      "chapter": "Somar etapas",
+      "title": "Plano 1 · 32 min",
+      "situation": "Uma etapa dura 16 minutos e a outra dura 8 minutos. Monte a duração das duas juntas.",
+      "teach": "Para reunir durações da mesma unidade, some os minutos. Metade mais um quarto do mesmo total corresponde a três quartos.",
+      "example": "Uma etapa de 10 e outra de 5 minutos somam 15 minutos.",
+      "action": "Encontre a peça «24 min» e leve-a ao professor.",
+      "correct": "24 min",
+      "objects": [
+        "32 min",
+        "24 min",
+        "8 min"
+      ],
+      "feedback": "24 minutos resolve esta etapa. Para reunir durações da mesma unidade, some os minutos. Metade mais um quarto do mesmo total corresponde a três quartos.",
+      "correction": "Para reunir durações da mesma unidade, some os minutos. Metade mais um quarto do mesmo total corresponde a três quartos.",
+      "visual": {
+        "total": 32,
+        "parts": 4,
+        "answer": 24
+      }
+    },
+    {
+      "id": "expedicao-do-tempo-18",
+      "chapter": "Somar etapas",
+      "title": "Plano 2 · 40 min",
+      "situation": "Uma etapa dura 20 minutos e a outra dura 10 minutos. Monte a duração das duas juntas.",
+      "teach": "Para reunir durações da mesma unidade, some os minutos. Metade mais um quarto do mesmo total corresponde a três quartos.",
+      "example": "Uma etapa de 10 e outra de 5 minutos somam 15 minutos.",
+      "action": "Encontre a peça «30 min» e leve-a ao professor.",
+      "correct": "30 min",
+      "objects": [
+        "30 min",
+        "10 min",
+        "40 min"
+      ],
+      "feedback": "30 minutos resolve esta etapa. Para reunir durações da mesma unidade, some os minutos. Metade mais um quarto do mesmo total corresponde a três quartos.",
+      "correction": "Para reunir durações da mesma unidade, some os minutos. Metade mais um quarto do mesmo total corresponde a três quartos.",
+      "visual": {
+        "total": 40,
+        "parts": 4,
+        "answer": 30
+      }
+    },
+    {
+      "id": "expedicao-do-tempo-19",
+      "chapter": "Somar etapas",
+      "title": "Plano 3 · 48 min",
+      "situation": "Uma etapa dura 24 minutos e a outra dura 12 minutos. Monte a duração das duas juntas.",
+      "teach": "Para reunir durações da mesma unidade, some os minutos. Metade mais um quarto do mesmo total corresponde a três quartos.",
+      "example": "Uma etapa de 10 e outra de 5 minutos somam 15 minutos.",
+      "action": "Encontre a peça «36 min» e leve-a ao professor.",
+      "correct": "36 min",
+      "objects": [
+        "12 min",
+        "48 min",
+        "36 min"
+      ],
+      "feedback": "36 minutos resolve esta etapa. Para reunir durações da mesma unidade, some os minutos. Metade mais um quarto do mesmo total corresponde a três quartos.",
+      "correction": "Para reunir durações da mesma unidade, some os minutos. Metade mais um quarto do mesmo total corresponde a três quartos.",
+      "visual": {
+        "total": 48,
+        "parts": 4,
+        "answer": 36
+      }
+    },
+    {
+      "id": "expedicao-do-tempo-20",
+      "chapter": "Somar etapas",
+      "title": "Plano 4 · 56 min",
+      "situation": "Uma etapa dura 28 minutos e a outra dura 14 minutos. Monte a duração das duas juntas.",
+      "teach": "Para reunir durações da mesma unidade, some os minutos. Metade mais um quarto do mesmo total corresponde a três quartos.",
+      "example": "Uma etapa de 10 e outra de 5 minutos somam 15 minutos.",
+      "action": "Encontre a peça «42 min» e leve-a ao professor.",
+      "correct": "42 min",
+      "objects": [
+        "56 min",
+        "42 min",
+        "14 min"
+      ],
+      "feedback": "42 minutos resolve esta etapa. Para reunir durações da mesma unidade, some os minutos. Metade mais um quarto do mesmo total corresponde a três quartos.",
+      "correction": "Para reunir durações da mesma unidade, some os minutos. Metade mais um quarto do mesmo total corresponde a três quartos.",
+      "visual": {
+        "total": 56,
+        "parts": 4,
+        "answer": 42
+      }
+    },
+    {
+      "id": "expedicao-do-tempo-21",
+      "chapter": "Encontrar o restante",
+      "title": "Plano 1 · 32 min",
+      "situation": "O plano tem 32 minutos. Já foram usados 24. Leve a peça do tempo que resta.",
+      "teach": "O restante é o total menos o que já foi usado. Confira somando usado e restante.",
+      "example": "De 20 minutos, se foram usados 15, restam 20 − 15 = 5 minutos.",
+      "action": "Encontre a peça «8 min» e leve-a ao professor.",
+      "correct": "8 min",
+      "objects": [
+        "8 min",
+        "24 min",
+        "56 min"
+      ],
+      "feedback": "8 minutos resolve esta etapa. O restante é o total menos o que já foi usado. Confira somando usado e restante.",
+      "correction": "O restante é o total menos o que já foi usado. Confira somando usado e restante.",
+      "visual": {
+        "total": 32,
+        "parts": 4,
+        "answer": 8
+      }
+    },
+    {
+      "id": "expedicao-do-tempo-22",
+      "chapter": "Encontrar o restante",
+      "title": "Plano 2 · 40 min",
+      "situation": "O plano tem 40 minutos. Já foram usados 30. Leve a peça do tempo que resta.",
+      "teach": "O restante é o total menos o que já foi usado. Confira somando usado e restante.",
+      "example": "De 20 minutos, se foram usados 15, restam 20 − 15 = 5 minutos.",
+      "action": "Encontre a peça «10 min» e leve-a ao professor.",
+      "correct": "10 min",
+      "objects": [
+        "30 min",
+        "70 min",
+        "10 min"
+      ],
+      "feedback": "10 minutos resolve esta etapa. O restante é o total menos o que já foi usado. Confira somando usado e restante.",
+      "correction": "O restante é o total menos o que já foi usado. Confira somando usado e restante.",
+      "visual": {
+        "total": 40,
+        "parts": 4,
+        "answer": 10
+      }
+    },
+    {
+      "id": "expedicao-do-tempo-23",
+      "chapter": "Encontrar o restante",
+      "title": "Plano 3 · 48 min",
+      "situation": "O plano tem 48 minutos. Já foram usados 36. Leve a peça do tempo que resta.",
+      "teach": "O restante é o total menos o que já foi usado. Confira somando usado e restante.",
+      "example": "De 20 minutos, se foram usados 15, restam 20 − 15 = 5 minutos.",
+      "action": "Encontre a peça «12 min» e leve-a ao professor.",
+      "correct": "12 min",
+      "objects": [
+        "84 min",
+        "12 min",
+        "36 min"
+      ],
+      "feedback": "12 minutos resolve esta etapa. O restante é o total menos o que já foi usado. Confira somando usado e restante.",
+      "correction": "O restante é o total menos o que já foi usado. Confira somando usado e restante.",
+      "visual": {
+        "total": 48,
+        "parts": 4,
+        "answer": 12
+      }
+    },
+    {
+      "id": "expedicao-do-tempo-24",
+      "chapter": "Encontrar o restante",
+      "title": "Plano 4 · 56 min",
+      "situation": "O plano tem 56 minutos. Já foram usados 42. Leve a peça do tempo que resta.",
+      "teach": "O restante é o total menos o que já foi usado. Confira somando usado e restante.",
+      "example": "De 20 minutos, se foram usados 15, restam 20 − 15 = 5 minutos.",
+      "action": "Encontre a peça «14 min» e leve-a ao professor.",
+      "correct": "14 min",
+      "objects": [
+        "14 min",
+        "42 min",
+        "98 min"
+      ],
+      "feedback": "14 minutos resolve esta etapa. O restante é o total menos o que já foi usado. Confira somando usado e restante.",
+      "correction": "O restante é o total menos o que já foi usado. Confira somando usado e restante.",
+      "visual": {
+        "total": 56,
+        "parts": 4,
+        "answer": 14
+      }
+    },
+    {
+      "id": "expedicao-do-tempo-25",
+      "chapter": "Dividir e conferir",
+      "title": "Plano 1 · 32 min",
+      "situation": "32 minutos serão divididos igualmente em quatro etapas. Leve a duração de uma etapa.",
+      "teach": "Divida o total pelo número de etapas iguais. Para conferir, multiplique a duração de uma pelo número de etapas.",
+      "example": "Quatro etapas iguais em 20 minutos: cada uma tem 5; 4 × 5 = 20.",
+      "action": "Encontre a peça «8 min» e leve-a ao professor.",
+      "correct": "8 min",
+      "objects": [
+        "16 min",
+        "28 min",
+        "8 min"
+      ],
+      "feedback": "8 minutos resolve esta etapa. Divida o total pelo número de etapas iguais. Para conferir, multiplique a duração de uma pelo número de etapas.",
+      "correction": "Divida o total pelo número de etapas iguais. Para conferir, multiplique a duração de uma pelo número de etapas.",
+      "visual": {
+        "total": 32,
+        "parts": 4,
+        "answer": 8
+      }
+    },
+    {
+      "id": "expedicao-do-tempo-26",
+      "chapter": "Dividir e conferir",
+      "title": "Plano 2 · 40 min",
+      "situation": "40 minutos serão divididos igualmente em quatro etapas. Leve a duração de uma etapa.",
+      "teach": "Divida o total pelo número de etapas iguais. Para conferir, multiplique a duração de uma pelo número de etapas.",
+      "example": "Quatro etapas iguais em 20 minutos: cada uma tem 5; 4 × 5 = 20.",
+      "action": "Encontre a peça «10 min» e leve-a ao professor.",
+      "correct": "10 min",
+      "objects": [
+        "36 min",
+        "10 min",
+        "20 min"
+      ],
+      "feedback": "10 minutos resolve esta etapa. Divida o total pelo número de etapas iguais. Para conferir, multiplique a duração de uma pelo número de etapas.",
+      "correction": "Divida o total pelo número de etapas iguais. Para conferir, multiplique a duração de uma pelo número de etapas.",
+      "visual": {
+        "total": 40,
+        "parts": 4,
+        "answer": 10
+      }
+    },
+    {
+      "id": "expedicao-do-tempo-27",
+      "chapter": "Dividir e conferir",
+      "title": "Plano 3 · 48 min",
+      "situation": "48 minutos serão divididos igualmente em quatro etapas. Leve a duração de uma etapa.",
+      "teach": "Divida o total pelo número de etapas iguais. Para conferir, multiplique a duração de uma pelo número de etapas.",
+      "example": "Quatro etapas iguais em 20 minutos: cada uma tem 5; 4 × 5 = 20.",
+      "action": "Encontre a peça «12 min» e leve-a ao professor.",
+      "correct": "12 min",
+      "objects": [
+        "12 min",
+        "24 min",
+        "44 min"
+      ],
+      "feedback": "12 minutos resolve esta etapa. Divida o total pelo número de etapas iguais. Para conferir, multiplique a duração de uma pelo número de etapas.",
+      "correction": "Divida o total pelo número de etapas iguais. Para conferir, multiplique a duração de uma pelo número de etapas.",
+      "visual": {
+        "total": 48,
+        "parts": 4,
+        "answer": 12
+      }
+    },
+    {
+      "id": "expedicao-do-tempo-28",
+      "chapter": "Dividir e conferir",
+      "title": "Plano 4 · 56 min",
+      "situation": "56 minutos serão divididos igualmente em quatro etapas. Leve a duração de uma etapa.",
+      "teach": "Divida o total pelo número de etapas iguais. Para conferir, multiplique a duração de uma pelo número de etapas.",
+      "example": "Quatro etapas iguais em 20 minutos: cada uma tem 5; 4 × 5 = 20.",
+      "action": "Encontre a peça «14 min» e leve-a ao professor.",
+      "correct": "14 min",
+      "objects": [
+        "28 min",
+        "52 min",
+        "14 min"
+      ],
+      "feedback": "14 minutos resolve esta etapa. Divida o total pelo número de etapas iguais. Para conferir, multiplique a duração de uma pelo número de etapas.",
+      "correction": "Divida o total pelo número de etapas iguais. Para conferir, multiplique a duração de uma pelo número de etapas.",
+      "visual": {
+        "total": 56,
+        "parts": 4,
+        "answer": 14
+      }
+    },
+    {
+      "id": "expedicao-do-tempo-29",
+      "chapter": "Transferir para outro plano",
+      "title": "Plano 1 · 32 min",
+      "situation": "Um novo plano tem 32 minutos. Metade será usada no exercício e um quarto na revisão. Monte o tempo que sobra.",
+      "teach": "Calcule cada parte do mesmo total, some as partes usadas e subtraia do total. O restante precisa completar a unidade inteira.",
+      "example": "Em 20 minutos: 10 para exercício e 5 para revisão; 20 − 10 − 5 = 5 de restante.",
+      "action": "Encontre a peça «8 min» e leve-a ao professor.",
+      "correct": "8 min",
+      "objects": [
+        "24 min",
+        "8 min",
+        "16 min"
+      ],
+      "feedback": "8 minutos resolve esta etapa. Calcule cada parte do mesmo total, some as partes usadas e subtraia do total. O restante precisa completar a unidade inteira.",
+      "correction": "Calcule cada parte do mesmo total, some as partes usadas e subtraia do total. O restante precisa completar a unidade inteira.",
+      "visual": {
+        "total": 32,
+        "parts": 4,
+        "answer": 8
+      }
+    },
+    {
+      "id": "expedicao-do-tempo-30",
+      "chapter": "Transferir para outro plano",
+      "title": "Plano 2 · 40 min",
+      "situation": "Um novo plano tem 40 minutos. Metade será usada no exercício e um quarto na revisão. Monte o tempo que sobra.",
+      "teach": "Calcule cada parte do mesmo total, some as partes usadas e subtraia do total. O restante precisa completar a unidade inteira.",
+      "example": "Em 20 minutos: 10 para exercício e 5 para revisão; 20 − 10 − 5 = 5 de restante.",
+      "action": "Encontre a peça «10 min» e leve-a ao professor.",
+      "correct": "10 min",
+      "objects": [
+        "10 min",
+        "20 min",
+        "30 min"
+      ],
+      "feedback": "10 minutos resolve esta etapa. Calcule cada parte do mesmo total, some as partes usadas e subtraia do total. O restante precisa completar a unidade inteira.",
+      "correction": "Calcule cada parte do mesmo total, some as partes usadas e subtraia do total. O restante precisa completar a unidade inteira.",
+      "visual": {
+        "total": 40,
+        "parts": 4,
+        "answer": 10
+      }
+    },
+    {
+      "id": "expedicao-do-tempo-31",
+      "chapter": "Transferir para outro plano",
+      "title": "Plano 3 · 48 min",
+      "situation": "Um novo plano tem 48 minutos. Metade será usada no exercício e um quarto na revisão. Monte o tempo que sobra.",
+      "teach": "Calcule cada parte do mesmo total, some as partes usadas e subtraia do total. O restante precisa completar a unidade inteira.",
+      "example": "Em 20 minutos: 10 para exercício e 5 para revisão; 20 − 10 − 5 = 5 de restante.",
+      "action": "Encontre a peça «12 min» e leve-a ao professor.",
+      "correct": "12 min",
+      "objects": [
+        "24 min",
+        "36 min",
+        "12 min"
+      ],
+      "feedback": "12 minutos resolve esta etapa. Calcule cada parte do mesmo total, some as partes usadas e subtraia do total. O restante precisa completar a unidade inteira.",
+      "correction": "Calcule cada parte do mesmo total, some as partes usadas e subtraia do total. O restante precisa completar a unidade inteira.",
+      "visual": {
+        "total": 48,
+        "parts": 4,
+        "answer": 12
+      }
+    },
+    {
+      "id": "expedicao-do-tempo-32",
+      "chapter": "Transferir para outro plano",
+      "title": "Plano 4 · 56 min",
+      "situation": "Um novo plano tem 56 minutos. Metade será usada no exercício e um quarto na revisão. Monte o tempo que sobra.",
+      "teach": "Calcule cada parte do mesmo total, some as partes usadas e subtraia do total. O restante precisa completar a unidade inteira.",
+      "example": "Em 20 minutos: 10 para exercício e 5 para revisão; 20 − 10 − 5 = 5 de restante.",
+      "action": "Encontre a peça «14 min» e leve-a ao professor.",
+      "correct": "14 min",
+      "objects": [
+        "42 min",
+        "14 min",
+        "28 min"
+      ],
+      "feedback": "14 minutos resolve esta etapa. Calcule cada parte do mesmo total, some as partes usadas e subtraia do total. O restante precisa completar a unidade inteira.",
+      "correction": "Calcule cada parte do mesmo total, some as partes usadas e subtraia do total. O restante precisa completar a unidade inteira.",
+      "visual": {
+        "total": 56,
+        "parts": 4,
+        "answer": 14
+      }
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Metade divide o total em quantas partes iguais?",
+      "options": [
+        "Duas.",
+        "Quatro."
+      ],
+      "answer": 0,
+      "feedback": "Metade: duas partes iguais.",
+      "hint": "Lembre da oficina da metade."
+    },
+    {
+      "prompt": "Um quarto de 20 minutos é quanto?",
+      "options": [
+        "10 minutos.",
+        "5 minutos."
+      ],
+      "answer": 1,
+      "feedback": "20 ÷ 4 = 5 minutos.",
+      "hint": "A explicação usou 20 dividido por 4."
+    },
+    {
+      "prompt": "Como conferir o restante?",
+      "options": [
+        "Somar usado e restante para obter o total.",
+        "Ignorar o total."
+      ],
+      "answer": 0,
+      "feedback": "Usado + restante precisa completar o total.",
+      "hint": "Lembre da montagem final do plano."
+    }
+  ],
+  "summary": "Identifique o total, encontre partes iguais, reúna as durações e confira se o usado e o restante completam o plano. A unidade minuto acompanha cada resultado."
+}

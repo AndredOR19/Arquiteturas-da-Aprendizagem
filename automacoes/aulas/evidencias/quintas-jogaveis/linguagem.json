@@ -1,0 +1,82 @@
+{
+  "versao": "3.10.1-plataforma",
+  "gerado_em": "2026-12-02T22:53:15.399949+00:00",
+  "aulas": {
+    "cidade-dos-direitos": {
+      "bloqueado": 0,
+      "bloqueios": [],
+      "avisos_comando_longo": [],
+      "conteudo_sha256": null,
+      "clareza_sha256": null,
+      "plataforma_arquivos": {
+        "conteudo.json": "005188f32cc5d68f2c727d8f6d2071a0c22fe85f8eb45676d405302effa1c3ab",
+        "index.html": "88d8a949e3e2ec22f3e215b5c36f6662eba10b87e3ed7bc0e75d2d064a40aeaf",
+        "assets/game.js": "3dbfafbc14d7e158c131a2cdd694d3fd9174cc194b3480ad70926719feba36b9",
+        "apoio/banco.json": "8854b805cc80f65f79e5810615b42da5558c25edfaf65226848da61e67512bf1",
+        "apoio/apoio.js": "9be8a37d7d27b1b3ad86cbe44f25c5fe88ef353e13e93f3b575999840f1491dd",
+        "apoio/index.html": "01ed6ad15abff1766fe434293ef7a617c4dec41d2c9b1a0fdce2cdaee68cb4a2",
+        "exemplos/conteudo.json": "c4f1f0d754472ebd21de48dc848cd4b5d74d730abfb57619e3fd72a6ebb8fdd3",
+        "exemplos/index.html": "22bf286d0005441ac2e6609381091a4faa2ddc809014e434bd790f5aede951cf",
+        "exemplos/assets/game.js": "5117ab079518abfb94da5670f4b9fa62467f93facfb7b3e4f98c44492ce3680e"
+      },
+      "revisao_humana": "Relações e exemplos revistos na autoria; compreensão em sala e aparelho físico pendentes."
+    },
+    "expedicao-do-tempo": {
+      "bloqueado": 0,
+      "bloqueios": [],
+      "avisos_comando_longo": [],
+      "conteudo_sha256": null,
+      "clareza_sha256": null,
+      "plataforma_arquivos": {
+        "conteudo.json": "9b011352db218daa56d68426faff368ddc2f65f311157da09af45a86f06251cd",
+        "index.html": "315d42d6c07f3d57ef5acd6c5d23ae1b40f1434d217419b7daba3f5d794b664b",
+        "assets/game.js": "3dbfafbc14d7e158c131a2cdd694d3fd9174cc194b3480ad70926719feba36b9",
+        "apoio/banco.json": "b89032319e32db3e94bd1662d00459db9a069497c20309bf28d813a59c7061ed",
+        "apoio/apoio.js": "9be8a37d7d27b1b3ad86cbe44f25c5fe88ef353e13e93f3b575999840f1491dd",
+        "apoio/index.html": "500083c1fe750e04c6dc755d3963921cf850112bf32b68a26631a9c3f217853b",
+        "exemplos/conteudo.json": "1e815e29b95c30c53dd3f35f36f4735ccd9f7d2ead73039f6b09d4d65f659909",
+        "exemplos/index.html": "5ab844dbeda52e67f521b9c4e8f7be52e98b11b4d2d8657f182832629f4df6fc",
+        "exemplos/assets/game.js": "5117ab079518abfb94da5670f4b9fa62467f93facfb7b3e4f98c44492ce3680e"
+      },
+      "revisao_humana": "Relações e exemplos revistos na autoria; compreensão em sala e aparelho físico pendentes."
+    },
+    "observatorio-das-sombras": {
+      "bloqueado": 0,
+      "bloqueios": [],
+      "avisos_comando_longo": [],
+      "conteudo_sha256": null,
+      "clareza_sha256": null,
+      "plataforma_arquivos": {
+        "conteudo.json": "cf6047da61bc489a68c121c81eadeab6b812ed87cb3c2ee1d0492044be7bb9d2",
+        "index.html": "3355ed60428fd2744b294a459ba6c5379c440129ced9a223c06788bfef1d0322",
+        "assets/game.js": "3dbfafbc14d7e158c131a2cdd694d3fd9174cc194b3480ad70926719feba36b9",
+        "apoio/banco.json": "e462994e4f46d322716a2988ca51c5cbfb9e9b958c945e96c4f9b44bb7719422",
+        "apoio/apoio.js": "9be8a37d7d27b1b3ad86cbe44f25c5fe88ef353e13e93f3b575999840f1491dd",
+        "apoio/index.html": "a4a6f36b3bb7270892266db331ba9e936d83a411ca6e19829cfe33454773ca6a",
+        "exemplos/conteudo.json": "a012ed587f6a7bd7ab3052e36e22c8b301a13036becef1bf8e728b44680c697f",
+        "exemplos/index.html": "cda320f7c035e623dad440c8f606f0084dff9427f3137a6bad0438178ad1956a",
+        "exemplos/assets/game.js": "5117ab079518abfb94da5670f4b9fa62467f93facfb7b3e4f98c44492ce3680e"
+      },
+      "revisao_humana": "Relações e exemplos revistos na autoria; compreensão em sala e aparelho físico pendentes."
+    },
+    "oficina-do-calor": {
+      "bloqueado": 0,
+      "bloqueios": [],
+      "avisos_comando_longo": [],
+      "conteudo_sha256": null,
+      "clareza_sha256": null,
+      "plataforma_arquivos": {
+        "conteudo.json": "7a25e53172e4a1cb02fb44f50c233fd13a58ffc0f2ad3f0ff91d558f5d4dc29c",
+        "index.html": "b8395137c61c5e924ee0bcd9bb6557361bf61923d93f153056000d06046a34fc",
+        "assets/game.js": "3dbfafbc14d7e158c131a2cdd694d3fd9174cc194b3480ad70926719feba36b9",
+        "apoio/banco.json": "0bb3fd56cbbd93dfa6ace2f967541914ad168ffd20263fc7fee7cd1276f74dd2",
+        "apoio/apoio.js": "9be8a37d7d27b1b3ad86cbe44f25c5fe88ef353e13e93f3b575999840f1491dd",
+        "apoio/index.html": "ae1807eb8667639e20523b6d2571683b88b0a37fd42004fe0e5f509eb51a0459",
+        "exemplos/conteudo.json": "bbc9c0d348c08065468f9a8f38f8226d237f2433e9e66031618d80fce6143050",
+        "exemplos/index.html": "c35c8f5b1544da3c435c045a82684623b635a913cbcbfe23268fb01dde883786",
+        "exemplos/assets/game.js": "5117ab079518abfb94da5670f4b9fa62467f93facfb7b3e4f98c44492ce3680e"
+      },
+      "revisao_humana": "Relações e exemplos revistos na autoria; compreensão em sala e aparelho físico pendentes."
+    }
+  }
+}
