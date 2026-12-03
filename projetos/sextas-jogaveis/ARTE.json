@@ -1,0 +1,20 @@
+{
+  "estado": "Arte ficcional de ambientação, não documento histórico nem dado científico",
+  "origem": "Personagens e três cenários visuais aprovados do lote anterior; nova sala de mapas e nova agência de mídia geradas nesta sessão.",
+  "prompts": [
+    "Exposição escolar ficcional de História e Geografia, janelas para paisagem brasileira, mapas ilustrativos sem valor documental, sem pessoas ou texto.",
+    "Laboratório escolar de mídia e agência de notícias, telas abstratas sem texto, sem pessoas."
+  ],
+  "sha256": {
+    "aulas/passagens-de-luz/praca-das-memorias/assets/cenario-v2.webp": "c1e8ccd3bf9044c4ec2245a447cf6e12b485bef6a9e29fca70fac18f001ca32d",
+    "aulas/passagens-de-luz/praca-das-memorias/assets/personagens-v2.webp": "2c9e3197806b4edcc9cac191a28b0b676161add2f35a5f1b0147788af52f45a3",
+    "aulas/passagens-de-luz/laboratorio-das-comparacoes/assets/cenario-v2.webp": "a73c898890e78140305728681d3f00ed6a9c97ca28a88e891b7a30febf9d1566",
+    "aulas/passagens-de-luz/laboratorio-das-comparacoes/assets/personagens-v2.webp": "2c9e3197806b4edcc9cac191a28b0b676161add2f35a5f1b0147788af52f45a3",
+    "aulas/passagens-de-luz/agencia-das-pistas/assets/cenario-v2.webp": "e8d2a1914eacb1d2ea03350acb3041797d799f4a9eb6f8e387d542a4d6d7f3f9",
+    "aulas/passagens-de-luz/agencia-das-pistas/assets/personagens-v2.webp": "2c9e3197806b4edcc9cac191a28b0b676161add2f35a5f1b0147788af52f45a3",
+    "aulas/passagens-de-luz/mapas-de-muitas-historias/assets/cenario-v2.webp": "536ec36b3b2a1c0cb73386ca146be28fa118042f0293aa7cb308e2e50b8ae41e",
+    "aulas/passagens-de-luz/mapas-de-muitas-historias/assets/personagens-v2.webp": "2c9e3197806b4edcc9cac191a28b0b676161add2f35a5f1b0147788af52f45a3",
+    "aulas/passagens-de-luz/atelier-das-partes/assets/cenario-v2.webp": "ff01ecd6674c0fa3a7063d3cb0b3da7930fe5a31d47a924c9fde4e54c1f87d7d",
+    "aulas/passagens-de-luz/atelier-das-partes/assets/personagens-v2.webp": "2c9e3197806b4edcc9cac191a28b0b676161add2f35a5f1b0147788af52f45a3"
+  }
+}

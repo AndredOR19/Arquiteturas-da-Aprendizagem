@@ -1,0 +1,1491 @@
+{
+  "id": "laboratorio-das-comparacoes",
+  "version": "1.0.0",
+  "route": "principal",
+  "kind": "heat",
+  "title": "Laboratório das Comparações",
+  "grade": "9º ano",
+  "subject": "Práticas Experimentais",
+  "tagline": "Descubra, abra caminhos e ajude a montar nossa mostra.",
+  "intro": "Converse com Lia, veja um exemplo e leve a descoberta ao professor. Use luz para abrir barreiras e desvie das bolas. Você pode pedir ajuda para passar.",
+  "record": "Explorar Laboratório das Comparações: uma pergunta que podemos testar; deixar a comparação justa; combinar quando começar e parar; ler dados sem inventar; repetir para comparar melhor; o que podemos dizer; trabalhar com cuidado; organizar o que descobrimos. Ações motoras e ajudas separadas da avaliação do conteúdo; diálogo, exemplos, aplicação e retomada final.",
+  "context": "Proposta de continuidade metodológica do laboratório do teste justo. Plano específico de Herbert não localizado; não representa sequência confirmada pelo regente. Resultados numéricos são simulados.",
+  "palette": [
+    "#b9c7e7",
+    "#f2e0c7",
+    "#d2c3c7",
+    "#7d779b",
+    "#7ba49b"
+  ],
+  "sceneLabels": [
+    "UMA PERGUNTA QUE PODEMOS TESTAR",
+    "DEIXAR A COMPARAÇÃO JUSTA",
+    "COMBINAR QUANDO COMEÇAR E PARAR",
+    "LER DADOS SEM INVENTAR"
+  ],
+  "skills": [
+    {
+      "code": "Competência geral 2",
+      "text": "Exercitar a curiosidade intelectual e recorrer à investigação, reflexão e análise crítica; recorte metodológico, sem código específico de Ciências atribuído."
+    }
+  ],
+  "sources": [
+    {
+      "title": "MEC — BNCC, competência geral 2",
+      "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf"
+    },
+    {
+      "title": "MEC — documento curricular de referência",
+      "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf"
+    },
+    {
+      "title": "MEC — documento curricular de referência",
+      "url": "https://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf"
+    }
+  ],
+  "missions": [
+    {
+      "id": "laboratorio-das-comparacoes-01",
+      "chapter": "Uma pergunta que podemos testar",
+      "title": "Uma pergunta que podemos testar · 1",
+      "situation": "No teste com sal, encontre a pergunta que compara mexer e não mexer.",
+      "teach": "Vamos ajudar Lia a organizar uma experiência com água e sal. Queremos saber se mexer a água muda o tempo para deixar de ver os grãos.",
+      "example": "Em outro teste, podemos perguntar se uma folha de papel dobrada cai em tempo diferente de uma folha aberta.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Mexer muda o tempo?",
+      "objects": [
+        "Mexer muda o tempo?",
+        "Qual copo é mais bonito?",
+        "Quem gosta de sal?"
+      ],
+      "feedback": "Mexer muda o tempo?. Vamos ajudar Lia a organizar uma experiência com água e sal. Queremos saber se mexer a água muda o tempo para deixar de ver os grãos.",
+      "correction": "Vamos ajudar Lia a organizar uma experiência com água e sal. Queremos saber se mexer a água muda o tempo para deixar de ver os grãos.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+        "case": "No teste com sal, encontre a pergunta que compara mexer e não mexer.",
+        "simple": "Vamos ajudar Lia a organizar uma experiência com água e sal. Queremos saber se mexer a água muda o tempo para deixar de ver os grãos.",
+        "example": "Em outro teste, podemos perguntar se uma folha de papel dobrada cai em tempo diferente de uma folha aberta.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+          "Vamos ajudar Lia a organizar uma experiência com água e sal. Queremos saber se mexer a água muda o tempo para deixar de ver os grãos.",
+          "Veja outro exemplo. Em outro teste, podemos perguntar se uma folha de papel dobrada cai em tempo diferente de uma folha aberta.",
+          "Agora é sua vez. No teste com sal, encontre a pergunta que compara mexer e não mexer.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Mexer muda o tempo?. Vamos ajudar Lia a organizar uma experiência com água e sal. Queremos saber se mexer a água muda o tempo para deixar de ver os grãos.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "laboratorio-das-comparacoes-02",
+      "chapter": "Uma pergunta que podemos testar",
+      "title": "Uma pergunta que podemos testar · 2",
+      "situation": "Vamos observar o fim do teste. Escolha algo que conseguimos medir.",
+      "teach": "Vamos ajudar Lia a organizar uma experiência com água e sal. Queremos saber se mexer a água muda o tempo para deixar de ver os grãos.",
+      "example": "Em outro teste, podemos perguntar se uma folha de papel dobrada cai em tempo diferente de uma folha aberta.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Tempo em segundos",
+      "objects": [
+        "Gostar da mistura",
+        "Beleza da água",
+        "Tempo em segundos"
+      ],
+      "feedback": "Tempo em segundos. Vamos ajudar Lia a organizar uma experiência com água e sal. Queremos saber se mexer a água muda o tempo para deixar de ver os grãos.",
+      "correction": "Vamos ajudar Lia a organizar uma experiência com água e sal. Queremos saber se mexer a água muda o tempo para deixar de ver os grãos.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+        "case": "Vamos observar o fim do teste. Escolha algo que conseguimos medir.",
+        "simple": "Vamos ajudar Lia a organizar uma experiência com água e sal. Queremos saber se mexer a água muda o tempo para deixar de ver os grãos.",
+        "example": "Em outro teste, podemos perguntar se uma folha de papel dobrada cai em tempo diferente de uma folha aberta.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+          "Vamos ajudar Lia a organizar uma experiência com água e sal. Queremos saber se mexer a água muda o tempo para deixar de ver os grãos.",
+          "Veja outro exemplo. Em outro teste, podemos perguntar se uma folha de papel dobrada cai em tempo diferente de uma folha aberta.",
+          "Agora é sua vez. Vamos observar o fim do teste. Escolha algo que conseguimos medir.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Tempo em segundos. Vamos ajudar Lia a organizar uma experiência com água e sal. Queremos saber se mexer a água muda o tempo para deixar de ver os grãos.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "laboratorio-das-comparacoes-03",
+      "chapter": "Uma pergunta que podemos testar",
+      "title": "Uma pergunta que podemos testar · 3",
+      "situation": "Antes de começar, precisamos de uma previsão que possa ser testada.",
+      "teach": "Vamos ajudar Lia a organizar uma experiência com água e sal. Queremos saber se mexer a água muda o tempo para deixar de ver os grãos.",
+      "example": "Em outro teste, podemos perguntar se uma folha de papel dobrada cai em tempo diferente de uma folha aberta.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Mexer pode mudar o tempo",
+      "objects": [
+        "Não precisamos observar",
+        "Mexer pode mudar o tempo",
+        "O teste sempre confirma tudo"
+      ],
+      "feedback": "Mexer pode mudar o tempo. Vamos ajudar Lia a organizar uma experiência com água e sal. Queremos saber se mexer a água muda o tempo para deixar de ver os grãos.",
+      "correction": "Vamos ajudar Lia a organizar uma experiência com água e sal. Queremos saber se mexer a água muda o tempo para deixar de ver os grãos.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+        "case": "Antes de começar, precisamos de uma previsão que possa ser testada.",
+        "simple": "Vamos ajudar Lia a organizar uma experiência com água e sal. Queremos saber se mexer a água muda o tempo para deixar de ver os grãos.",
+        "example": "Em outro teste, podemos perguntar se uma folha de papel dobrada cai em tempo diferente de uma folha aberta.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+          "Vamos ajudar Lia a organizar uma experiência com água e sal. Queremos saber se mexer a água muda o tempo para deixar de ver os grãos.",
+          "Veja outro exemplo. Em outro teste, podemos perguntar se uma folha de papel dobrada cai em tempo diferente de uma folha aberta.",
+          "Agora é sua vez. Antes de começar, precisamos de uma previsão que possa ser testada.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Mexer pode mudar o tempo. Vamos ajudar Lia a organizar uma experiência com água e sal. Queremos saber se mexer a água muda o tempo para deixar de ver os grãos.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "laboratorio-das-comparacoes-04",
+      "chapter": "Uma pergunta que podemos testar",
+      "title": "Uma pergunta que podemos testar · 4",
+      "situation": "Queremos comparar dois copos. Escolha uma mudança por vez.",
+      "teach": "Vamos ajudar Lia a organizar uma experiência com água e sal. Queremos saber se mexer a água muda o tempo para deixar de ver os grãos.",
+      "example": "Em outro teste, podemos perguntar se uma folha de papel dobrada cai em tempo diferente de uma folha aberta.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Mudar só a agitação",
+      "objects": [
+        "Mudar só a agitação",
+        "Mudar água, sal e copo",
+        "Mudar tudo junto"
+      ],
+      "feedback": "Mudar só a agitação. Vamos ajudar Lia a organizar uma experiência com água e sal. Queremos saber se mexer a água muda o tempo para deixar de ver os grãos.",
+      "correction": "Vamos ajudar Lia a organizar uma experiência com água e sal. Queremos saber se mexer a água muda o tempo para deixar de ver os grãos.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+        "case": "Queremos comparar dois copos. Escolha uma mudança por vez.",
+        "simple": "Vamos ajudar Lia a organizar uma experiência com água e sal. Queremos saber se mexer a água muda o tempo para deixar de ver os grãos.",
+        "example": "Em outro teste, podemos perguntar se uma folha de papel dobrada cai em tempo diferente de uma folha aberta.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+          "Vamos ajudar Lia a organizar uma experiência com água e sal. Queremos saber se mexer a água muda o tempo para deixar de ver os grãos.",
+          "Veja outro exemplo. Em outro teste, podemos perguntar se uma folha de papel dobrada cai em tempo diferente de uma folha aberta.",
+          "Agora é sua vez. Queremos comparar dois copos. Escolha uma mudança por vez.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Mudar só a agitação. Vamos ajudar Lia a organizar uma experiência com água e sal. Queremos saber se mexer a água muda o tempo para deixar de ver os grãos.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "laboratorio-das-comparacoes-05",
+      "chapter": "Deixar a comparação justa",
+      "title": "Deixar a comparação justa · 1",
+      "situation": "Um copo tem 100 mL de água. Prepare o outro para uma comparação justa.",
+      "teach": "Se mudarmos muitas coisas, não saberemos o que mudou o resultado. Nos dois copos, deixe igual a água, o sal e o recipiente.",
+      "example": "Para comparar duas lanternas, use a mesma parede e a mesma distância. Assim fica mais fácil comparar a luz.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "100 mL de água",
+      "objects": [
+        "200 mL de água",
+        "Sem água",
+        "100 mL de água"
+      ],
+      "feedback": "100 mL de água. Se mudarmos muitas coisas, não saberemos o que mudou o resultado. Nos dois copos, deixe igual a água, o sal e o recipiente.",
+      "correction": "Se mudarmos muitas coisas, não saberemos o que mudou o resultado. Nos dois copos, deixe igual a água, o sal e o recipiente.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+        "case": "Um copo tem 100 mL de água. Prepare o outro para uma comparação justa.",
+        "simple": "Se mudarmos muitas coisas, não saberemos o que mudou o resultado. Nos dois copos, deixe igual a água, o sal e o recipiente.",
+        "example": "Para comparar duas lanternas, use a mesma parede e a mesma distância. Assim fica mais fácil comparar a luz.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+          "Se mudarmos muitas coisas, não saberemos o que mudou o resultado. Nos dois copos, deixe igual a água, o sal e o recipiente.",
+          "Veja outro exemplo. Para comparar duas lanternas, use a mesma parede e a mesma distância. Assim fica mais fácil comparar a luz.",
+          "Agora é sua vez. Um copo tem 100 mL de água. Prepare o outro para uma comparação justa.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: 100 mL de água. Se mudarmos muitas coisas, não saberemos o que mudou o resultado. Nos dois copos, deixe igual a água, o sal e o recipiente.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "laboratorio-das-comparacoes-06",
+      "chapter": "Deixar a comparação justa",
+      "title": "Deixar a comparação justa · 2",
+      "situation": "Em um copo colocamos uma colher rasa de sal. Prepare o outro.",
+      "teach": "Se mudarmos muitas coisas, não saberemos o que mudou o resultado. Nos dois copos, deixe igual a água, o sal e o recipiente.",
+      "example": "Para comparar duas lanternas, use a mesma parede e a mesma distância. Assim fica mais fácil comparar a luz.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Uma colher rasa de sal",
+      "objects": [
+        "Uma colher de açúcar",
+        "Uma colher rasa de sal",
+        "Três colheres de sal"
+      ],
+      "feedback": "Uma colher rasa de sal. Se mudarmos muitas coisas, não saberemos o que mudou o resultado. Nos dois copos, deixe igual a água, o sal e o recipiente.",
+      "correction": "Se mudarmos muitas coisas, não saberemos o que mudou o resultado. Nos dois copos, deixe igual a água, o sal e o recipiente.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+        "case": "Em um copo colocamos uma colher rasa de sal. Prepare o outro.",
+        "simple": "Se mudarmos muitas coisas, não saberemos o que mudou o resultado. Nos dois copos, deixe igual a água, o sal e o recipiente.",
+        "example": "Para comparar duas lanternas, use a mesma parede e a mesma distância. Assim fica mais fácil comparar a luz.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+          "Se mudarmos muitas coisas, não saberemos o que mudou o resultado. Nos dois copos, deixe igual a água, o sal e o recipiente.",
+          "Veja outro exemplo. Para comparar duas lanternas, use a mesma parede e a mesma distância. Assim fica mais fácil comparar a luz.",
+          "Agora é sua vez. Em um copo colocamos uma colher rasa de sal. Prepare o outro.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Uma colher rasa de sal. Se mudarmos muitas coisas, não saberemos o que mudou o resultado. Nos dois copos, deixe igual a água, o sal e o recipiente.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "laboratorio-das-comparacoes-07",
+      "chapter": "Deixar a comparação justa",
+      "title": "Deixar a comparação justa · 3",
+      "situation": "A água do primeiro copo está à temperatura da sala. Escolha a outra água.",
+      "teach": "Se mudarmos muitas coisas, não saberemos o que mudou o resultado. Nos dois copos, deixe igual a água, o sal e o recipiente.",
+      "example": "Para comparar duas lanternas, use a mesma parede e a mesma distância. Assim fica mais fácil comparar a luz.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Água da mesma temperatura",
+      "objects": [
+        "Água da mesma temperatura",
+        "Água muito quente",
+        "Água gelada"
+      ],
+      "feedback": "Água da mesma temperatura. Se mudarmos muitas coisas, não saberemos o que mudou o resultado. Nos dois copos, deixe igual a água, o sal e o recipiente.",
+      "correction": "Se mudarmos muitas coisas, não saberemos o que mudou o resultado. Nos dois copos, deixe igual a água, o sal e o recipiente.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+        "case": "A água do primeiro copo está à temperatura da sala. Escolha a outra água.",
+        "simple": "Se mudarmos muitas coisas, não saberemos o que mudou o resultado. Nos dois copos, deixe igual a água, o sal e o recipiente.",
+        "example": "Para comparar duas lanternas, use a mesma parede e a mesma distância. Assim fica mais fácil comparar a luz.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+          "Se mudarmos muitas coisas, não saberemos o que mudou o resultado. Nos dois copos, deixe igual a água, o sal e o recipiente.",
+          "Veja outro exemplo. Para comparar duas lanternas, use a mesma parede e a mesma distância. Assim fica mais fácil comparar a luz.",
+          "Agora é sua vez. A água do primeiro copo está à temperatura da sala. Escolha a outra água.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Água da mesma temperatura. Se mudarmos muitas coisas, não saberemos o que mudou o resultado. Nos dois copos, deixe igual a água, o sal e o recipiente.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "laboratorio-das-comparacoes-08",
+      "chapter": "Deixar a comparação justa",
+      "title": "Deixar a comparação justa · 4",
+      "situation": "Os copos precisam permitir a mesma observação. Escolha o par.",
+      "teach": "Se mudarmos muitas coisas, não saberemos o que mudou o resultado. Nos dois copos, deixe igual a água, o sal e o recipiente.",
+      "example": "Para comparar duas lanternas, use a mesma parede e a mesma distância. Assim fica mais fácil comparar a luz.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Dois copos iguais",
+      "objects": [
+        "Uma caixa e um copo",
+        "Uma panela fechada e um copo",
+        "Dois copos iguais"
+      ],
+      "feedback": "Dois copos iguais. Se mudarmos muitas coisas, não saberemos o que mudou o resultado. Nos dois copos, deixe igual a água, o sal e o recipiente.",
+      "correction": "Se mudarmos muitas coisas, não saberemos o que mudou o resultado. Nos dois copos, deixe igual a água, o sal e o recipiente.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+        "case": "Os copos precisam permitir a mesma observação. Escolha o par.",
+        "simple": "Se mudarmos muitas coisas, não saberemos o que mudou o resultado. Nos dois copos, deixe igual a água, o sal e o recipiente.",
+        "example": "Para comparar duas lanternas, use a mesma parede e a mesma distância. Assim fica mais fácil comparar a luz.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+          "Se mudarmos muitas coisas, não saberemos o que mudou o resultado. Nos dois copos, deixe igual a água, o sal e o recipiente.",
+          "Veja outro exemplo. Para comparar duas lanternas, use a mesma parede e a mesma distância. Assim fica mais fácil comparar a luz.",
+          "Agora é sua vez. Os copos precisam permitir a mesma observação. Escolha o par.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Dois copos iguais. Se mudarmos muitas coisas, não saberemos o que mudou o resultado. Nos dois copos, deixe igual a água, o sal e o recipiente.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "laboratorio-das-comparacoes-09",
+      "chapter": "Combinar quando começar e parar",
+      "title": "Combinar quando começar e parar · 1",
+      "situation": "Escolha o momento combinado para ligar o relógio.",
+      "teach": "O relógio precisa começar e parar do mesmo jeito nos dois testes. Aqui ele começa quando o sal entra e para quando não vemos mais grãos.",
+      "example": "Em uma corrida curta, todos usam a mesma linha de largada e a mesma linha de chegada.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Quando colocar o sal",
+      "objects": [
+        "Quando quiser",
+        "Quando colocar o sal",
+        "Depois que o sal sumir"
+      ],
+      "feedback": "Quando colocar o sal. O relógio precisa começar e parar do mesmo jeito nos dois testes. Aqui ele começa quando o sal entra e para quando não vemos mais grãos.",
+      "correction": "O relógio precisa começar e parar do mesmo jeito nos dois testes. Aqui ele começa quando o sal entra e para quando não vemos mais grãos.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+        "case": "Escolha o momento combinado para ligar o relógio.",
+        "simple": "O relógio precisa começar e parar do mesmo jeito nos dois testes. Aqui ele começa quando o sal entra e para quando não vemos mais grãos.",
+        "example": "Em uma corrida curta, todos usam a mesma linha de largada e a mesma linha de chegada.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+          "O relógio precisa começar e parar do mesmo jeito nos dois testes. Aqui ele começa quando o sal entra e para quando não vemos mais grãos.",
+          "Veja outro exemplo. Em uma corrida curta, todos usam a mesma linha de largada e a mesma linha de chegada.",
+          "Agora é sua vez. Escolha o momento combinado para ligar o relógio.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Quando colocar o sal. O relógio precisa começar e parar do mesmo jeito nos dois testes. Aqui ele começa quando o sal entra e para quando não vemos mais grãos.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "laboratorio-das-comparacoes-10",
+      "chapter": "Combinar quando começar e parar",
+      "title": "Combinar quando começar e parar · 2",
+      "situation": "Escolha o momento combinado para parar o relógio.",
+      "teach": "O relógio precisa começar e parar do mesmo jeito nos dois testes. Aqui ele começa quando o sal entra e para quando não vemos mais grãos.",
+      "example": "Em uma corrida curta, todos usam a mesma linha de largada e a mesma linha de chegada.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Quando não vemos mais grãos",
+      "objects": [
+        "Quando não vemos mais grãos",
+        "Ao ouvir uma música",
+        "Depois de cinco horas"
+      ],
+      "feedback": "Quando não vemos mais grãos. O relógio precisa começar e parar do mesmo jeito nos dois testes. Aqui ele começa quando o sal entra e para quando não vemos mais grãos.",
+      "correction": "O relógio precisa começar e parar do mesmo jeito nos dois testes. Aqui ele começa quando o sal entra e para quando não vemos mais grãos.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+        "case": "Escolha o momento combinado para parar o relógio.",
+        "simple": "O relógio precisa começar e parar do mesmo jeito nos dois testes. Aqui ele começa quando o sal entra e para quando não vemos mais grãos.",
+        "example": "Em uma corrida curta, todos usam a mesma linha de largada e a mesma linha de chegada.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+          "O relógio precisa começar e parar do mesmo jeito nos dois testes. Aqui ele começa quando o sal entra e para quando não vemos mais grãos.",
+          "Veja outro exemplo. Em uma corrida curta, todos usam a mesma linha de largada e a mesma linha de chegada.",
+          "Agora é sua vez. Escolha o momento combinado para parar o relógio.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Quando não vemos mais grãos. O relógio precisa começar e parar do mesmo jeito nos dois testes. Aqui ele começa quando o sal entra e para quando não vemos mais grãos.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "laboratorio-das-comparacoes-11",
+      "chapter": "Combinar quando começar e parar",
+      "title": "Combinar quando começar e parar · 3",
+      "situation": "Precisamos registrar a duração. Escolha a unidade usada neste teste.",
+      "teach": "O relógio precisa começar e parar do mesmo jeito nos dois testes. Aqui ele começa quando o sal entra e para quando não vemos mais grãos.",
+      "example": "Em uma corrida curta, todos usam a mesma linha de largada e a mesma linha de chegada.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Segundos",
+      "objects": [
+        "Metros",
+        "Litros de tempo",
+        "Segundos"
+      ],
+      "feedback": "Segundos. O relógio precisa começar e parar do mesmo jeito nos dois testes. Aqui ele começa quando o sal entra e para quando não vemos mais grãos.",
+      "correction": "O relógio precisa começar e parar do mesmo jeito nos dois testes. Aqui ele começa quando o sal entra e para quando não vemos mais grãos.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+        "case": "Precisamos registrar a duração. Escolha a unidade usada neste teste.",
+        "simple": "O relógio precisa começar e parar do mesmo jeito nos dois testes. Aqui ele começa quando o sal entra e para quando não vemos mais grãos.",
+        "example": "Em uma corrida curta, todos usam a mesma linha de largada e a mesma linha de chegada.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+          "O relógio precisa começar e parar do mesmo jeito nos dois testes. Aqui ele começa quando o sal entra e para quando não vemos mais grãos.",
+          "Veja outro exemplo. Em uma corrida curta, todos usam a mesma linha de largada e a mesma linha de chegada.",
+          "Agora é sua vez. Precisamos registrar a duração. Escolha a unidade usada neste teste.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Segundos. O relógio precisa começar e parar do mesmo jeito nos dois testes. Aqui ele começa quando o sal entra e para quando não vemos mais grãos.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "laboratorio-das-comparacoes-12",
+      "chapter": "Combinar quando começar e parar",
+      "title": "Combinar quando começar e parar · 4",
+      "situation": "Um colega parou antes de o último grão sumir. O que fazer?",
+      "teach": "O relógio precisa começar e parar do mesmo jeito nos dois testes. Aqui ele começa quando o sal entra e para quando não vemos mais grãos.",
+      "example": "Em uma corrida curta, todos usam a mesma linha de largada e a mesma linha de chegada.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Refazer com o critério combinado",
+      "objects": [
+        "Trocar o número por um palpite",
+        "Refazer com o critério combinado",
+        "Esconder a diferença"
+      ],
+      "feedback": "Refazer com o critério combinado. O relógio precisa começar e parar do mesmo jeito nos dois testes. Aqui ele começa quando o sal entra e para quando não vemos mais grãos.",
+      "correction": "O relógio precisa começar e parar do mesmo jeito nos dois testes. Aqui ele começa quando o sal entra e para quando não vemos mais grãos.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+        "case": "Um colega parou antes de o último grão sumir. O que fazer?",
+        "simple": "O relógio precisa começar e parar do mesmo jeito nos dois testes. Aqui ele começa quando o sal entra e para quando não vemos mais grãos.",
+        "example": "Em uma corrida curta, todos usam a mesma linha de largada e a mesma linha de chegada.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+          "O relógio precisa começar e parar do mesmo jeito nos dois testes. Aqui ele começa quando o sal entra e para quando não vemos mais grãos.",
+          "Veja outro exemplo. Em uma corrida curta, todos usam a mesma linha de largada e a mesma linha de chegada.",
+          "Agora é sua vez. Um colega parou antes de o último grão sumir. O que fazer?",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Refazer com o critério combinado. O relógio precisa começar e parar do mesmo jeito nos dois testes. Aqui ele começa quando o sal entra e para quando não vemos mais grãos.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "laboratorio-das-comparacoes-13",
+      "chapter": "Ler dados sem inventar",
+      "title": "Ler dados sem inventar · 1",
+      "situation": "Na tabela simulada, sem mexer deu 80 s e mexendo deu 40 s. Leve o menor tempo.",
+      "teach": "Os números a seguir foram inventados para aprender a ler resultados. Eles não são medidas feitas pela turma.",
+      "example": "Em uma simulação de caminhada, 10 segundos e 15 segundos ajudam a comparar tempos, mas não dizem quanto você levou de verdade.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "40 segundos",
+      "objects": [
+        "40 segundos",
+        "80 segundos",
+        "120 segundos"
+      ],
+      "feedback": "40 segundos. Os números a seguir foram inventados para aprender a ler resultados. Eles não são medidas feitas pela turma.",
+      "correction": "Os números a seguir foram inventados para aprender a ler resultados. Eles não são medidas feitas pela turma.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+        "case": "Na tabela simulada, sem mexer deu 80 s e mexendo deu 40 s. Leve o menor tempo.",
+        "simple": "Os números a seguir foram inventados para aprender a ler resultados. Eles não são medidas feitas pela turma.",
+        "example": "Em uma simulação de caminhada, 10 segundos e 15 segundos ajudam a comparar tempos, mas não dizem quanto você levou de verdade.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+          "Os números a seguir foram inventados para aprender a ler resultados. Eles não são medidas feitas pela turma.",
+          "Veja outro exemplo. Em uma simulação de caminhada, 10 segundos e 15 segundos ajudam a comparar tempos, mas não dizem quanto você levou de verdade.",
+          "Agora é sua vez. Na tabela simulada, sem mexer deu 80 s e mexendo deu 40 s. Leve o menor tempo.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: 40 segundos. Os números a seguir foram inventados para aprender a ler resultados. Eles não são medidas feitas pela turma.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "laboratorio-das-comparacoes-14",
+      "chapter": "Ler dados sem inventar",
+      "title": "Ler dados sem inventar · 2",
+      "situation": "Agora compare: sem mexer deu 90 s e mexendo deu 50 s. Qual levou mais tempo?",
+      "teach": "Os números a seguir foram inventados para aprender a ler resultados. Eles não são medidas feitas pela turma.",
+      "example": "Em uma simulação de caminhada, 10 segundos e 15 segundos ajudam a comparar tempos, mas não dizem quanto você levou de verdade.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "90 segundos",
+      "objects": [
+        "50 segundos",
+        "30 segundos",
+        "90 segundos"
+      ],
+      "feedback": "90 segundos. Os números a seguir foram inventados para aprender a ler resultados. Eles não são medidas feitas pela turma.",
+      "correction": "Os números a seguir foram inventados para aprender a ler resultados. Eles não são medidas feitas pela turma.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+        "case": "Agora compare: sem mexer deu 90 s e mexendo deu 50 s. Qual levou mais tempo?",
+        "simple": "Os números a seguir foram inventados para aprender a ler resultados. Eles não são medidas feitas pela turma.",
+        "example": "Em uma simulação de caminhada, 10 segundos e 15 segundos ajudam a comparar tempos, mas não dizem quanto você levou de verdade.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+          "Os números a seguir foram inventados para aprender a ler resultados. Eles não são medidas feitas pela turma.",
+          "Veja outro exemplo. Em uma simulação de caminhada, 10 segundos e 15 segundos ajudam a comparar tempos, mas não dizem quanto você levou de verdade.",
+          "Agora é sua vez. Agora compare: sem mexer deu 90 s e mexendo deu 50 s. Qual levou mais tempo?",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: 90 segundos. Os números a seguir foram inventados para aprender a ler resultados. Eles não são medidas feitas pela turma.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "laboratorio-das-comparacoes-15",
+      "chapter": "Ler dados sem inventar",
+      "title": "Ler dados sem inventar · 3",
+      "situation": "A ficha de um copo está vazia porque o relógio falhou. Escolha um registro honesto.",
+      "teach": "Os números a seguir foram inventados para aprender a ler resultados. Eles não são medidas feitas pela turma.",
+      "example": "Em uma simulação de caminhada, 10 segundos e 15 segundos ajudam a comparar tempos, mas não dizem quanto você levou de verdade.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Medida não obtida",
+      "objects": [
+        "Resultado confirmado",
+        "Medida não obtida",
+        "Zero segundo"
+      ],
+      "feedback": "Medida não obtida. Os números a seguir foram inventados para aprender a ler resultados. Eles não são medidas feitas pela turma.",
+      "correction": "Os números a seguir foram inventados para aprender a ler resultados. Eles não são medidas feitas pela turma.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+        "case": "A ficha de um copo está vazia porque o relógio falhou. Escolha um registro honesto.",
+        "simple": "Os números a seguir foram inventados para aprender a ler resultados. Eles não são medidas feitas pela turma.",
+        "example": "Em uma simulação de caminhada, 10 segundos e 15 segundos ajudam a comparar tempos, mas não dizem quanto você levou de verdade.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+          "Os números a seguir foram inventados para aprender a ler resultados. Eles não são medidas feitas pela turma.",
+          "Veja outro exemplo. Em uma simulação de caminhada, 10 segundos e 15 segundos ajudam a comparar tempos, mas não dizem quanto você levou de verdade.",
+          "Agora é sua vez. A ficha de um copo está vazia porque o relógio falhou. Escolha um registro honesto.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Medida não obtida. Os números a seguir foram inventados para aprender a ler resultados. Eles não são medidas feitas pela turma.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "laboratorio-das-comparacoes-16",
+      "chapter": "Ler dados sem inventar",
+      "title": "Ler dados sem inventar · 4",
+      "situation": "A turma ainda não fez o teste real. Identifique estes números.",
+      "teach": "Os números a seguir foram inventados para aprender a ler resultados. Eles não são medidas feitas pela turma.",
+      "example": "Em uma simulação de caminhada, 10 segundos e 15 segundos ajudam a comparar tempos, mas não dizem quanto você levou de verdade.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Dados simulados",
+      "objects": [
+        "Dados simulados",
+        "Medições da turma",
+        "Prova de qualquer mistura"
+      ],
+      "feedback": "Dados simulados. Os números a seguir foram inventados para aprender a ler resultados. Eles não são medidas feitas pela turma.",
+      "correction": "Os números a seguir foram inventados para aprender a ler resultados. Eles não são medidas feitas pela turma.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+        "case": "A turma ainda não fez o teste real. Identifique estes números.",
+        "simple": "Os números a seguir foram inventados para aprender a ler resultados. Eles não são medidas feitas pela turma.",
+        "example": "Em uma simulação de caminhada, 10 segundos e 15 segundos ajudam a comparar tempos, mas não dizem quanto você levou de verdade.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+          "Os números a seguir foram inventados para aprender a ler resultados. Eles não são medidas feitas pela turma.",
+          "Veja outro exemplo. Em uma simulação de caminhada, 10 segundos e 15 segundos ajudam a comparar tempos, mas não dizem quanto você levou de verdade.",
+          "Agora é sua vez. A turma ainda não fez o teste real. Identifique estes números.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Dados simulados. Os números a seguir foram inventados para aprender a ler resultados. Eles não são medidas feitas pela turma.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "laboratorio-das-comparacoes-17",
+      "chapter": "Repetir para comparar melhor",
+      "title": "Repetir para comparar melhor · 1",
+      "situation": "Um teste deu 42 s e o outro 45 s. Escolha o registro completo.",
+      "teach": "Um teste pode variar. Repetir do mesmo jeito ajuda a perceber essa variação. Não escolha apenas o resultado que você gostou.",
+      "example": "Ao medir o mesmo lápis duas vezes, podemos obter uma pequena diferença. Conferimos a posição da régua e repetimos.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Guardar os dois tempos",
+      "objects": [
+        "Apagar o maior",
+        "Inventar um terceiro",
+        "Guardar os dois tempos"
+      ],
+      "feedback": "Guardar os dois tempos. Um teste pode variar. Repetir do mesmo jeito ajuda a perceber essa variação. Não escolha apenas o resultado que você gostou.",
+      "correction": "Um teste pode variar. Repetir do mesmo jeito ajuda a perceber essa variação. Não escolha apenas o resultado que você gostou.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+        "case": "Um teste deu 42 s e o outro 45 s. Escolha o registro completo.",
+        "simple": "Um teste pode variar. Repetir do mesmo jeito ajuda a perceber essa variação. Não escolha apenas o resultado que você gostou.",
+        "example": "Ao medir o mesmo lápis duas vezes, podemos obter uma pequena diferença. Conferimos a posição da régua e repetimos.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+          "Um teste pode variar. Repetir do mesmo jeito ajuda a perceber essa variação. Não escolha apenas o resultado que você gostou.",
+          "Veja outro exemplo. Ao medir o mesmo lápis duas vezes, podemos obter uma pequena diferença. Conferimos a posição da régua e repetimos.",
+          "Agora é sua vez. Um teste deu 42 s e o outro 45 s. Escolha o registro completo.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Guardar os dois tempos. Um teste pode variar. Repetir do mesmo jeito ajuda a perceber essa variação. Não escolha apenas o resultado que você gostou.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "laboratorio-das-comparacoes-18",
+      "chapter": "Repetir para comparar melhor",
+      "title": "Repetir para comparar melhor · 2",
+      "situation": "Para repetir a comparação, escolha a preparação.",
+      "teach": "Um teste pode variar. Repetir do mesmo jeito ajuda a perceber essa variação. Não escolha apenas o resultado que você gostou.",
+      "example": "Ao medir o mesmo lápis duas vezes, podemos obter uma pequena diferença. Conferimos a posição da régua e repetimos.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Usar o mesmo procedimento",
+      "objects": [
+        "Parar em outro momento",
+        "Usar o mesmo procedimento",
+        "Trocar tudo sem anotar"
+      ],
+      "feedback": "Usar o mesmo procedimento. Um teste pode variar. Repetir do mesmo jeito ajuda a perceber essa variação. Não escolha apenas o resultado que você gostou.",
+      "correction": "Um teste pode variar. Repetir do mesmo jeito ajuda a perceber essa variação. Não escolha apenas o resultado que você gostou.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+        "case": "Para repetir a comparação, escolha a preparação.",
+        "simple": "Um teste pode variar. Repetir do mesmo jeito ajuda a perceber essa variação. Não escolha apenas o resultado que você gostou.",
+        "example": "Ao medir o mesmo lápis duas vezes, podemos obter uma pequena diferença. Conferimos a posição da régua e repetimos.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+          "Um teste pode variar. Repetir do mesmo jeito ajuda a perceber essa variação. Não escolha apenas o resultado que você gostou.",
+          "Veja outro exemplo. Ao medir o mesmo lápis duas vezes, podemos obter uma pequena diferença. Conferimos a posição da régua e repetimos.",
+          "Agora é sua vez. Para repetir a comparação, escolha a preparação.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Usar o mesmo procedimento. Um teste pode variar. Repetir do mesmo jeito ajuda a perceber essa variação. Não escolha apenas o resultado que você gostou.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "laboratorio-das-comparacoes-19",
+      "chapter": "Repetir para comparar melhor",
+      "title": "Repetir para comparar melhor · 3",
+      "situation": "Um grupo mexeu e usou água quente ao mesmo tempo. Qual é o problema?",
+      "teach": "Um teste pode variar. Repetir do mesmo jeito ajuda a perceber essa variação. Não escolha apenas o resultado que você gostou.",
+      "example": "Ao medir o mesmo lápis duas vezes, podemos obter uma pequena diferença. Conferimos a posição da régua e repetimos.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Duas mudanças confundem a comparação",
+      "objects": [
+        "Duas mudanças confundem a comparação",
+        "O resultado prova só a agitação",
+        "Temperatura nunca importa"
+      ],
+      "feedback": "Duas mudanças confundem a comparação. Um teste pode variar. Repetir do mesmo jeito ajuda a perceber essa variação. Não escolha apenas o resultado que você gostou.",
+      "correction": "Um teste pode variar. Repetir do mesmo jeito ajuda a perceber essa variação. Não escolha apenas o resultado que você gostou.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+        "case": "Um grupo mexeu e usou água quente ao mesmo tempo. Qual é o problema?",
+        "simple": "Um teste pode variar. Repetir do mesmo jeito ajuda a perceber essa variação. Não escolha apenas o resultado que você gostou.",
+        "example": "Ao medir o mesmo lápis duas vezes, podemos obter uma pequena diferença. Conferimos a posição da régua e repetimos.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+          "Um teste pode variar. Repetir do mesmo jeito ajuda a perceber essa variação. Não escolha apenas o resultado que você gostou.",
+          "Veja outro exemplo. Ao medir o mesmo lápis duas vezes, podemos obter uma pequena diferença. Conferimos a posição da régua e repetimos.",
+          "Agora é sua vez. Um grupo mexeu e usou água quente ao mesmo tempo. Qual é o problema?",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Duas mudanças confundem a comparação. Um teste pode variar. Repetir do mesmo jeito ajuda a perceber essa variação. Não escolha apenas o resultado que você gostou.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "laboratorio-das-comparacoes-20",
+      "chapter": "Repetir para comparar melhor",
+      "title": "Repetir para comparar melhor · 4",
+      "situation": "Um resultado ficou muito diferente. Escolha a próxima ação.",
+      "teach": "Um teste pode variar. Repetir do mesmo jeito ajuda a perceber essa variação. Não escolha apenas o resultado que você gostou.",
+      "example": "Ao medir o mesmo lápis duas vezes, podemos obter uma pequena diferença. Conferimos a posição da régua e repetimos.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Conferir e repetir com cuidado",
+      "objects": [
+        "Apagar sem examinar",
+        "Dizer que a ciência falhou",
+        "Conferir e repetir com cuidado"
+      ],
+      "feedback": "Conferir e repetir com cuidado. Um teste pode variar. Repetir do mesmo jeito ajuda a perceber essa variação. Não escolha apenas o resultado que você gostou.",
+      "correction": "Um teste pode variar. Repetir do mesmo jeito ajuda a perceber essa variação. Não escolha apenas o resultado que você gostou.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+        "case": "Um resultado ficou muito diferente. Escolha a próxima ação.",
+        "simple": "Um teste pode variar. Repetir do mesmo jeito ajuda a perceber essa variação. Não escolha apenas o resultado que você gostou.",
+        "example": "Ao medir o mesmo lápis duas vezes, podemos obter uma pequena diferença. Conferimos a posição da régua e repetimos.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+          "Um teste pode variar. Repetir do mesmo jeito ajuda a perceber essa variação. Não escolha apenas o resultado que você gostou.",
+          "Veja outro exemplo. Ao medir o mesmo lápis duas vezes, podemos obter uma pequena diferença. Conferimos a posição da régua e repetimos.",
+          "Agora é sua vez. Um resultado ficou muito diferente. Escolha a próxima ação.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Conferir e repetir com cuidado. Um teste pode variar. Repetir do mesmo jeito ajuda a perceber essa variação. Não escolha apenas o resultado que você gostou.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "laboratorio-das-comparacoes-21",
+      "chapter": "O que podemos dizer",
+      "title": "O que podemos dizer · 1",
+      "situation": "Nos testes simulados, mexendo levou menos tempo. Escolha uma conclusão cuidadosa.",
+      "teach": "A conclusão precisa combinar com a pergunta e os dados. Um teste com um material não resolve perguntas sobre todos os materiais.",
+      "example": "Se um papel dobrado caiu antes em um ensaio, isso não prova que todos os objetos dobrados caem sempre antes.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Neste ensaio mexer levou menos tempo",
+      "objects": [
+        "Toda água ficou mais quente",
+        "Neste ensaio mexer levou menos tempo",
+        "Mexer resolve qualquer mistura"
+      ],
+      "feedback": "Neste ensaio mexer levou menos tempo. A conclusão precisa combinar com a pergunta e os dados. Um teste com um material não resolve perguntas sobre todos os materiais.",
+      "correction": "A conclusão precisa combinar com a pergunta e os dados. Um teste com um material não resolve perguntas sobre todos os materiais.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+        "case": "Nos testes simulados, mexendo levou menos tempo. Escolha uma conclusão cuidadosa.",
+        "simple": "A conclusão precisa combinar com a pergunta e os dados. Um teste com um material não resolve perguntas sobre todos os materiais.",
+        "example": "Se um papel dobrado caiu antes em um ensaio, isso não prova que todos os objetos dobrados caem sempre antes.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+          "A conclusão precisa combinar com a pergunta e os dados. Um teste com um material não resolve perguntas sobre todos os materiais.",
+          "Veja outro exemplo. Se um papel dobrado caiu antes em um ensaio, isso não prova que todos os objetos dobrados caem sempre antes.",
+          "Agora é sua vez. Nos testes simulados, mexendo levou menos tempo. Escolha uma conclusão cuidadosa.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Neste ensaio mexer levou menos tempo. A conclusão precisa combinar com a pergunta e os dados. Um teste com um material não resolve perguntas sobre todos os materiais.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "laboratorio-das-comparacoes-22",
+      "chapter": "O que podemos dizer",
+      "title": "O que podemos dizer · 2",
+      "situation": "Não testamos açúcar. Qual afirmação respeita o limite?",
+      "teach": "A conclusão precisa combinar com a pergunta e os dados. Um teste com um material não resolve perguntas sobre todos os materiais.",
+      "example": "Se um papel dobrado caiu antes em um ensaio, isso não prova que todos os objetos dobrados caem sempre antes.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Não sabemos o resultado com açúcar",
+      "objects": [
+        "Não sabemos o resultado com açúcar",
+        "Açúcar teve o mesmo tempo",
+        "Açúcar não pode ser testado"
+      ],
+      "feedback": "Não sabemos o resultado com açúcar. A conclusão precisa combinar com a pergunta e os dados. Um teste com um material não resolve perguntas sobre todos os materiais.",
+      "correction": "A conclusão precisa combinar com a pergunta e os dados. Um teste com um material não resolve perguntas sobre todos os materiais.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+        "case": "Não testamos açúcar. Qual afirmação respeita o limite?",
+        "simple": "A conclusão precisa combinar com a pergunta e os dados. Um teste com um material não resolve perguntas sobre todos os materiais.",
+        "example": "Se um papel dobrado caiu antes em um ensaio, isso não prova que todos os objetos dobrados caem sempre antes.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+          "A conclusão precisa combinar com a pergunta e os dados. Um teste com um material não resolve perguntas sobre todos os materiais.",
+          "Veja outro exemplo. Se um papel dobrado caiu antes em um ensaio, isso não prova que todos os objetos dobrados caem sempre antes.",
+          "Agora é sua vez. Não testamos açúcar. Qual afirmação respeita o limite?",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Não sabemos o resultado com açúcar. A conclusão precisa combinar com a pergunta e os dados. Um teste com um material não resolve perguntas sobre todos os materiais.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "laboratorio-das-comparacoes-23",
+      "chapter": "O que podemos dizer",
+      "title": "O que podemos dizer · 3",
+      "situation": "Não medimos temperatura. Escolha o que podemos afirmar.",
+      "teach": "A conclusão precisa combinar com a pergunta e os dados. Um teste com um material não resolve perguntas sobre todos os materiais.",
+      "example": "Se um papel dobrado caiu antes em um ensaio, isso não prova que todos os objetos dobrados caem sempre antes.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Não há medida de temperatura",
+      "objects": [
+        "A água chegou a 80 graus",
+        "A sala estava congelando",
+        "Não há medida de temperatura"
+      ],
+      "feedback": "Não há medida de temperatura. A conclusão precisa combinar com a pergunta e os dados. Um teste com um material não resolve perguntas sobre todos os materiais.",
+      "correction": "A conclusão precisa combinar com a pergunta e os dados. Um teste com um material não resolve perguntas sobre todos os materiais.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+        "case": "Não medimos temperatura. Escolha o que podemos afirmar.",
+        "simple": "A conclusão precisa combinar com a pergunta e os dados. Um teste com um material não resolve perguntas sobre todos os materiais.",
+        "example": "Se um papel dobrado caiu antes em um ensaio, isso não prova que todos os objetos dobrados caem sempre antes.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+          "A conclusão precisa combinar com a pergunta e os dados. Um teste com um material não resolve perguntas sobre todos os materiais.",
+          "Veja outro exemplo. Se um papel dobrado caiu antes em um ensaio, isso não prova que todos os objetos dobrados caem sempre antes.",
+          "Agora é sua vez. Não medimos temperatura. Escolha o que podemos afirmar.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Não há medida de temperatura. A conclusão precisa combinar com a pergunta e os dados. Um teste com um material não resolve perguntas sobre todos os materiais.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "laboratorio-das-comparacoes-24",
+      "chapter": "O que podemos dizer",
+      "title": "O que podemos dizer · 4",
+      "situation": "Apenas um copo foi observado. Escolha o próximo passo para comparar.",
+      "teach": "A conclusão precisa combinar com a pergunta e os dados. Um teste com um material não resolve perguntas sobre todos os materiais.",
+      "example": "Se um papel dobrado caiu antes em um ensaio, isso não prova que todos os objetos dobrados caem sempre antes.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Testar também o outro copo",
+      "objects": [
+        "Adivinhar o que faltou",
+        "Testar também o outro copo",
+        "Concluir sobre os dois"
+      ],
+      "feedback": "Testar também o outro copo. A conclusão precisa combinar com a pergunta e os dados. Um teste com um material não resolve perguntas sobre todos os materiais.",
+      "correction": "A conclusão precisa combinar com a pergunta e os dados. Um teste com um material não resolve perguntas sobre todos os materiais.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+        "case": "Apenas um copo foi observado. Escolha o próximo passo para comparar.",
+        "simple": "A conclusão precisa combinar com a pergunta e os dados. Um teste com um material não resolve perguntas sobre todos os materiais.",
+        "example": "Se um papel dobrado caiu antes em um ensaio, isso não prova que todos os objetos dobrados caem sempre antes.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+          "A conclusão precisa combinar com a pergunta e os dados. Um teste com um material não resolve perguntas sobre todos os materiais.",
+          "Veja outro exemplo. Se um papel dobrado caiu antes em um ensaio, isso não prova que todos os objetos dobrados caem sempre antes.",
+          "Agora é sua vez. Apenas um copo foi observado. Escolha o próximo passo para comparar.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Testar também o outro copo. A conclusão precisa combinar com a pergunta e os dados. Um teste com um material não resolve perguntas sobre todos os materiais.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "laboratorio-das-comparacoes-25",
+      "chapter": "Trabalhar com cuidado",
+      "title": "Trabalhar com cuidado · 1",
+      "situation": "Um colega quer provar a água do experimento. Leve a orientação.",
+      "teach": "Este jogo não pede para beber misturas nem aquecer água. Uma atividade real precisa de orientação do professor e materiais adequados.",
+      "example": "Mesmo em uma montagem simples, deixamos o espaço livre e usamos os materiais conforme a orientação recebida.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Não provar a mistura",
+      "objects": [
+        "Não provar a mistura",
+        "Beber para medir",
+        "Oferecer aos colegas"
+      ],
+      "feedback": "Não provar a mistura. Este jogo não pede para beber misturas nem aquecer água. Uma atividade real precisa de orientação do professor e materiais adequados.",
+      "correction": "Este jogo não pede para beber misturas nem aquecer água. Uma atividade real precisa de orientação do professor e materiais adequados.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+        "case": "Um colega quer provar a água do experimento. Leve a orientação.",
+        "simple": "Este jogo não pede para beber misturas nem aquecer água. Uma atividade real precisa de orientação do professor e materiais adequados.",
+        "example": "Mesmo em uma montagem simples, deixamos o espaço livre e usamos os materiais conforme a orientação recebida.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+          "Este jogo não pede para beber misturas nem aquecer água. Uma atividade real precisa de orientação do professor e materiais adequados.",
+          "Veja outro exemplo. Mesmo em uma montagem simples, deixamos o espaço livre e usamos os materiais conforme a orientação recebida.",
+          "Agora é sua vez. Um colega quer provar a água do experimento. Leve a orientação.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Não provar a mistura. Este jogo não pede para beber misturas nem aquecer água. Uma atividade real precisa de orientação do professor e materiais adequados.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "laboratorio-das-comparacoes-26",
+      "chapter": "Trabalhar com cuidado",
+      "title": "Trabalhar com cuidado · 2",
+      "situation": "Água caiu perto de um aparelho elétrico. Escolha uma ação segura.",
+      "teach": "Este jogo não pede para beber misturas nem aquecer água. Uma atividade real precisa de orientação do professor e materiais adequados.",
+      "example": "Mesmo em uma montagem simples, deixamos o espaço livre e usamos os materiais conforme a orientação recebida.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Afastar e avisar o professor",
+      "objects": [
+        "Continuar tocando no aparelho",
+        "Esconder a água",
+        "Afastar e avisar o professor"
+      ],
+      "feedback": "Afastar e avisar o professor. Este jogo não pede para beber misturas nem aquecer água. Uma atividade real precisa de orientação do professor e materiais adequados.",
+      "correction": "Este jogo não pede para beber misturas nem aquecer água. Uma atividade real precisa de orientação do professor e materiais adequados.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+        "case": "Água caiu perto de um aparelho elétrico. Escolha uma ação segura.",
+        "simple": "Este jogo não pede para beber misturas nem aquecer água. Uma atividade real precisa de orientação do professor e materiais adequados.",
+        "example": "Mesmo em uma montagem simples, deixamos o espaço livre e usamos os materiais conforme a orientação recebida.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+          "Este jogo não pede para beber misturas nem aquecer água. Uma atividade real precisa de orientação do professor e materiais adequados.",
+          "Veja outro exemplo. Mesmo em uma montagem simples, deixamos o espaço livre e usamos os materiais conforme a orientação recebida.",
+          "Agora é sua vez. Água caiu perto de um aparelho elétrico. Escolha uma ação segura.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Afastar e avisar o professor. Este jogo não pede para beber misturas nem aquecer água. Uma atividade real precisa de orientação do professor e materiais adequados.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "laboratorio-das-comparacoes-27",
+      "chapter": "Trabalhar com cuidado",
+      "title": "Trabalhar com cuidado · 3",
+      "situation": "Para acompanhar o teste em grupo, distribua uma tarefa clara.",
+      "teach": "Este jogo não pede para beber misturas nem aquecer água. Uma atividade real precisa de orientação do professor e materiais adequados.",
+      "example": "Mesmo em uma montagem simples, deixamos o espaço livre e usamos os materiais conforme a orientação recebida.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Uma pessoa mede e outra registra",
+      "objects": [
+        "Ninguém anota",
+        "Uma pessoa mede e outra registra",
+        "Todos mudam tudo ao mesmo tempo"
+      ],
+      "feedback": "Uma pessoa mede e outra registra. Este jogo não pede para beber misturas nem aquecer água. Uma atividade real precisa de orientação do professor e materiais adequados.",
+      "correction": "Este jogo não pede para beber misturas nem aquecer água. Uma atividade real precisa de orientação do professor e materiais adequados.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+        "case": "Para acompanhar o teste em grupo, distribua uma tarefa clara.",
+        "simple": "Este jogo não pede para beber misturas nem aquecer água. Uma atividade real precisa de orientação do professor e materiais adequados.",
+        "example": "Mesmo em uma montagem simples, deixamos o espaço livre e usamos os materiais conforme a orientação recebida.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+          "Este jogo não pede para beber misturas nem aquecer água. Uma atividade real precisa de orientação do professor e materiais adequados.",
+          "Veja outro exemplo. Mesmo em uma montagem simples, deixamos o espaço livre e usamos os materiais conforme a orientação recebida.",
+          "Agora é sua vez. Para acompanhar o teste em grupo, distribua uma tarefa clara.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Uma pessoa mede e outra registra. Este jogo não pede para beber misturas nem aquecer água. Uma atividade real precisa de orientação do professor e materiais adequados.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "laboratorio-das-comparacoes-28",
+      "chapter": "Trabalhar com cuidado",
+      "title": "Trabalhar com cuidado · 4",
+      "situation": "Um colega não conseguiu ver os grãos. Escolha um apoio.",
+      "teach": "Este jogo não pede para beber misturas nem aquecer água. Uma atividade real precisa de orientação do professor e materiais adequados.",
+      "example": "Mesmo em uma montagem simples, deixamos o espaço livre e usamos os materiais conforme a orientação recebida.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Aproximar a observação com ajuda",
+      "objects": [
+        "Aproximar a observação com ajuda",
+        "Inventar o que ele viu",
+        "Tirar o colega do grupo"
+      ],
+      "feedback": "Aproximar a observação com ajuda. Este jogo não pede para beber misturas nem aquecer água. Uma atividade real precisa de orientação do professor e materiais adequados.",
+      "correction": "Este jogo não pede para beber misturas nem aquecer água. Uma atividade real precisa de orientação do professor e materiais adequados.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+        "case": "Um colega não conseguiu ver os grãos. Escolha um apoio.",
+        "simple": "Este jogo não pede para beber misturas nem aquecer água. Uma atividade real precisa de orientação do professor e materiais adequados.",
+        "example": "Mesmo em uma montagem simples, deixamos o espaço livre e usamos os materiais conforme a orientação recebida.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+          "Este jogo não pede para beber misturas nem aquecer água. Uma atividade real precisa de orientação do professor e materiais adequados.",
+          "Veja outro exemplo. Mesmo em uma montagem simples, deixamos o espaço livre e usamos os materiais conforme a orientação recebida.",
+          "Agora é sua vez. Um colega não conseguiu ver os grãos. Escolha um apoio.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Aproximar a observação com ajuda. Este jogo não pede para beber misturas nem aquecer água. Uma atividade real precisa de orientação do professor e materiais adequados.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "laboratorio-das-comparacoes-29",
+      "chapter": "Organizar o que descobrimos",
+      "title": "Organizar o que descobrimos · 1",
+      "situation": "A ficha começa dizendo o que queremos descobrir. Escolha esse campo.",
+      "teach": "Uma boa ficha mostra a pergunta, o jeito de testar, os dados e o que ainda falta saber. Assim outra pessoa pode conferir.",
+      "example": "Uma receita fica mais fácil de repetir quando informa os ingredientes, as quantidades e os passos.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Pergunta do teste",
+      "objects": [
+        "Cor favorita",
+        "Nome de um jogo",
+        "Pergunta do teste"
+      ],
+      "feedback": "Pergunta do teste. Uma boa ficha mostra a pergunta, o jeito de testar, os dados e o que ainda falta saber. Assim outra pessoa pode conferir.",
+      "correction": "Uma boa ficha mostra a pergunta, o jeito de testar, os dados e o que ainda falta saber. Assim outra pessoa pode conferir.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+        "case": "A ficha começa dizendo o que queremos descobrir. Escolha esse campo.",
+        "simple": "Uma boa ficha mostra a pergunta, o jeito de testar, os dados e o que ainda falta saber. Assim outra pessoa pode conferir.",
+        "example": "Uma receita fica mais fácil de repetir quando informa os ingredientes, as quantidades e os passos.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+          "Uma boa ficha mostra a pergunta, o jeito de testar, os dados e o que ainda falta saber. Assim outra pessoa pode conferir.",
+          "Veja outro exemplo. Uma receita fica mais fácil de repetir quando informa os ingredientes, as quantidades e os passos.",
+          "Agora é sua vez. A ficha começa dizendo o que queremos descobrir. Escolha esse campo.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Pergunta do teste. Uma boa ficha mostra a pergunta, o jeito de testar, os dados e o que ainda falta saber. Assim outra pessoa pode conferir.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "laboratorio-das-comparacoes-30",
+      "chapter": "Organizar o que descobrimos",
+      "title": "Organizar o que descobrimos · 2",
+      "situation": "Precisamos contar como o teste foi feito. Leve essa parte.",
+      "teach": "Uma boa ficha mostra a pergunta, o jeito de testar, os dados e o que ainda falta saber. Assim outra pessoa pode conferir.",
+      "example": "Uma receita fica mais fácil de repetir quando informa os ingredientes, as quantidades e os passos.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Procedimento",
+      "objects": [
+        "Conclusão sem dados",
+        "Procedimento",
+        "Palpite sem teste"
+      ],
+      "feedback": "Procedimento. Uma boa ficha mostra a pergunta, o jeito de testar, os dados e o que ainda falta saber. Assim outra pessoa pode conferir.",
+      "correction": "Uma boa ficha mostra a pergunta, o jeito de testar, os dados e o que ainda falta saber. Assim outra pessoa pode conferir.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+        "case": "Precisamos contar como o teste foi feito. Leve essa parte.",
+        "simple": "Uma boa ficha mostra a pergunta, o jeito de testar, os dados e o que ainda falta saber. Assim outra pessoa pode conferir.",
+        "example": "Uma receita fica mais fácil de repetir quando informa os ingredientes, as quantidades e os passos.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+          "Uma boa ficha mostra a pergunta, o jeito de testar, os dados e o que ainda falta saber. Assim outra pessoa pode conferir.",
+          "Veja outro exemplo. Uma receita fica mais fácil de repetir quando informa os ingredientes, as quantidades e os passos.",
+          "Agora é sua vez. Precisamos contar como o teste foi feito. Leve essa parte.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Procedimento. Uma boa ficha mostra a pergunta, o jeito de testar, os dados e o que ainda falta saber. Assim outra pessoa pode conferir.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "laboratorio-das-comparacoes-31",
+      "chapter": "Organizar o que descobrimos",
+      "title": "Organizar o que descobrimos · 3",
+      "situation": "Queremos mostrar os tempos dos dois copos. Escolha a forma.",
+      "teach": "Uma boa ficha mostra a pergunta, o jeito de testar, os dados e o que ainda falta saber. Assim outra pessoa pode conferir.",
+      "example": "Uma receita fica mais fácil de repetir quando informa os ingredientes, as quantidades e os passos.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Tabela com as duas condições",
+      "objects": [
+        "Tabela com as duas condições",
+        "Só o tempo preferido",
+        "Uma foto sem identificação"
+      ],
+      "feedback": "Tabela com as duas condições. Uma boa ficha mostra a pergunta, o jeito de testar, os dados e o que ainda falta saber. Assim outra pessoa pode conferir.",
+      "correction": "Uma boa ficha mostra a pergunta, o jeito de testar, os dados e o que ainda falta saber. Assim outra pessoa pode conferir.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+        "case": "Queremos mostrar os tempos dos dois copos. Escolha a forma.",
+        "simple": "Uma boa ficha mostra a pergunta, o jeito de testar, os dados e o que ainda falta saber. Assim outra pessoa pode conferir.",
+        "example": "Uma receita fica mais fácil de repetir quando informa os ingredientes, as quantidades e os passos.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+          "Uma boa ficha mostra a pergunta, o jeito de testar, os dados e o que ainda falta saber. Assim outra pessoa pode conferir.",
+          "Veja outro exemplo. Uma receita fica mais fácil de repetir quando informa os ingredientes, as quantidades e os passos.",
+          "Agora é sua vez. Queremos mostrar os tempos dos dois copos. Escolha a forma.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Tabela com as duas condições. Uma boa ficha mostra a pergunta, o jeito de testar, os dados e o que ainda falta saber. Assim outra pessoa pode conferir.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "laboratorio-das-comparacoes-32",
+      "chapter": "Organizar o que descobrimos",
+      "title": "Organizar o que descobrimos · 4",
+      "situation": "Falta testar outra quantidade de sal. Leve uma pergunta futura.",
+      "teach": "Uma boa ficha mostra a pergunta, o jeito de testar, os dados e o que ainda falta saber. Assim outra pessoa pode conferir.",
+      "example": "Uma receita fica mais fácil de repetir quando informa os ingredientes, as quantidades e os passos.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "A quantidade de sal muda o tempo?",
+      "objects": [
+        "Já sabemos tudo",
+        "Não precisamos de novas perguntas",
+        "A quantidade de sal muda o tempo?"
+      ],
+      "feedback": "A quantidade de sal muda o tempo?. Uma boa ficha mostra a pergunta, o jeito de testar, os dados e o que ainda falta saber. Assim outra pessoa pode conferir.",
+      "correction": "Uma boa ficha mostra a pergunta, o jeito de testar, os dados e o que ainda falta saber. Assim outra pessoa pode conferir.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+        "case": "Falta testar outra quantidade de sal. Leve uma pergunta futura.",
+        "simple": "Uma boa ficha mostra a pergunta, o jeito de testar, os dados e o que ainda falta saber. Assim outra pessoa pode conferir.",
+        "example": "Uma receita fica mais fácil de repetir quando informa os ingredientes, as quantidades e os passos.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma experiência com água e sal.",
+          "Uma boa ficha mostra a pergunta, o jeito de testar, os dados e o que ainda falta saber. Assim outra pessoa pode conferir.",
+          "Veja outro exemplo. Uma receita fica mais fácil de repetir quando informa os ingredientes, as quantidades e os passos.",
+          "Agora é sua vez. Falta testar outra quantidade de sal. Leve uma pergunta futura.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: A quantidade de sal muda o tempo?. Uma boa ficha mostra a pergunta, o jeito de testar, os dados e o que ainda falta saber. Assim outra pessoa pode conferir.",
+        "revision": "didatica-2"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Na aventura, qual peça ajudou nesta missão? No teste com sal, encontre a pergunta que compara mexer e não mexer.",
+      "options": [
+        "Mexer muda o tempo?",
+        "Qual copo é mais bonito?"
+      ],
+      "answer": 0,
+      "feedback": "Vamos ajudar Lia a organizar uma experiência com água e sal. Queremos saber se mexer a água muda o tempo para deixar de ver os grãos.",
+      "hint": "Lembre da conversa: Vamos ajudar Lia a organizar uma experiência com água e sal. Queremos saber se mexer a água muda o tempo para deixar de ver os grãos."
+    },
+    {
+      "prompt": "Na aventura, qual peça ajudou nesta missão? Na tabela simulada, sem mexer deu 80 s e mexendo deu 40 s. Leve o menor tempo.",
+      "options": [
+        "40 segundos",
+        "80 segundos"
+      ],
+      "answer": 0,
+      "feedback": "Os números a seguir foram inventados para aprender a ler resultados. Eles não são medidas feitas pela turma.",
+      "hint": "Lembre da conversa: Os números a seguir foram inventados para aprender a ler resultados. Eles não são medidas feitas pela turma."
+    },
+    {
+      "prompt": "Na aventura, qual peça ajudou nesta missão? Falta testar outra quantidade de sal. Leve uma pergunta futura.",
+      "options": [
+        "A quantidade de sal muda o tempo?",
+        "Já sabemos tudo"
+      ],
+      "answer": 0,
+      "feedback": "Uma boa ficha mostra a pergunta, o jeito de testar, os dados e o que ainda falta saber. Assim outra pessoa pode conferir.",
+      "hint": "Lembre da conversa: Uma boa ficha mostra a pergunta, o jeito de testar, os dados e o que ainda falta saber. Assim outra pessoa pode conferir."
+    }
+  ],
+  "summary": "Na mostra, ligamos cada ação ao que ela ensina. Uma boa ficha mostra a pergunta, o jeito de testar, os dados e o que ainda falta saber. Assim outra pessoa pode conferir.",
+  "visual": {
+    "revision": "visual-2",
+    "background": "assets/cenario-v2.webp",
+    "characters": "assets/personagens-v2.webp",
+    "frames": [
+      [
+        0,
+        12,
+        591,
+        861
+      ],
+      [
+        591,
+        13,
+        592,
+        874
+      ],
+      [
+        1183,
+        0,
+        577,
+        887
+      ]
+    ]
+  },
+  "presentation_revision": "visual-2-passagens-1",
+  "didatica": {
+    "summary": "Na mostra, ligamos cada ação ao que ela ensina. Uma boa ficha mostra a pergunta, o jeito de testar, os dados e o que ainda falta saber. Assim outra pessoa pode conferir."
+  },
+  "adventure": {
+    "enabled": true,
+    "version": "passagens-1"
+  },
+  "assessment": "primeira-entrega"
+}

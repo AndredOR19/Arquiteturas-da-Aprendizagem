@@ -301,6 +301,76 @@
         "Coleta remota não implementada; registros locais e entrega manual."
       ],
       "verificacao_tecnica": "Fluxos completos das 32/96 missões e apoio 96+96 em DOM; erro, correção, checagem e devolutiva obrigatória; PDF ilustrado renderizado."
+    },
+    {
+      "aula": "praca-das-memorias",
+      "destino": "aulas/passagens-de-luz/praca-das-memorias",
+      "pacote_sha256": "ee60f23995640e7beb5dcd6924d59e4288d197c36ea8cb47df23817d044c2984",
+      "estado": "publicacao_solicitada_com_revisoes_pendentes",
+      "solicitacao_usuario": "03/12/2026: Prof. André pediu as aulas de sexta, confirmou a grade e autorizou a mecânica de lançar luz e o registro no prompt. Publicação integra o padrão já autorizado.",
+      "linguagem_relatorio": "automacoes/aulas/evidencias/sextas-jogaveis/linguagem.json",
+      "pendencias": [
+        "Observação de compreensão com estudantes e teste em aparelhos físicos.",
+        "Plano específico de Herbert não localizado; proposta metodológica identificada.",
+        "Registros locais; sem coleta remota confirmada."
+      ],
+      "verificacao_tecnica": "Testes completos em DOM das 32/96 missões e 96+96 associações; testes físicos de disparos e ajudas. Conferência do navegador registrada separadamente."
+    },
+    {
+      "aula": "laboratorio-das-comparacoes",
+      "destino": "aulas/passagens-de-luz/laboratorio-das-comparacoes",
+      "pacote_sha256": "36249b7668b6d8b4f9d96f999044d020970ba11fd6f69571447f3e5e455f6278",
+      "estado": "publicacao_solicitada_com_revisoes_pendentes",
+      "solicitacao_usuario": "03/12/2026: Prof. André pediu as aulas de sexta, confirmou a grade e autorizou a mecânica de lançar luz e o registro no prompt. Publicação integra o padrão já autorizado.",
+      "linguagem_relatorio": "automacoes/aulas/evidencias/sextas-jogaveis/linguagem.json",
+      "pendencias": [
+        "Observação de compreensão com estudantes e teste em aparelhos físicos.",
+        "Plano específico de Herbert não localizado; proposta metodológica identificada.",
+        "Registros locais; sem coleta remota confirmada."
+      ],
+      "verificacao_tecnica": "Testes completos em DOM das 32/96 missões e 96+96 associações; testes físicos de disparos e ajudas. Conferência do navegador registrada separadamente."
+    },
+    {
+      "aula": "agencia-das-pistas",
+      "destino": "aulas/passagens-de-luz/agencia-das-pistas",
+      "pacote_sha256": "b6470fd3c504460ad6105af3aa37c3c3b7f43f0d0a912c7a433ad032db9c82af",
+      "estado": "publicacao_solicitada_com_revisoes_pendentes",
+      "solicitacao_usuario": "03/12/2026: Prof. André pediu as aulas de sexta, confirmou a grade e autorizou a mecânica de lançar luz e o registro no prompt. Publicação integra o padrão já autorizado.",
+      "linguagem_relatorio": "automacoes/aulas/evidencias/sextas-jogaveis/linguagem.json",
+      "pendencias": [
+        "Observação de compreensão com estudantes e teste em aparelhos físicos.",
+        "Plano específico de Herbert não localizado; proposta metodológica identificada.",
+        "Registros locais; sem coleta remota confirmada."
+      ],
+      "verificacao_tecnica": "Testes completos em DOM das 32/96 missões e 96+96 associações; testes físicos de disparos e ajudas. Conferência do navegador registrada separadamente."
+    },
+    {
+      "aula": "mapas-de-muitas-historias",
+      "destino": "aulas/passagens-de-luz/mapas-de-muitas-historias",
+      "pacote_sha256": "629d8ba0338cde4047a8509530c43188608b9c9395c618758706dd08ea81127c",
+      "estado": "publicacao_solicitada_com_revisoes_pendentes",
+      "solicitacao_usuario": "03/12/2026: Prof. André pediu as aulas de sexta, confirmou a grade e autorizou a mecânica de lançar luz e o registro no prompt. Publicação integra o padrão já autorizado.",
+      "linguagem_relatorio": "automacoes/aulas/evidencias/sextas-jogaveis/linguagem.json",
+      "pendencias": [
+        "Observação de compreensão com estudantes e teste em aparelhos físicos.",
+        "Plano específico de Herbert não localizado; proposta metodológica identificada.",
+        "Registros locais; sem coleta remota confirmada."
+      ],
+      "verificacao_tecnica": "Testes completos em DOM das 32/96 missões e 96+96 associações; testes físicos de disparos e ajudas. Conferência do navegador registrada separadamente."
+    },
+    {
+      "aula": "atelier-das-partes",
+      "destino": "aulas/passagens-de-luz/atelier-das-partes",
+      "pacote_sha256": "64fa8cb73e7539b9498500eda3e612e3001eef52d780f73efde01327b3cfae83",
+      "estado": "publicacao_solicitada_com_revisoes_pendentes",
+      "solicitacao_usuario": "03/12/2026: Prof. André pediu as aulas de sexta, confirmou a grade e autorizou a mecânica de lançar luz e o registro no prompt. Publicação integra o padrão já autorizado.",
+      "linguagem_relatorio": "automacoes/aulas/evidencias/sextas-jogaveis/linguagem.json",
+      "pendencias": [
+        "Observação de compreensão com estudantes e teste em aparelhos físicos.",
+        "Plano específico de Herbert não localizado; proposta metodológica identificada.",
+        "Registros locais; sem coleta remota confirmada."
+      ],
+      "verificacao_tecnica": "Testes completos em DOM das 32/96 missões e 96+96 associações; testes físicos de disparos e ajudas. Conferência do navegador registrada separadamente."
     }
   ]
 }

@@ -2754,6 +2754,221 @@
         ],
         "descricao": "Quatro aventuras com personagens, descobertas e apoio por imagens e palavras."
       }
+    },
+    {
+      "tipo": "html",
+      "origem": "aulas/passagens-de-luz/praca-das-memorias",
+      "destino": "aulas/passagens-de-luz/praca-das-memorias",
+      "titulo": "Praça das Memórias",
+      "interface_autonoma": true,
+      "motor": "biblioteca-plataforma-v1",
+      "portal": {
+        "ano_letivo": null,
+        "categoria": "aula",
+        "componentes": [
+          "História"
+        ],
+        "series": [
+          "2ª série · Ensino Médio"
+        ],
+        "turmas": [],
+        "escola": "ETE Bernardina Rodrigues Padilha",
+        "escola_curta": "Bernardina",
+        "palavras_chave": [
+          "jogável",
+          "passagens de luz"
+        ],
+        "descricao": "Descubra, abra caminhos e ajude a montar nossa mostra.",
+        "apoio_leitura_url": "aulas/passagens-de-luz/praca-das-memorias/apoio/",
+        "materiais": [
+          {
+            "titulo": "Aprender por exemplos",
+            "url": "aulas/passagens-de-luz/praca-das-memorias/exemplos/"
+          },
+          {
+            "titulo": "Caderno para imprimir",
+            "url": "aulas/passagens-de-luz/praca-das-memorias/aula-impressa.pdf"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "html",
+      "origem": "aulas/passagens-de-luz/laboratorio-das-comparacoes",
+      "destino": "aulas/passagens-de-luz/laboratorio-das-comparacoes",
+      "titulo": "Laboratório das Comparações",
+      "interface_autonoma": true,
+      "motor": "biblioteca-plataforma-v1",
+      "portal": {
+        "ano_letivo": null,
+        "categoria": "aula",
+        "componentes": [
+          "Práticas Experimentais"
+        ],
+        "series": [
+          "9º ano"
+        ],
+        "turmas": [],
+        "escola": "ETE Bernardina Rodrigues Padilha",
+        "escola_curta": "Bernardina",
+        "palavras_chave": [
+          "jogável",
+          "passagens de luz"
+        ],
+        "descricao": "Descubra, abra caminhos e ajude a montar nossa mostra.",
+        "apoio_leitura_url": "aulas/passagens-de-luz/laboratorio-das-comparacoes/apoio/",
+        "materiais": [
+          {
+            "titulo": "Aprender por exemplos",
+            "url": "aulas/passagens-de-luz/laboratorio-das-comparacoes/exemplos/"
+          },
+          {
+            "titulo": "Caderno para imprimir",
+            "url": "aulas/passagens-de-luz/laboratorio-das-comparacoes/aula-impressa.pdf"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "html",
+      "origem": "aulas/passagens-de-luz/agencia-das-pistas",
+      "destino": "aulas/passagens-de-luz/agencia-das-pistas",
+      "titulo": "Agência das Pistas Digitais",
+      "interface_autonoma": true,
+      "motor": "biblioteca-plataforma-v1",
+      "portal": {
+        "ano_letivo": null,
+        "categoria": "aula",
+        "componentes": [
+          "Cultura Digital"
+        ],
+        "series": [
+          "8º ano"
+        ],
+        "turmas": [],
+        "escola": "ETE Bernardina Rodrigues Padilha",
+        "escola_curta": "Bernardina",
+        "palavras_chave": [
+          "jogável",
+          "passagens de luz"
+        ],
+        "descricao": "Descubra, abra caminhos e ajude a montar nossa mostra.",
+        "apoio_leitura_url": "aulas/passagens-de-luz/agencia-das-pistas/apoio/",
+        "materiais": [
+          {
+            "titulo": "Aprender por exemplos",
+            "url": "aulas/passagens-de-luz/agencia-das-pistas/exemplos/"
+          },
+          {
+            "titulo": "Caderno para imprimir",
+            "url": "aulas/passagens-de-luz/agencia-das-pistas/aula-impressa.pdf"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "html",
+      "origem": "aulas/passagens-de-luz/mapas-de-muitas-historias",
+      "destino": "aulas/passagens-de-luz/mapas-de-muitas-historias",
+      "titulo": "Mapas de Muitas Histórias",
+      "interface_autonoma": true,
+      "motor": "biblioteca-plataforma-v1",
+      "portal": {
+        "ano_letivo": null,
+        "categoria": "aula",
+        "componentes": [
+          "História"
+        ],
+        "series": [
+          "1ª série · Ensino Médio"
+        ],
+        "turmas": [],
+        "escola": "ETE Bernardina Rodrigues Padilha",
+        "escola_curta": "Bernardina",
+        "palavras_chave": [
+          "jogável",
+          "passagens de luz"
+        ],
+        "descricao": "Descubra, abra caminhos e ajude a montar nossa mostra.",
+        "apoio_leitura_url": "aulas/passagens-de-luz/mapas-de-muitas-historias/apoio/",
+        "materiais": [
+          {
+            "titulo": "Aprender por exemplos",
+            "url": "aulas/passagens-de-luz/mapas-de-muitas-historias/exemplos/"
+          },
+          {
+            "titulo": "Caderno para imprimir",
+            "url": "aulas/passagens-de-luz/mapas-de-muitas-historias/aula-impressa.pdf"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "html",
+      "origem": "aulas/passagens-de-luz/atelier-das-partes",
+      "destino": "aulas/passagens-de-luz/atelier-das-partes",
+      "titulo": "Ateliê das Partes Iguais",
+      "interface_autonoma": true,
+      "motor": "biblioteca-plataforma-v1",
+      "portal": {
+        "ano_letivo": null,
+        "categoria": "aula",
+        "componentes": [
+          "Práticas Experimentais"
+        ],
+        "series": [
+          "6º ano"
+        ],
+        "turmas": [],
+        "escola": "ETE Bernardina Rodrigues Padilha",
+        "escola_curta": "Bernardina",
+        "palavras_chave": [
+          "jogável",
+          "passagens de luz"
+        ],
+        "descricao": "Descubra, abra caminhos e ajude a montar nossa mostra.",
+        "apoio_leitura_url": "aulas/passagens-de-luz/atelier-das-partes/apoio/",
+        "materiais": [
+          {
+            "titulo": "Aprender por exemplos",
+            "url": "aulas/passagens-de-luz/atelier-das-partes/exemplos/"
+          },
+          {
+            "titulo": "Caderno para imprimir",
+            "url": "aulas/passagens-de-luz/atelier-das-partes/aula-impressa.pdf"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "html",
+      "origem": "laboratorios/passagens-de-luz",
+      "destino": "laboratorios/passagens-de-luz",
+      "titulo": "Passagens de Luz — aventuras para aprender",
+      "interface_autonoma": true,
+      "portal": {
+        "ano_letivo": null,
+        "categoria": "aula",
+        "componentes": [
+          "História",
+          "Práticas Experimentais",
+          "Cultura Digital"
+        ],
+        "series": [
+          "6º ano · EF",
+          "8º ano · EF",
+          "9º ano · EF",
+          "1ª série · EM",
+          "2ª série · EM"
+        ],
+        "turmas": [],
+        "escola": "ETE Bernardina Rodrigues Padilha",
+        "escola_curta": "Bernardina",
+        "palavras_chave": [
+          "jogável"
+        ],
+        "descricao": "Cinco aventuras com descobertas, personagens e passagem assistida."
+      }
     }
   ]
 }

@@ -1,0 +1,62 @@
+{
+  "laboratorio-das-comparacoes": {
+    "title": "Laboratório das Comparações",
+    "subject": "Práticas Experimentais",
+    "grade": "9º ano",
+    "record": "Explorar Laboratório das Comparações: uma pergunta que podemos testar; deixar a comparação justa; combinar quando começar e parar; ler dados sem inventar; repetir para comparar melhor; o que podemos dizer; trabalhar com cuidado; organizar o que descobrimos. Ações motoras e ajudas separadas da avaliação do conteúdo; diálogo, exemplos, aplicação e retomada final.",
+    "skills": [
+      {
+        "code": "Competência geral 2",
+        "text": "Exercitar a curiosidade intelectual e recorrer à investigação, reflexão e análise crítica; recorte metodológico, sem código específico de Ciências atribuído."
+      }
+    ]
+  },
+  "atelier-das-partes": {
+    "title": "Ateliê das Partes Iguais",
+    "subject": "Práticas Experimentais",
+    "grade": "6º ano",
+    "record": "Explorar Ateliê das Partes Iguais: escolher o inteiro; partes iguais; ler a escrita da fração; montar a metade; mostrar a mesma quantidade; comparar no mesmo inteiro; juntar partes e conferir; explicar a montagem. Ações motoras e ajudas separadas da avaliação do conteúdo; diálogo, exemplos, aplicação e retomada final.",
+    "skills": [
+      {
+        "code": "EF06MA07",
+        "text": "Compreender, comparar e ordenar frações associadas às ideias de partes de inteiros e resultado de divisão, identificando frações equivalentes."
+      }
+    ]
+  },
+  "praca-das-memorias": {
+    "title": "Praça das Memórias",
+    "subject": "História",
+    "grade": "2ª série · Ensino Médio",
+    "record": "Explorar Praça das Memórias: uma praça com muitas histórias; cultura no dia a dia; quem conta a história; escutar sem reduzir a pessoa; reconhecer a exclusão; planejar uma ação que ajuda; direitos e diferenças; uma mostra que pode ser revista. Ações motoras e ajudas separadas da avaliação do conteúdo; diálogo, exemplos, aplicação e retomada final.",
+    "skills": [
+      {
+        "code": "EM13CHS502",
+        "text": "Analisar situações da vida cotidiana, problematizando desigualdade, preconceito, intolerância e discriminação e identificando ações de respeito às diferenças e aos direitos humanos. Síntese didática."
+      }
+    ]
+  },
+  "agencia-das-pistas": {
+    "title": "Agência das Pistas Digitais",
+    "subject": "Cultura Digital",
+    "grade": "8º ano",
+    "record": "Explorar Agência das Pistas Digitais: parar e entender o pedido; encontrar a origem; conferir o tempo e o lugar; procurar o que sustenta a mensagem; olhar imagens com cuidado; proteger informações pessoais; decidir e corrigir; montar uma ficha de verificação. Ações motoras e ajudas separadas da avaliação do conteúdo; diálogo, exemplos, aplicação e retomada final.",
+    "skills": [
+      {
+        "code": "Competência geral 5",
+        "text": "Compreender, utilizar e criar tecnologias digitais de forma crítica, significativa, reflexiva e ética. Recorte de verificação de informações e privacidade."
+      }
+    ]
+  },
+  "mapas-de-muitas-historias": {
+    "title": "Mapas de Muitas Histórias",
+    "subject": "História",
+    "grade": "1ª série · Ensino Médio",
+    "record": "Explorar Mapas de Muitas Histórias: um território tem história; muitos povos, muitas experiências; a colonização mudou relações; deslocamentos forçados; resistência e organização; ler um mapa e sua legenda; comparar tempos sem apagar pessoas; organizar a exposição. Ações motoras e ajudas separadas da avaliação do conteúdo; diálogo, exemplos, aplicação e retomada final.",
+    "skills": [
+      {
+        "code": "EM13CHS204",
+        "text": "Comparar e avaliar processos de ocupação do espaço e formação de territórios, territorialidades e fronteiras, identificando o papel de diferentes agentes e conflitos populacionais. Síntese didática."
+      }
+    ]
+  }
+}

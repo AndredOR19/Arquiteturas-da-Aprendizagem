@@ -1,0 +1,6 @@
+# Aulas jogáveis de sexta-feira — composição
+Aplicação planejada para 04/12/2026, grade confirmada pelo professor: manhã 192 Práticas Experimentais (Herbert), 221 História, 182 Cultura Digital; tarde 161 Práticas Experimentais (Mariana), 211 História. Nenhuma aplicação é presumida.
+Motor central Biblioteca-de-Diagramacao/estacao/plataforma, passagens-1. Linguagem simples e exemplos de outro caso. Cenários escolares ficcionais; disparos de luz, barreiras e bolas são desafios motores sem efeito curricular.
+192: proposta de teste justo sem plano específico de Herbert localizado. 161: retomada explícita das frações previstas no plano de Mariana recebido; adequação da retomada é decisão docente. 221: diversidade e pertencimento do plano, semana 13. 211: formação territorial do plano, semana 13. 182: ementa recebida adaptada aos anos finais; sem sequência datada confirmada.
+Apoio associativo: retomada intencional do banco já conhecido de imagens/palavras, sem substituir por tiro ou plataforma. Não é banco inédito nem prova de eficácia; sessões separadas por novo ID. Rota de exemplos é retomada guiada opcional, não aumenta a nota nem substitui as 32 missões.
+Pendência pedagógica: observar compreensão e adequação ao tempo real de cada turma. Testes técnicos não homologam aprendizagem.

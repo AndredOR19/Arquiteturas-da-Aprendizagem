@@ -2448,6 +2448,160 @@
       "data_catalogo": "",
       "acesso": "aberto",
       "formato": "AULA DIGITAL"
+    },
+    {
+      "ano_letivo": null,
+      "categoria": "aula",
+      "componentes": [
+        "História"
+      ],
+      "series": [
+        "2ª série · Ensino Médio"
+      ],
+      "turmas": [],
+      "escola": "ETE Bernardina Rodrigues Padilha",
+      "escola_curta": "Bernardina",
+      "palavras_chave": [
+        "jogável",
+        "passagens de luz"
+      ],
+      "id": "aulas/passagens-de-luz/praca-das-memorias",
+      "titulo": "Praça das Memórias",
+      "descricao": "Descubra, abra caminhos e ajude a montar nossa mostra.",
+      "url": "aulas/passagens-de-luz/praca-das-memorias/",
+      "data_catalogo": "",
+      "acesso": "aberto",
+      "formato": "AULA DIGITAL",
+      "apoio_leitura_url": "aulas/passagens-de-luz/praca-das-memorias/apoio/"
+    },
+    {
+      "ano_letivo": null,
+      "categoria": "aula",
+      "componentes": [
+        "Práticas Experimentais"
+      ],
+      "series": [
+        "9º ano"
+      ],
+      "turmas": [],
+      "escola": "ETE Bernardina Rodrigues Padilha",
+      "escola_curta": "Bernardina",
+      "palavras_chave": [
+        "jogável",
+        "passagens de luz"
+      ],
+      "id": "aulas/passagens-de-luz/laboratorio-das-comparacoes",
+      "titulo": "Laboratório das Comparações",
+      "descricao": "Descubra, abra caminhos e ajude a montar nossa mostra.",
+      "url": "aulas/passagens-de-luz/laboratorio-das-comparacoes/",
+      "data_catalogo": "",
+      "acesso": "aberto",
+      "formato": "AULA DIGITAL",
+      "apoio_leitura_url": "aulas/passagens-de-luz/laboratorio-das-comparacoes/apoio/"
+    },
+    {
+      "ano_letivo": null,
+      "categoria": "aula",
+      "componentes": [
+        "Cultura Digital"
+      ],
+      "series": [
+        "8º ano"
+      ],
+      "turmas": [],
+      "escola": "ETE Bernardina Rodrigues Padilha",
+      "escola_curta": "Bernardina",
+      "palavras_chave": [
+        "jogável",
+        "passagens de luz"
+      ],
+      "id": "aulas/passagens-de-luz/agencia-das-pistas",
+      "titulo": "Agência das Pistas Digitais",
+      "descricao": "Descubra, abra caminhos e ajude a montar nossa mostra.",
+      "url": "aulas/passagens-de-luz/agencia-das-pistas/",
+      "data_catalogo": "",
+      "acesso": "aberto",
+      "formato": "AULA DIGITAL",
+      "apoio_leitura_url": "aulas/passagens-de-luz/agencia-das-pistas/apoio/"
+    },
+    {
+      "ano_letivo": null,
+      "categoria": "aula",
+      "componentes": [
+        "História"
+      ],
+      "series": [
+        "1ª série · Ensino Médio"
+      ],
+      "turmas": [],
+      "escola": "ETE Bernardina Rodrigues Padilha",
+      "escola_curta": "Bernardina",
+      "palavras_chave": [
+        "jogável",
+        "passagens de luz"
+      ],
+      "id": "aulas/passagens-de-luz/mapas-de-muitas-historias",
+      "titulo": "Mapas de Muitas Histórias",
+      "descricao": "Descubra, abra caminhos e ajude a montar nossa mostra.",
+      "url": "aulas/passagens-de-luz/mapas-de-muitas-historias/",
+      "data_catalogo": "",
+      "acesso": "aberto",
+      "formato": "AULA DIGITAL",
+      "apoio_leitura_url": "aulas/passagens-de-luz/mapas-de-muitas-historias/apoio/"
+    },
+    {
+      "ano_letivo": null,
+      "categoria": "aula",
+      "componentes": [
+        "Práticas Experimentais"
+      ],
+      "series": [
+        "6º ano"
+      ],
+      "turmas": [],
+      "escola": "ETE Bernardina Rodrigues Padilha",
+      "escola_curta": "Bernardina",
+      "palavras_chave": [
+        "jogável",
+        "passagens de luz"
+      ],
+      "id": "aulas/passagens-de-luz/atelier-das-partes",
+      "titulo": "Ateliê das Partes Iguais",
+      "descricao": "Descubra, abra caminhos e ajude a montar nossa mostra.",
+      "url": "aulas/passagens-de-luz/atelier-das-partes/",
+      "data_catalogo": "",
+      "acesso": "aberto",
+      "formato": "AULA DIGITAL",
+      "apoio_leitura_url": "aulas/passagens-de-luz/atelier-das-partes/apoio/"
+    },
+    {
+      "ano_letivo": null,
+      "categoria": "aula",
+      "componentes": [
+        "História",
+        "Práticas Experimentais",
+        "Cultura Digital"
+      ],
+      "series": [
+        "6º ano · EF",
+        "8º ano · EF",
+        "9º ano · EF",
+        "1ª série · EM",
+        "2ª série · EM"
+      ],
+      "turmas": [],
+      "escola": "ETE Bernardina Rodrigues Padilha",
+      "escola_curta": "Bernardina",
+      "palavras_chave": [
+        "jogável"
+      ],
+      "id": "laboratorios/passagens-de-luz",
+      "titulo": "Passagens de Luz — aventuras para aprender",
+      "descricao": "Cinco aventuras com descobertas, personagens e passagem assistida.",
+      "url": "laboratorios/passagens-de-luz/",
+      "data_catalogo": "",
+      "acesso": "aberto",
+      "formato": "AULA DIGITAL"
     }
   ]
 }

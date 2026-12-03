@@ -1,0 +1,1495 @@
+{
+  "id": "praca-das-memorias",
+  "version": "1.0.0",
+  "route": "principal",
+  "kind": "civic",
+  "title": "Praça das Memórias",
+  "grade": "2ª série · Ensino Médio",
+  "subject": "História",
+  "tagline": "Descubra, abra caminhos e ajude a montar nossa mostra.",
+  "intro": "Converse com Lia, veja um exemplo e leve a descoberta ao professor. Use luz para abrir barreiras e desvie das bolas. Você pode pedir ajuda para passar.",
+  "record": "Explorar Praça das Memórias: uma praça com muitas histórias; cultura no dia a dia; quem conta a história; escutar sem reduzir a pessoa; reconhecer a exclusão; planejar uma ação que ajuda; direitos e diferenças; uma mostra que pode ser revista. Ações motoras e ajudas separadas da avaliação do conteúdo; diálogo, exemplos, aplicação e retomada final.",
+  "context": "Plano de História 221, semana 13: diversidade, identidade, respeito e pertencimento. A praça é ficcional; as situações não são registros de estudantes reais. Retomadas anteriores não são tratadas como aplicadas.",
+  "palette": [
+    "#b9c7e7",
+    "#f2e0c7",
+    "#d2c3c7",
+    "#7d779b",
+    "#7ba49b"
+  ],
+  "sceneLabels": [
+    "UMA PRAÇA COM MUITAS HISTÓRIAS",
+    "CULTURA NO DIA A DIA",
+    "QUEM CONTA A HISTÓRIA",
+    "ESCUTAR SEM REDUZIR A PESSOA"
+  ],
+  "skills": [
+    {
+      "code": "EM13CHS502",
+      "text": "Analisar situações da vida cotidiana, problematizando desigualdade, preconceito, intolerância e discriminação e identificando ações de respeito às diferenças e aos direitos humanos. Síntese didática."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SEDUC-RS — RCGEM, EM13CHS502",
+      "url": "https://ensinomediogaucho.educacao.rs.gov.br/doctos/RCGEM_Jul_22.pdf"
+    },
+    {
+      "title": "ONU / UNICEF — Declaração Universal dos Direitos Humanos",
+      "url": "https://www.unicef.org/brazil/declaracao-universal-dos-direitos-humanos"
+    },
+    {
+      "title": "BNCC e RCG — fontes curriculares; descrições resumidas, ver quadro de habilidades",
+      "url": "https://ensinomediogaucho.educacao.rs.gov.br/doctos/RCGEM_Jul_22.pdf"
+    },
+    {
+      "title": "BNCC e RCG — fontes curriculares; descrições resumidas, ver quadro de habilidades",
+      "url": "https://ensinomediogaucho.educacao.rs.gov.br/doctos/RCGEM_Jul_22.pdf"
+    }
+  ],
+  "missions": [
+    {
+      "id": "praca-das-memorias-01",
+      "chapter": "Uma praça com muitas histórias",
+      "title": "Uma praça com muitas histórias · 1",
+      "situation": "A mostra reúne histórias de famílias que chegaram em épocas diferentes. Leve o título que reconhece essa variedade.",
+      "teach": "Lia está organizando uma mostra da comunidade. Uma pessoa pode participar de vários grupos, ter diferentes costumes e mudar ao longo da vida.",
+      "example": "Uma pessoa pode gostar de uma festa da família e também de uma música que conheceu na escola. Uma escolha não apaga a outra.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Muitas histórias da comunidade",
+      "objects": [
+        "Muitas histórias da comunidade",
+        "Todos tiveram a mesma história",
+        "Só uma família faz parte"
+      ],
+      "feedback": "Muitas histórias da comunidade. Lia está organizando uma mostra da comunidade. Uma pessoa pode participar de vários grupos, ter diferentes costumes e mudar ao longo da vida.",
+      "correction": "Lia está organizando uma mostra da comunidade. Uma pessoa pode participar de vários grupos, ter diferentes costumes e mudar ao longo da vida.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma mostra na escola.",
+        "case": "A mostra reúne histórias de famílias que chegaram em épocas diferentes. Leve o título que reconhece essa variedade.",
+        "simple": "Lia está organizando uma mostra da comunidade. Uma pessoa pode participar de vários grupos, ter diferentes costumes e mudar ao longo da vida.",
+        "example": "Uma pessoa pode gostar de uma festa da família e também de uma música que conheceu na escola. Uma escolha não apaga a outra.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma mostra na escola.",
+          "Lia está organizando uma mostra da comunidade. Uma pessoa pode participar de vários grupos, ter diferentes costumes e mudar ao longo da vida.",
+          "Veja outro exemplo. Uma pessoa pode gostar de uma festa da família e também de uma música que conheceu na escola. Uma escolha não apaga a outra.",
+          "Agora é sua vez. A mostra reúne histórias de famílias que chegaram em épocas diferentes. Leve o título que reconhece essa variedade.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Muitas histórias da comunidade. Lia está organizando uma mostra da comunidade. Uma pessoa pode participar de vários grupos, ter diferentes costumes e mudar ao longo da vida.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "praca-das-memorias-02",
+      "chapter": "Uma praça com muitas histórias",
+      "title": "Uma praça com muitas histórias · 2",
+      "situation": "Um personagem fala duas línguas em casa. Escolha uma leitura respeitosa.",
+      "teach": "Lia está organizando uma mostra da comunidade. Uma pessoa pode participar de vários grupos, ter diferentes costumes e mudar ao longo da vida.",
+      "example": "Uma pessoa pode gostar de uma festa da família e também de uma música que conheceu na escola. Uma escolha não apaga a outra.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Línguas fazem parte de sua experiência",
+      "objects": [
+        "Ele precisa apagar uma língua",
+        "A língua define todo o seu valor",
+        "Línguas fazem parte de sua experiência"
+      ],
+      "feedback": "Línguas fazem parte de sua experiência. Lia está organizando uma mostra da comunidade. Uma pessoa pode participar de vários grupos, ter diferentes costumes e mudar ao longo da vida.",
+      "correction": "Lia está organizando uma mostra da comunidade. Uma pessoa pode participar de vários grupos, ter diferentes costumes e mudar ao longo da vida.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma mostra na escola.",
+        "case": "Um personagem fala duas línguas em casa. Escolha uma leitura respeitosa.",
+        "simple": "Lia está organizando uma mostra da comunidade. Uma pessoa pode participar de vários grupos, ter diferentes costumes e mudar ao longo da vida.",
+        "example": "Uma pessoa pode gostar de uma festa da família e também de uma música que conheceu na escola. Uma escolha não apaga a outra.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma mostra na escola.",
+          "Lia está organizando uma mostra da comunidade. Uma pessoa pode participar de vários grupos, ter diferentes costumes e mudar ao longo da vida.",
+          "Veja outro exemplo. Uma pessoa pode gostar de uma festa da família e também de uma música que conheceu na escola. Uma escolha não apaga a outra.",
+          "Agora é sua vez. Um personagem fala duas línguas em casa. Escolha uma leitura respeitosa.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Línguas fazem parte de sua experiência. Lia está organizando uma mostra da comunidade. Uma pessoa pode participar de vários grupos, ter diferentes costumes e mudar ao longo da vida.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "praca-das-memorias-03",
+      "chapter": "Uma praça com muitas histórias",
+      "title": "Uma praça com muitas histórias · 3",
+      "situation": "Uma personagem mudou seus costumes ao conhecer outro grupo. Escolha a ideia.",
+      "teach": "Lia está organizando uma mostra da comunidade. Uma pessoa pode participar de vários grupos, ter diferentes costumes e mudar ao longo da vida.",
+      "example": "Uma pessoa pode gostar de uma festa da família e também de uma música que conheceu na escola. Uma escolha não apaga a outra.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Identidades podem mudar",
+      "objects": [
+        "Só existe uma identidade correta",
+        "Identidades podem mudar",
+        "Identidades nunca mudam"
+      ],
+      "feedback": "Identidades podem mudar. Lia está organizando uma mostra da comunidade. Uma pessoa pode participar de vários grupos, ter diferentes costumes e mudar ao longo da vida.",
+      "correction": "Lia está organizando uma mostra da comunidade. Uma pessoa pode participar de vários grupos, ter diferentes costumes e mudar ao longo da vida.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma mostra na escola.",
+        "case": "Uma personagem mudou seus costumes ao conhecer outro grupo. Escolha a ideia.",
+        "simple": "Lia está organizando uma mostra da comunidade. Uma pessoa pode participar de vários grupos, ter diferentes costumes e mudar ao longo da vida.",
+        "example": "Uma pessoa pode gostar de uma festa da família e também de uma música que conheceu na escola. Uma escolha não apaga a outra.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma mostra na escola.",
+          "Lia está organizando uma mostra da comunidade. Uma pessoa pode participar de vários grupos, ter diferentes costumes e mudar ao longo da vida.",
+          "Veja outro exemplo. Uma pessoa pode gostar de uma festa da família e também de uma música que conheceu na escola. Uma escolha não apaga a outra.",
+          "Agora é sua vez. Uma personagem mudou seus costumes ao conhecer outro grupo. Escolha a ideia.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Identidades podem mudar. Lia está organizando uma mostra da comunidade. Uma pessoa pode participar de vários grupos, ter diferentes costumes e mudar ao longo da vida.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "praca-das-memorias-04",
+      "chapter": "Uma praça com muitas histórias",
+      "title": "Uma praça com muitas histórias · 4",
+      "situation": "Uma pessoa tem experiências da família, do bairro e da escola. Monte uma legenda.",
+      "teach": "Lia está organizando uma mostra da comunidade. Uma pessoa pode participar de vários grupos, ter diferentes costumes e mudar ao longo da vida.",
+      "example": "Uma pessoa pode gostar de uma festa da família e também de uma música que conheceu na escola. Uma escolha não apaga a outra.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Pertencimentos podem se combinar",
+      "objects": [
+        "Pertencimentos podem se combinar",
+        "Cada pessoa só pertence a um grupo",
+        "Um grupo apaga todas as escolhas"
+      ],
+      "feedback": "Pertencimentos podem se combinar. Lia está organizando uma mostra da comunidade. Uma pessoa pode participar de vários grupos, ter diferentes costumes e mudar ao longo da vida.",
+      "correction": "Lia está organizando uma mostra da comunidade. Uma pessoa pode participar de vários grupos, ter diferentes costumes e mudar ao longo da vida.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma mostra na escola.",
+        "case": "Uma pessoa tem experiências da família, do bairro e da escola. Monte uma legenda.",
+        "simple": "Lia está organizando uma mostra da comunidade. Uma pessoa pode participar de vários grupos, ter diferentes costumes e mudar ao longo da vida.",
+        "example": "Uma pessoa pode gostar de uma festa da família e também de uma música que conheceu na escola. Uma escolha não apaga a outra.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma mostra na escola.",
+          "Lia está organizando uma mostra da comunidade. Uma pessoa pode participar de vários grupos, ter diferentes costumes e mudar ao longo da vida.",
+          "Veja outro exemplo. Uma pessoa pode gostar de uma festa da família e também de uma música que conheceu na escola. Uma escolha não apaga a outra.",
+          "Agora é sua vez. Uma pessoa tem experiências da família, do bairro e da escola. Monte uma legenda.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Pertencimentos podem se combinar. Lia está organizando uma mostra da comunidade. Uma pessoa pode participar de vários grupos, ter diferentes costumes e mudar ao longo da vida.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "praca-das-memorias-05",
+      "chapter": "Cultura no dia a dia",
+      "title": "Cultura no dia a dia · 1",
+      "situation": "A mostra recebe uma receita contada por uma moradora. Escolha a legenda.",
+      "teach": "Cultura aparece nas formas de falar, trabalhar, criar, celebrar e lembrar. Ela não se limita a museus ou festas famosas.",
+      "example": "A maneira de preparar uma comida em família pode guardar conhecimentos, lembranças e mudanças.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Conhecimento e memória do cotidiano",
+      "objects": [
+        "Só cultura de museu tem valor",
+        "Uma receita prova a história de todos",
+        "Conhecimento e memória do cotidiano"
+      ],
+      "feedback": "Conhecimento e memória do cotidiano. Cultura aparece nas formas de falar, trabalhar, criar, celebrar e lembrar. Ela não se limita a museus ou festas famosas.",
+      "correction": "Cultura aparece nas formas de falar, trabalhar, criar, celebrar e lembrar. Ela não se limita a museus ou festas famosas.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma mostra na escola.",
+        "case": "A mostra recebe uma receita contada por uma moradora. Escolha a legenda.",
+        "simple": "Cultura aparece nas formas de falar, trabalhar, criar, celebrar e lembrar. Ela não se limita a museus ou festas famosas.",
+        "example": "A maneira de preparar uma comida em família pode guardar conhecimentos, lembranças e mudanças.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma mostra na escola.",
+          "Cultura aparece nas formas de falar, trabalhar, criar, celebrar e lembrar. Ela não se limita a museus ou festas famosas.",
+          "Veja outro exemplo. A maneira de preparar uma comida em família pode guardar conhecimentos, lembranças e mudanças.",
+          "Agora é sua vez. A mostra recebe uma receita contada por uma moradora. Escolha a legenda.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Conhecimento e memória do cotidiano. Cultura aparece nas formas de falar, trabalhar, criar, celebrar e lembrar. Ela não se limita a museus ou festas famosas.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "praca-das-memorias-06",
+      "chapter": "Cultura no dia a dia",
+      "title": "Cultura no dia a dia · 2",
+      "situation": "Um grupo apresenta modos de brincar de épocas diferentes. O que podemos observar?",
+      "teach": "Cultura aparece nas formas de falar, trabalhar, criar, celebrar e lembrar. Ela não se limita a museus ou festas famosas.",
+      "example": "A maneira de preparar uma comida em família pode guardar conhecimentos, lembranças e mudanças.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Mudanças e permanências",
+      "objects": [
+        "Uma única infância para todos",
+        "Mudanças e permanências",
+        "A prova de que ninguém mudou"
+      ],
+      "feedback": "Mudanças e permanências. Cultura aparece nas formas de falar, trabalhar, criar, celebrar e lembrar. Ela não se limita a museus ou festas famosas.",
+      "correction": "Cultura aparece nas formas de falar, trabalhar, criar, celebrar e lembrar. Ela não se limita a museus ou festas famosas.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma mostra na escola.",
+        "case": "Um grupo apresenta modos de brincar de épocas diferentes. O que podemos observar?",
+        "simple": "Cultura aparece nas formas de falar, trabalhar, criar, celebrar e lembrar. Ela não se limita a museus ou festas famosas.",
+        "example": "A maneira de preparar uma comida em família pode guardar conhecimentos, lembranças e mudanças.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma mostra na escola.",
+          "Cultura aparece nas formas de falar, trabalhar, criar, celebrar e lembrar. Ela não se limita a museus ou festas famosas.",
+          "Veja outro exemplo. A maneira de preparar uma comida em família pode guardar conhecimentos, lembranças e mudanças.",
+          "Agora é sua vez. Um grupo apresenta modos de brincar de épocas diferentes. O que podemos observar?",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Mudanças e permanências. Cultura aparece nas formas de falar, trabalhar, criar, celebrar e lembrar. Ela não se limita a museus ou festas famosas.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "praca-das-memorias-07",
+      "chapter": "Cultura no dia a dia",
+      "title": "Cultura no dia a dia · 3",
+      "situation": "Uma música antiga ganha nova versão. Escolha uma explicação.",
+      "teach": "Cultura aparece nas formas de falar, trabalhar, criar, celebrar e lembrar. Ela não se limita a museus ou festas famosas.",
+      "example": "A maneira de preparar uma comida em família pode guardar conhecimentos, lembranças e mudanças.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Uma prática pode ser recriada",
+      "objects": [
+        "Uma prática pode ser recriada",
+        "Cultura só pode ser copiada igual",
+        "Toda mudança apaga a memória"
+      ],
+      "feedback": "Uma prática pode ser recriada. Cultura aparece nas formas de falar, trabalhar, criar, celebrar e lembrar. Ela não se limita a museus ou festas famosas.",
+      "correction": "Cultura aparece nas formas de falar, trabalhar, criar, celebrar e lembrar. Ela não se limita a museus ou festas famosas.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma mostra na escola.",
+        "case": "Uma música antiga ganha nova versão. Escolha uma explicação.",
+        "simple": "Cultura aparece nas formas de falar, trabalhar, criar, celebrar e lembrar. Ela não se limita a museus ou festas famosas.",
+        "example": "A maneira de preparar uma comida em família pode guardar conhecimentos, lembranças e mudanças.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma mostra na escola.",
+          "Cultura aparece nas formas de falar, trabalhar, criar, celebrar e lembrar. Ela não se limita a museus ou festas famosas.",
+          "Veja outro exemplo. A maneira de preparar uma comida em família pode guardar conhecimentos, lembranças e mudanças.",
+          "Agora é sua vez. Uma música antiga ganha nova versão. Escolha uma explicação.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Uma prática pode ser recriada. Cultura aparece nas formas de falar, trabalhar, criar, celebrar e lembrar. Ela não se limita a museus ou festas famosas.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "praca-das-memorias-08",
+      "chapter": "Cultura no dia a dia",
+      "title": "Cultura no dia a dia · 4",
+      "situation": "Um objeto de trabalho entrou na exposição. O que ajuda a entendê-lo?",
+      "teach": "Cultura aparece nas formas de falar, trabalhar, criar, celebrar e lembrar. Ela não se limita a museus ou festas famosas.",
+      "example": "A maneira de preparar uma comida em família pode guardar conhecimentos, lembranças e mudanças.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Quem usava e em qual contexto",
+      "objects": [
+        "Só a cor da vitrine",
+        "O preço decide todo o sentido",
+        "Quem usava e em qual contexto"
+      ],
+      "feedback": "Quem usava e em qual contexto. Cultura aparece nas formas de falar, trabalhar, criar, celebrar e lembrar. Ela não se limita a museus ou festas famosas.",
+      "correction": "Cultura aparece nas formas de falar, trabalhar, criar, celebrar e lembrar. Ela não se limita a museus ou festas famosas.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma mostra na escola.",
+        "case": "Um objeto de trabalho entrou na exposição. O que ajuda a entendê-lo?",
+        "simple": "Cultura aparece nas formas de falar, trabalhar, criar, celebrar e lembrar. Ela não se limita a museus ou festas famosas.",
+        "example": "A maneira de preparar uma comida em família pode guardar conhecimentos, lembranças e mudanças.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma mostra na escola.",
+          "Cultura aparece nas formas de falar, trabalhar, criar, celebrar e lembrar. Ela não se limita a museus ou festas famosas.",
+          "Veja outro exemplo. A maneira de preparar uma comida em família pode guardar conhecimentos, lembranças e mudanças.",
+          "Agora é sua vez. Um objeto de trabalho entrou na exposição. O que ajuda a entendê-lo?",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Quem usava e em qual contexto. Cultura aparece nas formas de falar, trabalhar, criar, celebrar e lembrar. Ela não se limita a museus ou festas famosas.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "praca-das-memorias-09",
+      "chapter": "Quem conta a história",
+      "title": "Quem conta a história · 1",
+      "situation": "A fotografia tem autor e data. Leve essas informações para a legenda.",
+      "teach": "Uma fonte é um registro que ajuda a estudar uma situação. Fotografias, relatos e objetos mostram aspectos diferentes. Precisamos saber quem produziu e quando.",
+      "example": "Uma foto de uma festa mostra o que entrou no enquadramento. Um relato pode contar algo que ficou fora da foto.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Autor e data do registro",
+      "objects": [
+        "Só um enfeite",
+        "Autor e data do registro",
+        "Uma data inventada"
+      ],
+      "feedback": "Autor e data do registro. Uma fonte é um registro que ajuda a estudar uma situação. Fotografias, relatos e objetos mostram aspectos diferentes. Precisamos saber quem produziu e quando.",
+      "correction": "Uma fonte é um registro que ajuda a estudar uma situação. Fotografias, relatos e objetos mostram aspectos diferentes. Precisamos saber quem produziu e quando.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma mostra na escola.",
+        "case": "A fotografia tem autor e data. Leve essas informações para a legenda.",
+        "simple": "Uma fonte é um registro que ajuda a estudar uma situação. Fotografias, relatos e objetos mostram aspectos diferentes. Precisamos saber quem produziu e quando.",
+        "example": "Uma foto de uma festa mostra o que entrou no enquadramento. Um relato pode contar algo que ficou fora da foto.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma mostra na escola.",
+          "Uma fonte é um registro que ajuda a estudar uma situação. Fotografias, relatos e objetos mostram aspectos diferentes. Precisamos saber quem produziu e quando.",
+          "Veja outro exemplo. Uma foto de uma festa mostra o que entrou no enquadramento. Um relato pode contar algo que ficou fora da foto.",
+          "Agora é sua vez. A fotografia tem autor e data. Leve essas informações para a legenda.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Autor e data do registro. Uma fonte é um registro que ajuda a estudar uma situação. Fotografias, relatos e objetos mostram aspectos diferentes. Precisamos saber quem produziu e quando.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "praca-das-memorias-10",
+      "chapter": "Quem conta a história",
+      "title": "Quem conta a história · 2",
+      "situation": "Uma moradora conta o que viveu. Identifique essa fonte.",
+      "teach": "Uma fonte é um registro que ajuda a estudar uma situação. Fotografias, relatos e objetos mostram aspectos diferentes. Precisamos saber quem produziu e quando.",
+      "example": "Uma foto de uma festa mostra o que entrou no enquadramento. Um relato pode contar algo que ficou fora da foto.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Relato de uma experiência",
+      "objects": [
+        "Relato de uma experiência",
+        "A visão de todas as pessoas",
+        "Uma câmera que mostra tudo"
+      ],
+      "feedback": "Relato de uma experiência. Uma fonte é um registro que ajuda a estudar uma situação. Fotografias, relatos e objetos mostram aspectos diferentes. Precisamos saber quem produziu e quando.",
+      "correction": "Uma fonte é um registro que ajuda a estudar uma situação. Fotografias, relatos e objetos mostram aspectos diferentes. Precisamos saber quem produziu e quando.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma mostra na escola.",
+        "case": "Uma moradora conta o que viveu. Identifique essa fonte.",
+        "simple": "Uma fonte é um registro que ajuda a estudar uma situação. Fotografias, relatos e objetos mostram aspectos diferentes. Precisamos saber quem produziu e quando.",
+        "example": "Uma foto de uma festa mostra o que entrou no enquadramento. Um relato pode contar algo que ficou fora da foto.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma mostra na escola.",
+          "Uma fonte é um registro que ajuda a estudar uma situação. Fotografias, relatos e objetos mostram aspectos diferentes. Precisamos saber quem produziu e quando.",
+          "Veja outro exemplo. Uma foto de uma festa mostra o que entrou no enquadramento. Um relato pode contar algo que ficou fora da foto.",
+          "Agora é sua vez. Uma moradora conta o que viveu. Identifique essa fonte.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Relato de uma experiência. Uma fonte é um registro que ajuda a estudar uma situação. Fotografias, relatos e objetos mostram aspectos diferentes. Precisamos saber quem produziu e quando.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "praca-das-memorias-11",
+      "chapter": "Quem conta a história",
+      "title": "Quem conta a história · 3",
+      "situation": "A foto mostra apenas um lado da praça. Escolha um limite.",
+      "teach": "Uma fonte é um registro que ajuda a estudar uma situação. Fotografias, relatos e objetos mostram aspectos diferentes. Precisamos saber quem produziu e quando.",
+      "example": "Uma foto de uma festa mostra o que entrou no enquadramento. Um relato pode contar algo que ficou fora da foto.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Não mostra tudo o que aconteceu",
+      "objects": [
+        "Mostra o pensamento de todos",
+        "Prova que ninguém ficou fora",
+        "Não mostra tudo o que aconteceu"
+      ],
+      "feedback": "Não mostra tudo o que aconteceu. Uma fonte é um registro que ajuda a estudar uma situação. Fotografias, relatos e objetos mostram aspectos diferentes. Precisamos saber quem produziu e quando.",
+      "correction": "Uma fonte é um registro que ajuda a estudar uma situação. Fotografias, relatos e objetos mostram aspectos diferentes. Precisamos saber quem produziu e quando.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma mostra na escola.",
+        "case": "A foto mostra apenas um lado da praça. Escolha um limite.",
+        "simple": "Uma fonte é um registro que ajuda a estudar uma situação. Fotografias, relatos e objetos mostram aspectos diferentes. Precisamos saber quem produziu e quando.",
+        "example": "Uma foto de uma festa mostra o que entrou no enquadramento. Um relato pode contar algo que ficou fora da foto.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma mostra na escola.",
+          "Uma fonte é um registro que ajuda a estudar uma situação. Fotografias, relatos e objetos mostram aspectos diferentes. Precisamos saber quem produziu e quando.",
+          "Veja outro exemplo. Uma foto de uma festa mostra o que entrou no enquadramento. Um relato pode contar algo que ficou fora da foto.",
+          "Agora é sua vez. A foto mostra apenas um lado da praça. Escolha um limite.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Não mostra tudo o que aconteceu. Uma fonte é um registro que ajuda a estudar uma situação. Fotografias, relatos e objetos mostram aspectos diferentes. Precisamos saber quem produziu e quando.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "praca-das-memorias-12",
+      "chapter": "Quem conta a história",
+      "title": "Quem conta a história · 4",
+      "situation": "Dois relatos discordam sobre uma festa. O que fazer?",
+      "teach": "Uma fonte é um registro que ajuda a estudar uma situação. Fotografias, relatos e objetos mostram aspectos diferentes. Precisamos saber quem produziu e quando.",
+      "example": "Uma foto de uma festa mostra o que entrou no enquadramento. Um relato pode contar algo que ficou fora da foto.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Comparar contexto e outras fontes",
+      "objects": [
+        "Tratar os dois como mentira",
+        "Comparar contexto e outras fontes",
+        "Apagar um sem examinar"
+      ],
+      "feedback": "Comparar contexto e outras fontes. Uma fonte é um registro que ajuda a estudar uma situação. Fotografias, relatos e objetos mostram aspectos diferentes. Precisamos saber quem produziu e quando.",
+      "correction": "Uma fonte é um registro que ajuda a estudar uma situação. Fotografias, relatos e objetos mostram aspectos diferentes. Precisamos saber quem produziu e quando.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma mostra na escola.",
+        "case": "Dois relatos discordam sobre uma festa. O que fazer?",
+        "simple": "Uma fonte é um registro que ajuda a estudar uma situação. Fotografias, relatos e objetos mostram aspectos diferentes. Precisamos saber quem produziu e quando.",
+        "example": "Uma foto de uma festa mostra o que entrou no enquadramento. Um relato pode contar algo que ficou fora da foto.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma mostra na escola.",
+          "Uma fonte é um registro que ajuda a estudar uma situação. Fotografias, relatos e objetos mostram aspectos diferentes. Precisamos saber quem produziu e quando.",
+          "Veja outro exemplo. Uma foto de uma festa mostra o que entrou no enquadramento. Um relato pode contar algo que ficou fora da foto.",
+          "Agora é sua vez. Dois relatos discordam sobre uma festa. O que fazer?",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Comparar contexto e outras fontes. Uma fonte é um registro que ajuda a estudar uma situação. Fotografias, relatos e objetos mostram aspectos diferentes. Precisamos saber quem produziu e quando.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "praca-das-memorias-13",
+      "chapter": "Escutar sem reduzir a pessoa",
+      "title": "Escutar sem reduzir a pessoa · 1",
+      "situation": "Um cartaz diz que todo jovem pensa igual. Escolha a revisão.",
+      "teach": "Não podemos julgar toda uma pessoa ou grupo por uma característica. Um estereótipo é uma ideia pronta que apaga diferenças e experiências.",
+      "example": "Dizer que todas as pessoas de um bairro gostam da mesma música ignora as escolhas de cada uma.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Ouvir experiências diferentes",
+      "objects": [
+        "Ouvir experiências diferentes",
+        "Manter a generalização",
+        "Trocar jovem por outro grupo"
+      ],
+      "feedback": "Ouvir experiências diferentes. Não podemos julgar toda uma pessoa ou grupo por uma característica. Um estereótipo é uma ideia pronta que apaga diferenças e experiências.",
+      "correction": "Não podemos julgar toda uma pessoa ou grupo por uma característica. Um estereótipo é uma ideia pronta que apaga diferenças e experiências.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma mostra na escola.",
+        "case": "Um cartaz diz que todo jovem pensa igual. Escolha a revisão.",
+        "simple": "Não podemos julgar toda uma pessoa ou grupo por uma característica. Um estereótipo é uma ideia pronta que apaga diferenças e experiências.",
+        "example": "Dizer que todas as pessoas de um bairro gostam da mesma música ignora as escolhas de cada uma.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma mostra na escola.",
+          "Não podemos julgar toda uma pessoa ou grupo por uma característica. Um estereótipo é uma ideia pronta que apaga diferenças e experiências.",
+          "Veja outro exemplo. Dizer que todas as pessoas de um bairro gostam da mesma música ignora as escolhas de cada uma.",
+          "Agora é sua vez. Um cartaz diz que todo jovem pensa igual. Escolha a revisão.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Ouvir experiências diferentes. Não podemos julgar toda uma pessoa ou grupo por uma característica. Um estereótipo é uma ideia pronta que apaga diferenças e experiências.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "praca-das-memorias-14",
+      "chapter": "Escutar sem reduzir a pessoa",
+      "title": "Escutar sem reduzir a pessoa · 2",
+      "situation": "Uma pessoa foi julgada pelo sotaque. Escolha uma intervenção.",
+      "teach": "Não podemos julgar toda uma pessoa ou grupo por uma característica. Um estereótipo é uma ideia pronta que apaga diferenças e experiências.",
+      "example": "Dizer que todas as pessoas de um bairro gostam da mesma música ignora as escolhas de cada uma.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Respeitar e ouvir o que ela diz",
+      "objects": [
+        "Impedir sua fala",
+        "Imitar para ridicularizar",
+        "Respeitar e ouvir o que ela diz"
+      ],
+      "feedback": "Respeitar e ouvir o que ela diz. Não podemos julgar toda uma pessoa ou grupo por uma característica. Um estereótipo é uma ideia pronta que apaga diferenças e experiências.",
+      "correction": "Não podemos julgar toda uma pessoa ou grupo por uma característica. Um estereótipo é uma ideia pronta que apaga diferenças e experiências.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma mostra na escola.",
+        "case": "Uma pessoa foi julgada pelo sotaque. Escolha uma intervenção.",
+        "simple": "Não podemos julgar toda uma pessoa ou grupo por uma característica. Um estereótipo é uma ideia pronta que apaga diferenças e experiências.",
+        "example": "Dizer que todas as pessoas de um bairro gostam da mesma música ignora as escolhas de cada uma.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma mostra na escola.",
+          "Não podemos julgar toda uma pessoa ou grupo por uma característica. Um estereótipo é uma ideia pronta que apaga diferenças e experiências.",
+          "Veja outro exemplo. Dizer que todas as pessoas de um bairro gostam da mesma música ignora as escolhas de cada uma.",
+          "Agora é sua vez. Uma pessoa foi julgada pelo sotaque. Escolha uma intervenção.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Respeitar e ouvir o que ela diz. Não podemos julgar toda uma pessoa ou grupo por uma característica. Um estereótipo é uma ideia pronta que apaga diferenças e experiências.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "praca-das-memorias-15",
+      "chapter": "Escutar sem reduzir a pessoa",
+      "title": "Escutar sem reduzir a pessoa · 3",
+      "situation": "Uma legenda apresenta todos os moradores como iguais. O que falta?",
+      "teach": "Não podemos julgar toda uma pessoa ou grupo por uma característica. Um estereótipo é uma ideia pronta que apaga diferenças e experiências.",
+      "example": "Dizer que todas as pessoas de um bairro gostam da mesma música ignora as escolhas de cada uma.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Reconhecer diferenças dentro do grupo",
+      "objects": [
+        "Apagar os nomes das fontes",
+        "Reconhecer diferenças dentro do grupo",
+        "Escolher um único modelo de pessoa"
+      ],
+      "feedback": "Reconhecer diferenças dentro do grupo. Não podemos julgar toda uma pessoa ou grupo por uma característica. Um estereótipo é uma ideia pronta que apaga diferenças e experiências.",
+      "correction": "Não podemos julgar toda uma pessoa ou grupo por uma característica. Um estereótipo é uma ideia pronta que apaga diferenças e experiências.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma mostra na escola.",
+        "case": "Uma legenda apresenta todos os moradores como iguais. O que falta?",
+        "simple": "Não podemos julgar toda uma pessoa ou grupo por uma característica. Um estereótipo é uma ideia pronta que apaga diferenças e experiências.",
+        "example": "Dizer que todas as pessoas de um bairro gostam da mesma música ignora as escolhas de cada uma.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma mostra na escola.",
+          "Não podemos julgar toda uma pessoa ou grupo por uma característica. Um estereótipo é uma ideia pronta que apaga diferenças e experiências.",
+          "Veja outro exemplo. Dizer que todas as pessoas de um bairro gostam da mesma música ignora as escolhas de cada uma.",
+          "Agora é sua vez. Uma legenda apresenta todos os moradores como iguais. O que falta?",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Reconhecer diferenças dentro do grupo. Não podemos julgar toda uma pessoa ou grupo por uma característica. Um estereótipo é uma ideia pronta que apaga diferenças e experiências.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "praca-das-memorias-16",
+      "chapter": "Escutar sem reduzir a pessoa",
+      "title": "Escutar sem reduzir a pessoa · 4",
+      "situation": "Uma personagem não gosta de uma prática do seu grupo. Escolha a leitura.",
+      "teach": "Não podemos julgar toda uma pessoa ou grupo por uma característica. Um estereótipo é uma ideia pronta que apaga diferenças e experiências.",
+      "example": "Dizer que todas as pessoas de um bairro gostam da mesma música ignora as escolhas de cada uma.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Há diferenças dentro dos grupos",
+      "objects": [
+        "Há diferenças dentro dos grupos",
+        "Ela perdeu todos os direitos",
+        "Nenhum grupo admite diferenças"
+      ],
+      "feedback": "Há diferenças dentro dos grupos. Não podemos julgar toda uma pessoa ou grupo por uma característica. Um estereótipo é uma ideia pronta que apaga diferenças e experiências.",
+      "correction": "Não podemos julgar toda uma pessoa ou grupo por uma característica. Um estereótipo é uma ideia pronta que apaga diferenças e experiências.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma mostra na escola.",
+        "case": "Uma personagem não gosta de uma prática do seu grupo. Escolha a leitura.",
+        "simple": "Não podemos julgar toda uma pessoa ou grupo por uma característica. Um estereótipo é uma ideia pronta que apaga diferenças e experiências.",
+        "example": "Dizer que todas as pessoas de um bairro gostam da mesma música ignora as escolhas de cada uma.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma mostra na escola.",
+          "Não podemos julgar toda uma pessoa ou grupo por uma característica. Um estereótipo é uma ideia pronta que apaga diferenças e experiências.",
+          "Veja outro exemplo. Dizer que todas as pessoas de um bairro gostam da mesma música ignora as escolhas de cada uma.",
+          "Agora é sua vez. Uma personagem não gosta de uma prática do seu grupo. Escolha a leitura.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Há diferenças dentro dos grupos. Não podemos julgar toda uma pessoa ou grupo por uma característica. Um estereótipo é uma ideia pronta que apaga diferenças e experiências.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "praca-das-memorias-17",
+      "chapter": "Reconhecer a exclusão",
+      "title": "Reconhecer a exclusão · 1",
+      "situation": "A praça só tem escadas na entrada da mostra. Leve uma ação.",
+      "teach": "Excluir é impedir alguém de participar. Uma regra ou atitude pode prejudicar pessoas de forma desigual. Precisamos olhar para a situação concreta.",
+      "example": "Se a entrada de uma mostra só tem escada, uma pessoa que usa cadeira de rodas pode ficar sem acesso.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Criar acesso e circulação adequados",
+      "objects": [
+        "Dizer que todos podem entrar e não mudar nada",
+        "Excluir quem precisa de apoio",
+        "Criar acesso e circulação adequados"
+      ],
+      "feedback": "Criar acesso e circulação adequados. Excluir é impedir alguém de participar. Uma regra ou atitude pode prejudicar pessoas de forma desigual. Precisamos olhar para a situação concreta.",
+      "correction": "Excluir é impedir alguém de participar. Uma regra ou atitude pode prejudicar pessoas de forma desigual. Precisamos olhar para a situação concreta.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma mostra na escola.",
+        "case": "A praça só tem escadas na entrada da mostra. Leve uma ação.",
+        "simple": "Excluir é impedir alguém de participar. Uma regra ou atitude pode prejudicar pessoas de forma desigual. Precisamos olhar para a situação concreta.",
+        "example": "Se a entrada de uma mostra só tem escada, uma pessoa que usa cadeira de rodas pode ficar sem acesso.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma mostra na escola.",
+          "Excluir é impedir alguém de participar. Uma regra ou atitude pode prejudicar pessoas de forma desigual. Precisamos olhar para a situação concreta.",
+          "Veja outro exemplo. Se a entrada de uma mostra só tem escada, uma pessoa que usa cadeira de rodas pode ficar sem acesso.",
+          "Agora é sua vez. A praça só tem escadas na entrada da mostra. Leve uma ação.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Criar acesso e circulação adequados. Excluir é impedir alguém de participar. Uma regra ou atitude pode prejudicar pessoas de forma desigual. Precisamos olhar para a situação concreta.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "praca-das-memorias-18",
+      "chapter": "Reconhecer a exclusão",
+      "title": "Reconhecer a exclusão · 2",
+      "situation": "Uma inscrição exige um aparelho que nem todos têm. Escolha uma alternativa.",
+      "teach": "Excluir é impedir alguém de participar. Uma regra ou atitude pode prejudicar pessoas de forma desigual. Precisamos olhar para a situação concreta.",
+      "example": "Se a entrada de uma mostra só tem escada, uma pessoa que usa cadeira de rodas pode ficar sem acesso.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Oferecer outra forma de inscrição",
+      "objects": [
+        "Cancelar só a participação deles",
+        "Oferecer outra forma de inscrição",
+        "Culpar quem não tem aparelho"
+      ],
+      "feedback": "Oferecer outra forma de inscrição. Excluir é impedir alguém de participar. Uma regra ou atitude pode prejudicar pessoas de forma desigual. Precisamos olhar para a situação concreta.",
+      "correction": "Excluir é impedir alguém de participar. Uma regra ou atitude pode prejudicar pessoas de forma desigual. Precisamos olhar para a situação concreta.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma mostra na escola.",
+        "case": "Uma inscrição exige um aparelho que nem todos têm. Escolha uma alternativa.",
+        "simple": "Excluir é impedir alguém de participar. Uma regra ou atitude pode prejudicar pessoas de forma desigual. Precisamos olhar para a situação concreta.",
+        "example": "Se a entrada de uma mostra só tem escada, uma pessoa que usa cadeira de rodas pode ficar sem acesso.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma mostra na escola.",
+          "Excluir é impedir alguém de participar. Uma regra ou atitude pode prejudicar pessoas de forma desigual. Precisamos olhar para a situação concreta.",
+          "Veja outro exemplo. Se a entrada de uma mostra só tem escada, uma pessoa que usa cadeira de rodas pode ficar sem acesso.",
+          "Agora é sua vez. Uma inscrição exige um aparelho que nem todos têm. Escolha uma alternativa.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Oferecer outra forma de inscrição. Excluir é impedir alguém de participar. Uma regra ou atitude pode prejudicar pessoas de forma desigual. Precisamos olhar para a situação concreta.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "praca-das-memorias-19",
+      "chapter": "Reconhecer a exclusão",
+      "title": "Reconhecer a exclusão · 3",
+      "situation": "Um grupo foi impedido de falar por sua origem. Escolha o problema.",
+      "teach": "Excluir é impedir alguém de participar. Uma regra ou atitude pode prejudicar pessoas de forma desigual. Precisamos olhar para a situação concreta.",
+      "example": "Se a entrada de uma mostra só tem escada, uma pessoa que usa cadeira de rodas pode ficar sem acesso.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Discriminação e exclusão",
+      "objects": [
+        "Discriminação e exclusão",
+        "Uma diferença sem consequência",
+        "Um direito de silenciar qualquer grupo"
+      ],
+      "feedback": "Discriminação e exclusão. Excluir é impedir alguém de participar. Uma regra ou atitude pode prejudicar pessoas de forma desigual. Precisamos olhar para a situação concreta.",
+      "correction": "Excluir é impedir alguém de participar. Uma regra ou atitude pode prejudicar pessoas de forma desigual. Precisamos olhar para a situação concreta.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma mostra na escola.",
+        "case": "Um grupo foi impedido de falar por sua origem. Escolha o problema.",
+        "simple": "Excluir é impedir alguém de participar. Uma regra ou atitude pode prejudicar pessoas de forma desigual. Precisamos olhar para a situação concreta.",
+        "example": "Se a entrada de uma mostra só tem escada, uma pessoa que usa cadeira de rodas pode ficar sem acesso.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma mostra na escola.",
+          "Excluir é impedir alguém de participar. Uma regra ou atitude pode prejudicar pessoas de forma desigual. Precisamos olhar para a situação concreta.",
+          "Veja outro exemplo. Se a entrada de uma mostra só tem escada, uma pessoa que usa cadeira de rodas pode ficar sem acesso.",
+          "Agora é sua vez. Um grupo foi impedido de falar por sua origem. Escolha o problema.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Discriminação e exclusão. Excluir é impedir alguém de participar. Uma regra ou atitude pode prejudicar pessoas de forma desigual. Precisamos olhar para a situação concreta.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "praca-das-memorias-20",
+      "chapter": "Reconhecer a exclusão",
+      "title": "Reconhecer a exclusão · 4",
+      "situation": "Um cartaz usa letra que várias pessoas não conseguem ler. Como ampliar o acesso?",
+      "teach": "Excluir é impedir alguém de participar. Uma regra ou atitude pode prejudicar pessoas de forma desigual. Precisamos olhar para a situação concreta.",
+      "example": "Se a entrada de uma mostra só tem escada, uma pessoa que usa cadeira de rodas pode ficar sem acesso.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Texto legível e alternativa de áudio ou mediação",
+      "objects": [
+        "Diminuir mais a letra",
+        "Esconder a informação",
+        "Texto legível e alternativa de áudio ou mediação"
+      ],
+      "feedback": "Texto legível e alternativa de áudio ou mediação. Excluir é impedir alguém de participar. Uma regra ou atitude pode prejudicar pessoas de forma desigual. Precisamos olhar para a situação concreta.",
+      "correction": "Excluir é impedir alguém de participar. Uma regra ou atitude pode prejudicar pessoas de forma desigual. Precisamos olhar para a situação concreta.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma mostra na escola.",
+        "case": "Um cartaz usa letra que várias pessoas não conseguem ler. Como ampliar o acesso?",
+        "simple": "Excluir é impedir alguém de participar. Uma regra ou atitude pode prejudicar pessoas de forma desigual. Precisamos olhar para a situação concreta.",
+        "example": "Se a entrada de uma mostra só tem escada, uma pessoa que usa cadeira de rodas pode ficar sem acesso.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma mostra na escola.",
+          "Excluir é impedir alguém de participar. Uma regra ou atitude pode prejudicar pessoas de forma desigual. Precisamos olhar para a situação concreta.",
+          "Veja outro exemplo. Se a entrada de uma mostra só tem escada, uma pessoa que usa cadeira de rodas pode ficar sem acesso.",
+          "Agora é sua vez. Um cartaz usa letra que várias pessoas não conseguem ler. Como ampliar o acesso?",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Texto legível e alternativa de áudio ou mediação. Excluir é impedir alguém de participar. Uma regra ou atitude pode prejudicar pessoas de forma desigual. Precisamos olhar para a situação concreta.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "praca-das-memorias-21",
+      "chapter": "Planejar uma ação que ajuda",
+      "title": "Planejar uma ação que ajuda · 1",
+      "situation": "Queremos incluir relatos de quem não foi ouvido. Qual ação ajuda?",
+      "teach": "Respeitar não é só dizer uma frase bonita. Uma proposta precisa dizer qual barreira vai mudar, quem pode agir e como conferir o resultado.",
+      "example": "Para melhorar a leitura de uma placa, refazemos o texto com letra legível e pedimos a outras pessoas que confiram.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Convidar essas pessoas e combinar a participação",
+      "objects": [
+        "Inventar um relato em seu nome",
+        "Convidar essas pessoas e combinar a participação",
+        "Falar por elas sem ouvir"
+      ],
+      "feedback": "Convidar essas pessoas e combinar a participação. Respeitar não é só dizer uma frase bonita. Uma proposta precisa dizer qual barreira vai mudar, quem pode agir e como conferir o resultado.",
+      "correction": "Respeitar não é só dizer uma frase bonita. Uma proposta precisa dizer qual barreira vai mudar, quem pode agir e como conferir o resultado.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma mostra na escola.",
+        "case": "Queremos incluir relatos de quem não foi ouvido. Qual ação ajuda?",
+        "simple": "Respeitar não é só dizer uma frase bonita. Uma proposta precisa dizer qual barreira vai mudar, quem pode agir e como conferir o resultado.",
+        "example": "Para melhorar a leitura de uma placa, refazemos o texto com letra legível e pedimos a outras pessoas que confiram.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma mostra na escola.",
+          "Respeitar não é só dizer uma frase bonita. Uma proposta precisa dizer qual barreira vai mudar, quem pode agir e como conferir o resultado.",
+          "Veja outro exemplo. Para melhorar a leitura de uma placa, refazemos o texto com letra legível e pedimos a outras pessoas que confiram.",
+          "Agora é sua vez. Queremos incluir relatos de quem não foi ouvido. Qual ação ajuda?",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Convidar essas pessoas e combinar a participação. Respeitar não é só dizer uma frase bonita. Uma proposta precisa dizer qual barreira vai mudar, quem pode agir e como conferir o resultado.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "praca-das-memorias-22",
+      "chapter": "Planejar uma ação que ajuda",
+      "title": "Planejar uma ação que ajuda · 2",
+      "situation": "Uma proposta diz apenas respeitar todos. O que acrescentar?",
+      "teach": "Respeitar não é só dizer uma frase bonita. Uma proposta precisa dizer qual barreira vai mudar, quem pode agir e como conferir o resultado.",
+      "example": "Para melhorar a leitura de uma placa, refazemos o texto com letra legível e pedimos a outras pessoas que confiram.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Uma ação concreta contra a barreira encontrada",
+      "objects": [
+        "Uma ação concreta contra a barreira encontrada",
+        "Só uma cor mais forte",
+        "Uma promessa sem responsável"
+      ],
+      "feedback": "Uma ação concreta contra a barreira encontrada. Respeitar não é só dizer uma frase bonita. Uma proposta precisa dizer qual barreira vai mudar, quem pode agir e como conferir o resultado.",
+      "correction": "Respeitar não é só dizer uma frase bonita. Uma proposta precisa dizer qual barreira vai mudar, quem pode agir e como conferir o resultado.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma mostra na escola.",
+        "case": "Uma proposta diz apenas respeitar todos. O que acrescentar?",
+        "simple": "Respeitar não é só dizer uma frase bonita. Uma proposta precisa dizer qual barreira vai mudar, quem pode agir e como conferir o resultado.",
+        "example": "Para melhorar a leitura de uma placa, refazemos o texto com letra legível e pedimos a outras pessoas que confiram.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma mostra na escola.",
+          "Respeitar não é só dizer uma frase bonita. Uma proposta precisa dizer qual barreira vai mudar, quem pode agir e como conferir o resultado.",
+          "Veja outro exemplo. Para melhorar a leitura de uma placa, refazemos o texto com letra legível e pedimos a outras pessoas que confiram.",
+          "Agora é sua vez. Uma proposta diz apenas respeitar todos. O que acrescentar?",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Uma ação concreta contra a barreira encontrada. Respeitar não é só dizer uma frase bonita. Uma proposta precisa dizer qual barreira vai mudar, quem pode agir e como conferir o resultado.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "praca-das-memorias-23",
+      "chapter": "Planejar uma ação que ajuda",
+      "title": "Planejar uma ação que ajuda · 3",
+      "situation": "A mostra quer usar uma fotografia de família. Escolha um cuidado.",
+      "teach": "Respeitar não é só dizer uma frase bonita. Uma proposta precisa dizer qual barreira vai mudar, quem pode agir e como conferir o resultado.",
+      "example": "Para melhorar a leitura de uma placa, refazemos o texto com letra legível e pedimos a outras pessoas que confiram.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Combinar autorização e contexto de uso",
+      "objects": [
+        "Publicar qualquer foto encontrada",
+        "Apagar o nome do autor para facilitar",
+        "Combinar autorização e contexto de uso"
+      ],
+      "feedback": "Combinar autorização e contexto de uso. Respeitar não é só dizer uma frase bonita. Uma proposta precisa dizer qual barreira vai mudar, quem pode agir e como conferir o resultado.",
+      "correction": "Respeitar não é só dizer uma frase bonita. Uma proposta precisa dizer qual barreira vai mudar, quem pode agir e como conferir o resultado.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma mostra na escola.",
+        "case": "A mostra quer usar uma fotografia de família. Escolha um cuidado.",
+        "simple": "Respeitar não é só dizer uma frase bonita. Uma proposta precisa dizer qual barreira vai mudar, quem pode agir e como conferir o resultado.",
+        "example": "Para melhorar a leitura de uma placa, refazemos o texto com letra legível e pedimos a outras pessoas que confiram.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma mostra na escola.",
+          "Respeitar não é só dizer uma frase bonita. Uma proposta precisa dizer qual barreira vai mudar, quem pode agir e como conferir o resultado.",
+          "Veja outro exemplo. Para melhorar a leitura de uma placa, refazemos o texto com letra legível e pedimos a outras pessoas que confiram.",
+          "Agora é sua vez. A mostra quer usar uma fotografia de família. Escolha um cuidado.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Combinar autorização e contexto de uso. Respeitar não é só dizer uma frase bonita. Uma proposta precisa dizer qual barreira vai mudar, quem pode agir e como conferir o resultado.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "praca-das-memorias-24",
+      "chapter": "Planejar uma ação que ajuda",
+      "title": "Planejar uma ação que ajuda · 4",
+      "situation": "Depois de mudar a entrada, como conferir o acesso?",
+      "teach": "Respeitar não é só dizer uma frase bonita. Uma proposta precisa dizer qual barreira vai mudar, quem pode agir e como conferir o resultado.",
+      "example": "Para melhorar a leitura de uma placa, refazemos o texto com letra legível e pedimos a outras pessoas que confiram.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Ouvir e observar com quem utiliza",
+      "objects": [
+        "Contar só curtidas",
+        "Ouvir e observar com quem utiliza",
+        "Presumir que ficou perfeito"
+      ],
+      "feedback": "Ouvir e observar com quem utiliza. Respeitar não é só dizer uma frase bonita. Uma proposta precisa dizer qual barreira vai mudar, quem pode agir e como conferir o resultado.",
+      "correction": "Respeitar não é só dizer uma frase bonita. Uma proposta precisa dizer qual barreira vai mudar, quem pode agir e como conferir o resultado.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma mostra na escola.",
+        "case": "Depois de mudar a entrada, como conferir o acesso?",
+        "simple": "Respeitar não é só dizer uma frase bonita. Uma proposta precisa dizer qual barreira vai mudar, quem pode agir e como conferir o resultado.",
+        "example": "Para melhorar a leitura de uma placa, refazemos o texto com letra legível e pedimos a outras pessoas que confiram.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma mostra na escola.",
+          "Respeitar não é só dizer uma frase bonita. Uma proposta precisa dizer qual barreira vai mudar, quem pode agir e como conferir o resultado.",
+          "Veja outro exemplo. Para melhorar a leitura de uma placa, refazemos o texto com letra legível e pedimos a outras pessoas que confiram.",
+          "Agora é sua vez. Depois de mudar a entrada, como conferir o acesso?",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Ouvir e observar com quem utiliza. Respeitar não é só dizer uma frase bonita. Uma proposta precisa dizer qual barreira vai mudar, quem pode agir e como conferir o resultado.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "praca-das-memorias-25",
+      "chapter": "Direitos e diferenças",
+      "title": "Direitos e diferenças · 1",
+      "situation": "Uma personagem tem outra religião. Escolha uma atitude.",
+      "teach": "A Declaração Universal dos Direitos Humanos, proclamada em 1948, afirma igualdade em dignidade e direitos. Respeitar diferenças não autoriza retirar direitos de alguém.",
+      "example": "Duas pessoas podem gostar de coisas diferentes e continuar tendo o mesmo direito de serem respeitadas.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Respeitar sua liberdade e seus direitos",
+      "objects": [
+        "Respeitar sua liberdade e seus direitos",
+        "Exigir que abandone a crença",
+        "Impedir sua participação por isso"
+      ],
+      "feedback": "Respeitar sua liberdade e seus direitos. A Declaração Universal dos Direitos Humanos, proclamada em 1948, afirma igualdade em dignidade e direitos. Respeitar diferenças não autoriza retirar direitos de alguém.",
+      "correction": "A Declaração Universal dos Direitos Humanos, proclamada em 1948, afirma igualdade em dignidade e direitos. Respeitar diferenças não autoriza retirar direitos de alguém.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma mostra na escola.",
+        "case": "Uma personagem tem outra religião. Escolha uma atitude.",
+        "simple": "A Declaração Universal dos Direitos Humanos, proclamada em 1948, afirma igualdade em dignidade e direitos. Respeitar diferenças não autoriza retirar direitos de alguém.",
+        "example": "Duas pessoas podem gostar de coisas diferentes e continuar tendo o mesmo direito de serem respeitadas.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma mostra na escola.",
+          "A Declaração Universal dos Direitos Humanos, proclamada em 1948, afirma igualdade em dignidade e direitos. Respeitar diferenças não autoriza retirar direitos de alguém.",
+          "Veja outro exemplo. Duas pessoas podem gostar de coisas diferentes e continuar tendo o mesmo direito de serem respeitadas.",
+          "Agora é sua vez. Uma personagem tem outra religião. Escolha uma atitude.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Respeitar sua liberdade e seus direitos. A Declaração Universal dos Direitos Humanos, proclamada em 1948, afirma igualdade em dignidade e direitos. Respeitar diferenças não autoriza retirar direitos de alguém.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "praca-das-memorias-26",
+      "chapter": "Direitos e diferenças",
+      "title": "Direitos e diferenças · 2",
+      "situation": "Um colega diz que só seu grupo merece respeito. Leve uma resposta.",
+      "teach": "A Declaração Universal dos Direitos Humanos, proclamada em 1948, afirma igualdade em dignidade e direitos. Respeitar diferenças não autoriza retirar direitos de alguém.",
+      "example": "Duas pessoas podem gostar de coisas diferentes e continuar tendo o mesmo direito de serem respeitadas.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "A dignidade não depende do grupo",
+      "objects": [
+        "Só a maioria tem direitos",
+        "Direitos são um prêmio por popularidade",
+        "A dignidade não depende do grupo"
+      ],
+      "feedback": "A dignidade não depende do grupo. A Declaração Universal dos Direitos Humanos, proclamada em 1948, afirma igualdade em dignidade e direitos. Respeitar diferenças não autoriza retirar direitos de alguém.",
+      "correction": "A Declaração Universal dos Direitos Humanos, proclamada em 1948, afirma igualdade em dignidade e direitos. Respeitar diferenças não autoriza retirar direitos de alguém.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma mostra na escola.",
+        "case": "Um colega diz que só seu grupo merece respeito. Leve uma resposta.",
+        "simple": "A Declaração Universal dos Direitos Humanos, proclamada em 1948, afirma igualdade em dignidade e direitos. Respeitar diferenças não autoriza retirar direitos de alguém.",
+        "example": "Duas pessoas podem gostar de coisas diferentes e continuar tendo o mesmo direito de serem respeitadas.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma mostra na escola.",
+          "A Declaração Universal dos Direitos Humanos, proclamada em 1948, afirma igualdade em dignidade e direitos. Respeitar diferenças não autoriza retirar direitos de alguém.",
+          "Veja outro exemplo. Duas pessoas podem gostar de coisas diferentes e continuar tendo o mesmo direito de serem respeitadas.",
+          "Agora é sua vez. Um colega diz que só seu grupo merece respeito. Leve uma resposta.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: A dignidade não depende do grupo. A Declaração Universal dos Direitos Humanos, proclamada em 1948, afirma igualdade em dignidade e direitos. Respeitar diferenças não autoriza retirar direitos de alguém.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "praca-das-memorias-27",
+      "chapter": "Direitos e diferenças",
+      "title": "Direitos e diferenças · 3",
+      "situation": "A mostra registra uma situação de preconceito. Qual ação combina com direitos humanos?",
+      "teach": "A Declaração Universal dos Direitos Humanos, proclamada em 1948, afirma igualdade em dignidade e direitos. Respeitar diferenças não autoriza retirar direitos de alguém.",
+      "example": "Duas pessoas podem gostar de coisas diferentes e continuar tendo o mesmo direito de serem respeitadas.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Interromper a ofensa e apoiar a pessoa atingida",
+      "objects": [
+        "Culpar quem sofreu",
+        "Interromper a ofensa e apoiar a pessoa atingida",
+        "Repetir a ofensa como brincadeira"
+      ],
+      "feedback": "Interromper a ofensa e apoiar a pessoa atingida. A Declaração Universal dos Direitos Humanos, proclamada em 1948, afirma igualdade em dignidade e direitos. Respeitar diferenças não autoriza retirar direitos de alguém.",
+      "correction": "A Declaração Universal dos Direitos Humanos, proclamada em 1948, afirma igualdade em dignidade e direitos. Respeitar diferenças não autoriza retirar direitos de alguém.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma mostra na escola.",
+        "case": "A mostra registra uma situação de preconceito. Qual ação combina com direitos humanos?",
+        "simple": "A Declaração Universal dos Direitos Humanos, proclamada em 1948, afirma igualdade em dignidade e direitos. Respeitar diferenças não autoriza retirar direitos de alguém.",
+        "example": "Duas pessoas podem gostar de coisas diferentes e continuar tendo o mesmo direito de serem respeitadas.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma mostra na escola.",
+          "A Declaração Universal dos Direitos Humanos, proclamada em 1948, afirma igualdade em dignidade e direitos. Respeitar diferenças não autoriza retirar direitos de alguém.",
+          "Veja outro exemplo. Duas pessoas podem gostar de coisas diferentes e continuar tendo o mesmo direito de serem respeitadas.",
+          "Agora é sua vez. A mostra registra uma situação de preconceito. Qual ação combina com direitos humanos?",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Interromper a ofensa e apoiar a pessoa atingida. A Declaração Universal dos Direitos Humanos, proclamada em 1948, afirma igualdade em dignidade e direitos. Respeitar diferenças não autoriza retirar direitos de alguém.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "praca-das-memorias-28",
+      "chapter": "Direitos e diferenças",
+      "title": "Direitos e diferenças · 4",
+      "situation": "Identifique o documento proclamado pela ONU em 1948.",
+      "teach": "A Declaração Universal dos Direitos Humanos, proclamada em 1948, afirma igualdade em dignidade e direitos. Respeitar diferenças não autoriza retirar direitos de alguém.",
+      "example": "Duas pessoas podem gostar de coisas diferentes e continuar tendo o mesmo direito de serem respeitadas.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Declaração Universal dos Direitos Humanos",
+      "objects": [
+        "Declaração Universal dos Direitos Humanos",
+        "Um regulamento da nossa escola",
+        "Um relato inventado da praça"
+      ],
+      "feedback": "Declaração Universal dos Direitos Humanos. A Declaração Universal dos Direitos Humanos, proclamada em 1948, afirma igualdade em dignidade e direitos. Respeitar diferenças não autoriza retirar direitos de alguém.",
+      "correction": "A Declaração Universal dos Direitos Humanos, proclamada em 1948, afirma igualdade em dignidade e direitos. Respeitar diferenças não autoriza retirar direitos de alguém.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma mostra na escola.",
+        "case": "Identifique o documento proclamado pela ONU em 1948.",
+        "simple": "A Declaração Universal dos Direitos Humanos, proclamada em 1948, afirma igualdade em dignidade e direitos. Respeitar diferenças não autoriza retirar direitos de alguém.",
+        "example": "Duas pessoas podem gostar de coisas diferentes e continuar tendo o mesmo direito de serem respeitadas.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma mostra na escola.",
+          "A Declaração Universal dos Direitos Humanos, proclamada em 1948, afirma igualdade em dignidade e direitos. Respeitar diferenças não autoriza retirar direitos de alguém.",
+          "Veja outro exemplo. Duas pessoas podem gostar de coisas diferentes e continuar tendo o mesmo direito de serem respeitadas.",
+          "Agora é sua vez. Identifique o documento proclamado pela ONU em 1948.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Declaração Universal dos Direitos Humanos. A Declaração Universal dos Direitos Humanos, proclamada em 1948, afirma igualdade em dignidade e direitos. Respeitar diferenças não autoriza retirar direitos de alguém.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "praca-das-memorias-29",
+      "chapter": "Uma mostra que pode ser revista",
+      "title": "Uma mostra que pode ser revista · 1",
+      "situation": "O painel reúne relatos diferentes. Escolha uma síntese.",
+      "teach": "Nossa síntese precisa mostrar fontes, diferenças e limites. Ouvir uma nova experiência pode revelar o que ficou faltando na exposição.",
+      "example": "Um mapa de memórias pode ganhar outra história quando uma moradora mostra uma fotografia que não conhecíamos.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "A comunidade tem experiências diversas",
+      "objects": [
+        "Um relato representa todas as pessoas",
+        "Não há história fora do painel",
+        "A comunidade tem experiências diversas"
+      ],
+      "feedback": "A comunidade tem experiências diversas. Nossa síntese precisa mostrar fontes, diferenças e limites. Ouvir uma nova experiência pode revelar o que ficou faltando na exposição.",
+      "correction": "Nossa síntese precisa mostrar fontes, diferenças e limites. Ouvir uma nova experiência pode revelar o que ficou faltando na exposição.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma mostra na escola.",
+        "case": "O painel reúne relatos diferentes. Escolha uma síntese.",
+        "simple": "Nossa síntese precisa mostrar fontes, diferenças e limites. Ouvir uma nova experiência pode revelar o que ficou faltando na exposição.",
+        "example": "Um mapa de memórias pode ganhar outra história quando uma moradora mostra uma fotografia que não conhecíamos.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma mostra na escola.",
+          "Nossa síntese precisa mostrar fontes, diferenças e limites. Ouvir uma nova experiência pode revelar o que ficou faltando na exposição.",
+          "Veja outro exemplo. Um mapa de memórias pode ganhar outra história quando uma moradora mostra uma fotografia que não conhecíamos.",
+          "Agora é sua vez. O painel reúne relatos diferentes. Escolha uma síntese.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: A comunidade tem experiências diversas. Nossa síntese precisa mostrar fontes, diferenças e limites. Ouvir uma nova experiência pode revelar o que ficou faltando na exposição.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "praca-das-memorias-30",
+      "chapter": "Uma mostra que pode ser revista",
+      "title": "Uma mostra que pode ser revista · 2",
+      "situation": "Chegou uma fonte nova que muda uma legenda. O que fazer?",
+      "teach": "Nossa síntese precisa mostrar fontes, diferenças e limites. Ouvir uma nova experiência pode revelar o que ficou faltando na exposição.",
+      "example": "Um mapa de memórias pode ganhar outra história quando uma moradora mostra uma fotografia que não conhecíamos.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Conferir a fonte e revisar a legenda",
+      "objects": [
+        "Mudar sem examinar a fonte",
+        "Conferir a fonte e revisar a legenda",
+        "Ignorar para não mudar"
+      ],
+      "feedback": "Conferir a fonte e revisar a legenda. Nossa síntese precisa mostrar fontes, diferenças e limites. Ouvir uma nova experiência pode revelar o que ficou faltando na exposição.",
+      "correction": "Nossa síntese precisa mostrar fontes, diferenças e limites. Ouvir uma nova experiência pode revelar o que ficou faltando na exposição.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma mostra na escola.",
+        "case": "Chegou uma fonte nova que muda uma legenda. O que fazer?",
+        "simple": "Nossa síntese precisa mostrar fontes, diferenças e limites. Ouvir uma nova experiência pode revelar o que ficou faltando na exposição.",
+        "example": "Um mapa de memórias pode ganhar outra história quando uma moradora mostra uma fotografia que não conhecíamos.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma mostra na escola.",
+          "Nossa síntese precisa mostrar fontes, diferenças e limites. Ouvir uma nova experiência pode revelar o que ficou faltando na exposição.",
+          "Veja outro exemplo. Um mapa de memórias pode ganhar outra história quando uma moradora mostra uma fotografia que não conhecíamos.",
+          "Agora é sua vez. Chegou uma fonte nova que muda uma legenda. O que fazer?",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Conferir a fonte e revisar a legenda. Nossa síntese precisa mostrar fontes, diferenças e limites. Ouvir uma nova experiência pode revelar o que ficou faltando na exposição.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "praca-das-memorias-31",
+      "chapter": "Uma mostra que pode ser revista",
+      "title": "Uma mostra que pode ser revista · 3",
+      "situation": "Algumas pessoas não participaram da pesquisa. Qual aviso é honesto?",
+      "teach": "Nossa síntese precisa mostrar fontes, diferenças e limites. Ouvir uma nova experiência pode revelar o que ficou faltando na exposição.",
+      "example": "Um mapa de memórias pode ganhar outra história quando uma moradora mostra uma fotografia que não conhecíamos.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Há vozes que não foram ouvidas",
+      "objects": [
+        "Há vozes que não foram ouvidas",
+        "O painel é completo e definitivo",
+        "Quem não falou não tem história"
+      ],
+      "feedback": "Há vozes que não foram ouvidas. Nossa síntese precisa mostrar fontes, diferenças e limites. Ouvir uma nova experiência pode revelar o que ficou faltando na exposição.",
+      "correction": "Nossa síntese precisa mostrar fontes, diferenças e limites. Ouvir uma nova experiência pode revelar o que ficou faltando na exposição.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma mostra na escola.",
+        "case": "Algumas pessoas não participaram da pesquisa. Qual aviso é honesto?",
+        "simple": "Nossa síntese precisa mostrar fontes, diferenças e limites. Ouvir uma nova experiência pode revelar o que ficou faltando na exposição.",
+        "example": "Um mapa de memórias pode ganhar outra história quando uma moradora mostra uma fotografia que não conhecíamos.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma mostra na escola.",
+          "Nossa síntese precisa mostrar fontes, diferenças e limites. Ouvir uma nova experiência pode revelar o que ficou faltando na exposição.",
+          "Veja outro exemplo. Um mapa de memórias pode ganhar outra história quando uma moradora mostra uma fotografia que não conhecíamos.",
+          "Agora é sua vez. Algumas pessoas não participaram da pesquisa. Qual aviso é honesto?",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Há vozes que não foram ouvidas. Nossa síntese precisa mostrar fontes, diferenças e limites. Ouvir uma nova experiência pode revelar o que ficou faltando na exposição.",
+        "revision": "didatica-2"
+      }
+    },
+    {
+      "id": "praca-das-memorias-32",
+      "chapter": "Uma mostra que pode ser revista",
+      "title": "Uma mostra que pode ser revista · 4",
+      "situation": "Para encerrar, escolha a ação que junta escuta e participação.",
+      "teach": "Nossa síntese precisa mostrar fontes, diferenças e limites. Ouvir uma nova experiência pode revelar o que ficou faltando na exposição.",
+      "example": "Um mapa de memórias pode ganhar outra história quando uma moradora mostra uma fotografia que não conhecíamos.",
+      "action": "Escolha a peça da missão e leve ao professor André.",
+      "correct": "Mostrar as fontes e abrir espaço para contribuições",
+      "objects": [
+        "Decidir tudo sem ouvir",
+        "Esconder as dúvidas",
+        "Mostrar as fontes e abrir espaço para contribuições"
+      ],
+      "feedback": "Mostrar as fontes e abrir espaço para contribuições. Nossa síntese precisa mostrar fontes, diferenças e limites. Ouvir uma nova experiência pode revelar o que ficou faltando na exposição.",
+      "correction": "Nossa síntese precisa mostrar fontes, diferenças e limites. Ouvir uma nova experiência pode revelar o que ficou faltando na exposição.",
+      "didatica": {
+        "context": "Vamos ajudar Lia a organizar uma mostra na escola.",
+        "case": "Para encerrar, escolha a ação que junta escuta e participação.",
+        "simple": "Nossa síntese precisa mostrar fontes, diferenças e limites. Ouvir uma nova experiência pode revelar o que ficou faltando na exposição.",
+        "example": "Um mapa de memórias pode ganhar outra história quando uma moradora mostra uma fotografia que não conhecíamos.",
+        "steps": [
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar Lia a organizar uma mostra na escola.",
+          "Nossa síntese precisa mostrar fontes, diferenças e limites. Ouvir uma nova experiência pode revelar o que ficou faltando na exposição.",
+          "Veja outro exemplo. Um mapa de memórias pode ganhar outra história quando uma moradora mostra uma fotografia que não conhecíamos.",
+          "Agora é sua vez. Para encerrar, escolha a ação que junta escuta e participação.",
+          "Olhe as três peças. Escolha a que ajuda a resolver esta missão.",
+          "Use as setas para andar e Pular para subir.",
+          "Se houver um bloco rachado, olhe para ele e use Lançar luz. Pode usar Abrir passagem com ajuda.",
+          "Pare perto da peça escolhida e use Interagir. Ela vai para a mochila.",
+          "Vá para a direita até o professor André. Perto dele, use Interagir para entregar."
+        ],
+        "feedback": "Vamos conferir: Mostrar as fontes e abrir espaço para contribuições. Nossa síntese precisa mostrar fontes, diferenças e limites. Ouvir uma nova experiência pode revelar o que ficou faltando na exposição.",
+        "revision": "didatica-2"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Na aventura, qual peça ajudou nesta missão? A mostra reúne histórias de famílias que chegaram em épocas diferentes. Leve o título que reconhece essa variedade.",
+      "options": [
+        "Muitas histórias da comunidade",
+        "Todos tiveram a mesma história"
+      ],
+      "answer": 0,
+      "feedback": "Lia está organizando uma mostra da comunidade. Uma pessoa pode participar de vários grupos, ter diferentes costumes e mudar ao longo da vida.",
+      "hint": "Lembre da conversa: Lia está organizando uma mostra da comunidade. Uma pessoa pode participar de vários grupos, ter diferentes costumes e mudar ao longo da vida."
+    },
+    {
+      "prompt": "Na aventura, qual peça ajudou nesta missão? Um cartaz diz que todo jovem pensa igual. Escolha a revisão.",
+      "options": [
+        "Ouvir experiências diferentes",
+        "Manter a generalização"
+      ],
+      "answer": 0,
+      "feedback": "Não podemos julgar toda uma pessoa ou grupo por uma característica. Um estereótipo é uma ideia pronta que apaga diferenças e experiências.",
+      "hint": "Lembre da conversa: Não podemos julgar toda uma pessoa ou grupo por uma característica. Um estereótipo é uma ideia pronta que apaga diferenças e experiências."
+    },
+    {
+      "prompt": "Na aventura, qual peça ajudou nesta missão? Para encerrar, escolha a ação que junta escuta e participação.",
+      "options": [
+        "Mostrar as fontes e abrir espaço para contribuições",
+        "Decidir tudo sem ouvir"
+      ],
+      "answer": 0,
+      "feedback": "Nossa síntese precisa mostrar fontes, diferenças e limites. Ouvir uma nova experiência pode revelar o que ficou faltando na exposição.",
+      "hint": "Lembre da conversa: Nossa síntese precisa mostrar fontes, diferenças e limites. Ouvir uma nova experiência pode revelar o que ficou faltando na exposição."
+    }
+  ],
+  "summary": "Na mostra, ligamos cada ação ao que ela ensina. Nossa síntese precisa mostrar fontes, diferenças e limites. Ouvir uma nova experiência pode revelar o que ficou faltando na exposição.",
+  "visual": {
+    "revision": "visual-2",
+    "background": "assets/cenario-v2.webp",
+    "characters": "assets/personagens-v2.webp",
+    "frames": [
+      [
+        0,
+        12,
+        591,
+        861
+      ],
+      [
+        591,
+        13,
+        592,
+        874
+      ],
+      [
+        1183,
+        0,
+        577,
+        887
+      ]
+    ]
+  },
+  "presentation_revision": "visual-2-passagens-1",
+  "didatica": {
+    "summary": "Na mostra, ligamos cada ação ao que ela ensina. Nossa síntese precisa mostrar fontes, diferenças e limites. Ouvir uma nova experiência pode revelar o que ficou faltando na exposição."
+  },
+  "adventure": {
+    "enabled": true,
+    "version": "passagens-1"
+  },
+  "assessment": "primeira-entrega"
+}
