@@ -1,3 +1,5 @@
+> **Versão vigente: 3.10.2.** Antes de produzir, ler [Prompt vigente da aula jogável](PROMPT_AULA_JOGAVEL.md): visual aprovado em visual-2, linguagem extremamente simples, situação antes da medida e ajuda didática no diálogo. As seções 3.10.0 abaixo ficam como base histórica, complementadas pelo prompt vigente.
+
 # Aula jogável — protocolo pedagógico 3.10.0
 Data: 02/12/2026. Autor: Prof. André de Oliveira Rodrigues.
 Estado: diretriz aprovada para pedidos “aula jogável”; implementação em piloto. Complementa a base 3.9.0 sem recertificar ou migrar aulas anteriores.

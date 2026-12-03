@@ -52,7 +52,42 @@
       ],
       "feedback": "Um gnômon é uma haste que projeta sombra. Para comparar medidas, mantenha a haste vertical, a base estável e o mesmo local.",
       "correction": "Um gnômon é uma haste que projeta sombra. Para comparar medidas, mantenha a haste vertical, a base estável e o mesmo local.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+        "case": "A turma precisa de um objeto que bloqueie parte da luz.",
+        "simple": "Vamos prender uma vareta em uma base. A vareta fica em pé. Quando a luz bate nela, aparece uma sombra. Esse instrumento se chama gnômon.",
+        "example": "Por exemplo: prendo um lápis em pé em uma massinha. Ilumino com uma lanterna. O lápis faz uma sombra. Deixo a massinha parada para comparar.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Gnômon é uma vareta em pé que faz sombra.",
+          "Haste é a vareta do nosso instrumento."
+        ],
+        "lines": [
+          "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+          "Vamos prender uma vareta em uma base. A vareta fica em pé. Quando a luz bate nela, aparece uma sombra. Esse instrumento se chama gnômon.",
+          "Veja outro exemplo. Por exemplo: prendo um lápis em pé em uma massinha. Ilumino com uma lanterna. O lápis faz uma sombra. Deixo a massinha parada para comparar.",
+          "Agora é sua vez. A turma precisa de um objeto que bloqueie parte da luz.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Vamos prender uma vareta em uma base. A vareta fica em pé. Quando a luz bate nela, aparece uma sombra. Esse instrumento se chama gnômon.",
+        "example_visual": {
+          "kind": "solar",
+          "block": 0,
+          "description": "Por exemplo: prendo um lápis em pé em uma massinha. Ilumino com uma lanterna. O lápis faz uma sombra. Deixo a massinha parada para comparar.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "observatorio-das-sombras-02",
@@ -70,7 +105,42 @@
       ],
       "feedback": "Um gnômon é uma haste que projeta sombra. Para comparar medidas, mantenha a haste vertical, a base estável e o mesmo local.",
       "correction": "Um gnômon é uma haste que projeta sombra. Para comparar medidas, mantenha a haste vertical, a base estável e o mesmo local.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+        "case": "O vento pode mover o instrumento e atrapalhar a comparação.",
+        "simple": "Vamos prender uma vareta em uma base. A vareta fica em pé. Quando a luz bate nela, aparece uma sombra. Esse instrumento se chama gnômon.",
+        "example": "Por exemplo: prendo um lápis em pé em uma massinha. Ilumino com uma lanterna. O lápis faz uma sombra. Deixo a massinha parada para comparar.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Gnômon é uma vareta em pé que faz sombra.",
+          "Haste é a vareta do nosso instrumento."
+        ],
+        "lines": [
+          "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+          "Vamos prender uma vareta em uma base. A vareta fica em pé. Quando a luz bate nela, aparece uma sombra. Esse instrumento se chama gnômon.",
+          "Veja outro exemplo. Por exemplo: prendo um lápis em pé em uma massinha. Ilumino com uma lanterna. O lápis faz uma sombra. Deixo a massinha parada para comparar.",
+          "Agora é sua vez. O vento pode mover o instrumento e atrapalhar a comparação.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Vamos prender uma vareta em uma base. A vareta fica em pé. Quando a luz bate nela, aparece uma sombra. Esse instrumento se chama gnômon.",
+        "example_visual": {
+          "kind": "solar",
+          "block": 0,
+          "description": "Por exemplo: prendo um lápis em pé em uma massinha. Ilumino com uma lanterna. O lápis faz uma sombra. Deixo a massinha parada para comparar.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "observatorio-das-sombras-03",
@@ -88,7 +158,42 @@
       ],
       "feedback": "Um gnômon é uma haste que projeta sombra. Para comparar medidas, mantenha a haste vertical, a base estável e o mesmo local.",
       "correction": "Um gnômon é uma haste que projeta sombra. Para comparar medidas, mantenha a haste vertical, a base estável e o mesmo local.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+        "case": "A haste inclinada mudou entre duas observações.",
+        "simple": "Vamos prender uma vareta em uma base. A vareta fica em pé. Quando a luz bate nela, aparece uma sombra. Esse instrumento se chama gnômon.",
+        "example": "Por exemplo: prendo um lápis em pé em uma massinha. Ilumino com uma lanterna. O lápis faz uma sombra. Deixo a massinha parada para comparar.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Gnômon é uma vareta em pé que faz sombra.",
+          "Haste é a vareta do nosso instrumento."
+        ],
+        "lines": [
+          "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+          "Vamos prender uma vareta em uma base. A vareta fica em pé. Quando a luz bate nela, aparece uma sombra. Esse instrumento se chama gnômon.",
+          "Veja outro exemplo. Por exemplo: prendo um lápis em pé em uma massinha. Ilumino com uma lanterna. O lápis faz uma sombra. Deixo a massinha parada para comparar.",
+          "Agora é sua vez. A haste inclinada mudou entre duas observações.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Vamos prender uma vareta em uma base. A vareta fica em pé. Quando a luz bate nela, aparece uma sombra. Esse instrumento se chama gnômon.",
+        "example_visual": {
+          "kind": "solar",
+          "block": 0,
+          "description": "Por exemplo: prendo um lápis em pé em uma massinha. Ilumino com uma lanterna. O lápis faz uma sombra. Deixo a massinha parada para comparar.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "observatorio-das-sombras-04",
@@ -106,7 +211,42 @@
       ],
       "feedback": "Um gnômon é uma haste que projeta sombra. Para comparar medidas, mantenha a haste vertical, a base estável e o mesmo local.",
       "correction": "Um gnômon é uma haste que projeta sombra. Para comparar medidas, mantenha a haste vertical, a base estável e o mesmo local.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+        "case": "O grupo quer comparar observações ao longo do dia.",
+        "simple": "Vamos prender uma vareta em uma base. A vareta fica em pé. Quando a luz bate nela, aparece uma sombra. Esse instrumento se chama gnômon.",
+        "example": "Por exemplo: prendo um lápis em pé em uma massinha. Ilumino com uma lanterna. O lápis faz uma sombra. Deixo a massinha parada para comparar.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Gnômon é uma vareta em pé que faz sombra.",
+          "Haste é a vareta do nosso instrumento."
+        ],
+        "lines": [
+          "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+          "Vamos prender uma vareta em uma base. A vareta fica em pé. Quando a luz bate nela, aparece uma sombra. Esse instrumento se chama gnômon.",
+          "Veja outro exemplo. Por exemplo: prendo um lápis em pé em uma massinha. Ilumino com uma lanterna. O lápis faz uma sombra. Deixo a massinha parada para comparar.",
+          "Agora é sua vez. O grupo quer comparar observações ao longo do dia.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Vamos prender uma vareta em uma base. A vareta fica em pé. Quando a luz bate nela, aparece uma sombra. Esse instrumento se chama gnômon.",
+        "example_visual": {
+          "kind": "solar",
+          "block": 0,
+          "description": "Por exemplo: prendo um lápis em pé em uma massinha. Ilumino com uma lanterna. O lápis faz uma sombra. Deixo a massinha parada para comparar.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "observatorio-das-sombras-05",
@@ -124,7 +264,42 @@
       ],
       "feedback": "A luz que encontra um objeto opaco é bloqueada em parte. A sombra aparece no lado oposto à fonte de luz.",
       "correction": "A luz que encontra um objeto opaco é bloqueada em parte. A sombra aparece no lado oposto à fonte de luz.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+        "case": "No desenho do observatório, a fonte de luz está à direita da haste.",
+        "simple": "A luz não atravessa a vareta. Por isso aparece uma sombra atrás dela, do outro lado da luz.",
+        "example": "Por exemplo: coloco uma lanterna à esquerda de um lápis. A sombra aparece à direita. Se mudo a lanterna de lado, a sombra também muda.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Haste é a vareta do nosso instrumento.",
+          "Um objeto opaco não deixa a luz passar por ele."
+        ],
+        "lines": [
+          "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+          "A luz não atravessa a vareta. Por isso aparece uma sombra atrás dela, do outro lado da luz.",
+          "Veja outro exemplo. Por exemplo: coloco uma lanterna à esquerda de um lápis. A sombra aparece à direita. Se mudo a lanterna de lado, a sombra também muda.",
+          "Agora é sua vez. No desenho do observatório, a fonte de luz está à direita da haste.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. A luz não atravessa a vareta. Por isso aparece uma sombra atrás dela, do outro lado da luz.",
+        "example_visual": {
+          "kind": "solar",
+          "block": 1,
+          "description": "Por exemplo: coloco uma lanterna à esquerda de um lápis. A sombra aparece à direita. Se mudo a lanterna de lado, a sombra também muda.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "observatorio-das-sombras-06",
@@ -142,7 +317,41 @@
       ],
       "feedback": "A luz que encontra um objeto opaco é bloqueada em parte. A sombra aparece no lado oposto à fonte de luz.",
       "correction": "A luz que encontra um objeto opaco é bloqueada em parte. A sombra aparece no lado oposto à fonte de luz.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+        "case": "Na maquete, a lanterna foi colocada à esquerda.",
+        "simple": "A luz não atravessa a vareta. Por isso aparece uma sombra atrás dela, do outro lado da luz.",
+        "example": "Por exemplo: coloco uma lanterna à esquerda de um lápis. A sombra aparece à direita. Se mudo a lanterna de lado, a sombra também muda.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Um objeto opaco não deixa a luz passar por ele."
+        ],
+        "lines": [
+          "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+          "A luz não atravessa a vareta. Por isso aparece uma sombra atrás dela, do outro lado da luz.",
+          "Veja outro exemplo. Por exemplo: coloco uma lanterna à esquerda de um lápis. A sombra aparece à direita. Se mudo a lanterna de lado, a sombra também muda.",
+          "Agora é sua vez. Na maquete, a lanterna foi colocada à esquerda.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. A luz não atravessa a vareta. Por isso aparece uma sombra atrás dela, do outro lado da luz.",
+        "example_visual": {
+          "kind": "solar",
+          "block": 1,
+          "description": "Por exemplo: coloco uma lanterna à esquerda de um lápis. A sombra aparece à direita. Se mudo a lanterna de lado, a sombra também muda.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "observatorio-das-sombras-07",
@@ -160,7 +369,41 @@
       ],
       "feedback": "A luz que encontra um objeto opaco é bloqueada em parte. A sombra aparece no lado oposto à fonte de luz.",
       "correction": "A luz que encontra um objeto opaco é bloqueada em parte. A sombra aparece no lado oposto à fonte de luz.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+        "case": "Para formar a sombra, a equipe monta o conjunto.",
+        "simple": "A luz não atravessa a vareta. Por isso aparece uma sombra atrás dela, do outro lado da luz.",
+        "example": "Por exemplo: coloco uma lanterna à esquerda de um lápis. A sombra aparece à direita. Se mudo a lanterna de lado, a sombra também muda.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Um objeto opaco não deixa a luz passar por ele."
+        ],
+        "lines": [
+          "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+          "A luz não atravessa a vareta. Por isso aparece uma sombra atrás dela, do outro lado da luz.",
+          "Veja outro exemplo. Por exemplo: coloco uma lanterna à esquerda de um lápis. A sombra aparece à direita. Se mudo a lanterna de lado, a sombra também muda.",
+          "Agora é sua vez. Para formar a sombra, a equipe monta o conjunto.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. A luz não atravessa a vareta. Por isso aparece uma sombra atrás dela, do outro lado da luz.",
+        "example_visual": {
+          "kind": "solar",
+          "block": 1,
+          "description": "Por exemplo: coloco uma lanterna à esquerda de um lápis. A sombra aparece à direita. Se mudo a lanterna de lado, a sombra também muda.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "observatorio-das-sombras-08",
@@ -178,7 +421,41 @@
       ],
       "feedback": "A luz que encontra um objeto opaco é bloqueada em parte. A sombra aparece no lado oposto à fonte de luz.",
       "correction": "A luz que encontra um objeto opaco é bloqueada em parte. A sombra aparece no lado oposto à fonte de luz.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+        "case": "Um colega marcou a sombra voltada para a fonte.",
+        "simple": "A luz não atravessa a vareta. Por isso aparece uma sombra atrás dela, do outro lado da luz.",
+        "example": "Por exemplo: coloco uma lanterna à esquerda de um lápis. A sombra aparece à direita. Se mudo a lanterna de lado, a sombra também muda.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Um objeto opaco não deixa a luz passar por ele."
+        ],
+        "lines": [
+          "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+          "A luz não atravessa a vareta. Por isso aparece uma sombra atrás dela, do outro lado da luz.",
+          "Veja outro exemplo. Por exemplo: coloco uma lanterna à esquerda de um lápis. A sombra aparece à direita. Se mudo a lanterna de lado, a sombra também muda.",
+          "Agora é sua vez. Um colega marcou a sombra voltada para a fonte.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. A luz não atravessa a vareta. Por isso aparece uma sombra atrás dela, do outro lado da luz.",
+        "example_visual": {
+          "kind": "solar",
+          "block": 1,
+          "description": "Por exemplo: coloco uma lanterna à esquerda de um lápis. A sombra aparece à direita. Se mudo a lanterna de lado, a sombra também muda.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "observatorio-das-sombras-09",
@@ -196,7 +473,41 @@
       ],
       "feedback": "Com a mesma haste, uma fonte mais baixa costuma produzir sombra mais longa; mais alta, sombra mais curta. A direção também depende da posição da fonte.",
       "correction": "Com a mesma haste, uma fonte mais baixa costuma produzir sombra mais longa; mais alta, sombra mais curta. A direção também depende da posição da fonte.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+        "case": "A lanterna está baixa em relação à haste.",
+        "simple": "Vamos usar a mesma vareta. Quando a luz fica mais baixa, a sombra fica mais comprida. Quando a luz fica mais alta, a sombra fica mais curta.",
+        "example": "Por exemplo: deixo o lápis parado e levanto a lanterna. A sombra fica mais curta. Só mudei a altura da luz.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Haste é a vareta do nosso instrumento."
+        ],
+        "lines": [
+          "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+          "Vamos usar a mesma vareta. Quando a luz fica mais baixa, a sombra fica mais comprida. Quando a luz fica mais alta, a sombra fica mais curta.",
+          "Veja outro exemplo. Por exemplo: deixo o lápis parado e levanto a lanterna. A sombra fica mais curta. Só mudei a altura da luz.",
+          "Agora é sua vez. A lanterna está baixa em relação à haste.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Vamos usar a mesma vareta. Quando a luz fica mais baixa, a sombra fica mais comprida. Quando a luz fica mais alta, a sombra fica mais curta.",
+        "example_visual": {
+          "kind": "solar",
+          "block": 2,
+          "description": "Por exemplo: deixo o lápis parado e levanto a lanterna. A sombra fica mais curta. Só mudei a altura da luz.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "observatorio-das-sombras-10",
@@ -214,7 +525,41 @@
       ],
       "feedback": "Com a mesma haste, uma fonte mais baixa costuma produzir sombra mais longa; mais alta, sombra mais curta. A direção também depende da posição da fonte.",
       "correction": "Com a mesma haste, uma fonte mais baixa costuma produzir sombra mais longa; mais alta, sombra mais curta. A direção também depende da posição da fonte.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+        "case": "A lanterna foi elevada na maquete.",
+        "simple": "Vamos usar a mesma vareta. Quando a luz fica mais baixa, a sombra fica mais comprida. Quando a luz fica mais alta, a sombra fica mais curta.",
+        "example": "Por exemplo: deixo o lápis parado e levanto a lanterna. A sombra fica mais curta. Só mudei a altura da luz.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Haste é a vareta do nosso instrumento."
+        ],
+        "lines": [
+          "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+          "Vamos usar a mesma vareta. Quando a luz fica mais baixa, a sombra fica mais comprida. Quando a luz fica mais alta, a sombra fica mais curta.",
+          "Veja outro exemplo. Por exemplo: deixo o lápis parado e levanto a lanterna. A sombra fica mais curta. Só mudei a altura da luz.",
+          "Agora é sua vez. A lanterna foi elevada na maquete.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Vamos usar a mesma vareta. Quando a luz fica mais baixa, a sombra fica mais comprida. Quando a luz fica mais alta, a sombra fica mais curta.",
+        "example_visual": {
+          "kind": "solar",
+          "block": 2,
+          "description": "Por exemplo: deixo o lápis parado e levanto a lanterna. A sombra fica mais curta. Só mudei a altura da luz.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "observatorio-das-sombras-11",
@@ -232,7 +577,41 @@
       ],
       "feedback": "Com a mesma haste, uma fonte mais baixa costuma produzir sombra mais longa; mais alta, sombra mais curta. A direção também depende da posição da fonte.",
       "correction": "Com a mesma haste, uma fonte mais baixa costuma produzir sombra mais longa; mais alta, sombra mais curta. A direção também depende da posição da fonte.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+        "case": "Duas fotos mostram a mesma haste e alturas diferentes da luz.",
+        "simple": "Vamos usar a mesma vareta. Quando a luz fica mais baixa, a sombra fica mais comprida. Quando a luz fica mais alta, a sombra fica mais curta.",
+        "example": "Por exemplo: deixo o lápis parado e levanto a lanterna. A sombra fica mais curta. Só mudei a altura da luz.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Haste é a vareta do nosso instrumento."
+        ],
+        "lines": [
+          "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+          "Vamos usar a mesma vareta. Quando a luz fica mais baixa, a sombra fica mais comprida. Quando a luz fica mais alta, a sombra fica mais curta.",
+          "Veja outro exemplo. Por exemplo: deixo o lápis parado e levanto a lanterna. A sombra fica mais curta. Só mudei a altura da luz.",
+          "Agora é sua vez. Duas fotos mostram a mesma haste e alturas diferentes da luz.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Vamos usar a mesma vareta. Quando a luz fica mais baixa, a sombra fica mais comprida. Quando a luz fica mais alta, a sombra fica mais curta.",
+        "example_visual": {
+          "kind": "solar",
+          "block": 2,
+          "description": "Por exemplo: deixo o lápis parado e levanto a lanterna. A sombra fica mais curta. Só mudei a altura da luz.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "observatorio-das-sombras-12",
@@ -250,7 +629,41 @@
       ],
       "feedback": "Com a mesma haste, uma fonte mais baixa costuma produzir sombra mais longa; mais alta, sombra mais curta. A direção também depende da posição da fonte.",
       "correction": "Com a mesma haste, uma fonte mais baixa costuma produzir sombra mais longa; mais alta, sombra mais curta. A direção também depende da posição da fonte.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+        "case": "A sombra encurtou, mas ninguém anotou a posição da luz.",
+        "simple": "Vamos usar a mesma vareta. Quando a luz fica mais baixa, a sombra fica mais comprida. Quando a luz fica mais alta, a sombra fica mais curta.",
+        "example": "Por exemplo: deixo o lápis parado e levanto a lanterna. A sombra fica mais curta. Só mudei a altura da luz.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Haste é a vareta do nosso instrumento."
+        ],
+        "lines": [
+          "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+          "Vamos usar a mesma vareta. Quando a luz fica mais baixa, a sombra fica mais comprida. Quando a luz fica mais alta, a sombra fica mais curta.",
+          "Veja outro exemplo. Por exemplo: deixo o lápis parado e levanto a lanterna. A sombra fica mais curta. Só mudei a altura da luz.",
+          "Agora é sua vez. A sombra encurtou, mas ninguém anotou a posição da luz.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Vamos usar a mesma vareta. Quando a luz fica mais baixa, a sombra fica mais comprida. Quando a luz fica mais alta, a sombra fica mais curta.",
+        "example_visual": {
+          "kind": "solar",
+          "block": 2,
+          "description": "Por exemplo: deixo o lápis parado e levanto a lanterna. A sombra fica mais curta. Só mudei a altura da luz.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "observatorio-das-sombras-13",
@@ -268,7 +681,39 @@
       ],
       "feedback": "Uma medida ganha sentido com horário, unidade e condições de observação. Use o mesmo instrumento e compare dados registrados.",
       "correction": "Uma medida ganha sentido com horário, unidade e condições de observação. Use o mesmo instrumento e compare dados registrados.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+        "case": "O grupo quer medir o comprimento da sombra.",
+        "simple": "Vamos medir a sombra com uma régua. Anote o tamanho e a hora. Não mude a vareta de lugar enquanto compara as medidas.",
+        "example": "Por exemplo: anoto 9 horas, sombra de 24 centímetros. Em outra linha, anoto 11 horas, sombra de 16 centímetros. Assim posso comparar.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+          "Vamos medir a sombra com uma régua. Anote o tamanho e a hora. Não mude a vareta de lugar enquanto compara as medidas.",
+          "Veja outro exemplo. Por exemplo: anoto 9 horas, sombra de 24 centímetros. Em outra linha, anoto 11 horas, sombra de 16 centímetros. Assim posso comparar.",
+          "Agora é sua vez. O grupo quer medir o comprimento da sombra.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Vamos medir a sombra com uma régua. Anote o tamanho e a hora. Não mude a vareta de lugar enquanto compara as medidas.",
+        "example_visual": {
+          "kind": "solar",
+          "block": 3,
+          "description": "Por exemplo: anoto 9 horas, sombra de 24 centímetros. Em outra linha, anoto 11 horas, sombra de 16 centímetros. Assim posso comparar.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "observatorio-das-sombras-14",
@@ -286,7 +731,39 @@
       ],
       "feedback": "Uma medida ganha sentido com horário, unidade e condições de observação. Use o mesmo instrumento e compare dados registrados.",
       "correction": "Uma medida ganha sentido com horário, unidade e condições de observação. Use o mesmo instrumento e compare dados registrados.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+        "case": "Uma tabela tem comprimentos, mas não tem quando foram medidos.",
+        "simple": "Vamos medir a sombra com uma régua. Anote o tamanho e a hora. Não mude a vareta de lugar enquanto compara as medidas.",
+        "example": "Por exemplo: anoto 9 horas, sombra de 24 centímetros. Em outra linha, anoto 11 horas, sombra de 16 centímetros. Assim posso comparar.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+          "Vamos medir a sombra com uma régua. Anote o tamanho e a hora. Não mude a vareta de lugar enquanto compara as medidas.",
+          "Veja outro exemplo. Por exemplo: anoto 9 horas, sombra de 24 centímetros. Em outra linha, anoto 11 horas, sombra de 16 centímetros. Assim posso comparar.",
+          "Agora é sua vez. Uma tabela tem comprimentos, mas não tem quando foram medidos.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Vamos medir a sombra com uma régua. Anote o tamanho e a hora. Não mude a vareta de lugar enquanto compara as medidas.",
+        "example_visual": {
+          "kind": "solar",
+          "block": 3,
+          "description": "Por exemplo: anoto 9 horas, sombra de 24 centímetros. Em outra linha, anoto 11 horas, sombra de 16 centímetros. Assim posso comparar.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "observatorio-das-sombras-15",
@@ -304,7 +781,41 @@
       ],
       "feedback": "Uma medida ganha sentido com horário, unidade e condições de observação. Use o mesmo instrumento e compare dados registrados.",
       "correction": "Uma medida ganha sentido com horário, unidade e condições de observação. Use o mesmo instrumento e compare dados registrados.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+        "case": "Uma anotação diz apenas “sombra 18”.",
+        "simple": "Vamos medir a sombra com uma régua. Anote o tamanho e a hora. Não mude a vareta de lugar enquanto compara as medidas.",
+        "example": "Por exemplo: anoto 9 horas, sombra de 24 centímetros. Em outra linha, anoto 11 horas, sombra de 16 centímetros. Assim posso comparar.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Cm é a forma curta de escrever centímetros. Usamos centímetros na régua."
+        ],
+        "lines": [
+          "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+          "Vamos medir a sombra com uma régua. Anote o tamanho e a hora. Não mude a vareta de lugar enquanto compara as medidas.",
+          "Veja outro exemplo. Por exemplo: anoto 9 horas, sombra de 24 centímetros. Em outra linha, anoto 11 horas, sombra de 16 centímetros. Assim posso comparar.",
+          "Agora é sua vez. Uma anotação diz apenas “sombra 18”.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Vamos medir a sombra com uma régua. Anote o tamanho e a hora. Não mude a vareta de lugar enquanto compara as medidas.",
+        "example_visual": {
+          "kind": "solar",
+          "block": 3,
+          "description": "Por exemplo: anoto 9 horas, sombra de 24 centímetros. Em outra linha, anoto 11 horas, sombra de 16 centímetros. Assim posso comparar.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "observatorio-das-sombras-16",
@@ -322,7 +833,41 @@
       ],
       "feedback": "Uma medida ganha sentido com horário, unidade e condições de observação. Use o mesmo instrumento e compare dados registrados.",
       "correction": "Uma medida ganha sentido com horário, unidade e condições de observação. Use o mesmo instrumento e compare dados registrados.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+        "case": "Dois grupos usaram hastes de tamanhos diferentes.",
+        "simple": "Vamos medir a sombra com uma régua. Anote o tamanho e a hora. Não mude a vareta de lugar enquanto compara as medidas.",
+        "example": "Por exemplo: anoto 9 horas, sombra de 24 centímetros. Em outra linha, anoto 11 horas, sombra de 16 centímetros. Assim posso comparar.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Haste é a vareta do nosso instrumento."
+        ],
+        "lines": [
+          "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+          "Vamos medir a sombra com uma régua. Anote o tamanho e a hora. Não mude a vareta de lugar enquanto compara as medidas.",
+          "Veja outro exemplo. Por exemplo: anoto 9 horas, sombra de 24 centímetros. Em outra linha, anoto 11 horas, sombra de 16 centímetros. Assim posso comparar.",
+          "Agora é sua vez. Dois grupos usaram hastes de tamanhos diferentes.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Vamos medir a sombra com uma régua. Anote o tamanho e a hora. Não mude a vareta de lugar enquanto compara as medidas.",
+        "example_visual": {
+          "kind": "solar",
+          "block": 3,
+          "description": "Por exemplo: anoto 9 horas, sombra de 24 centímetros. Em outra linha, anoto 11 horas, sombra de 16 centímetros. Assim posso comparar.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "observatorio-das-sombras-17",
@@ -340,7 +885,41 @@
       ],
       "feedback": "Na tabela simulada do observatório, a sombra mede 30 cm às 8h, 18 cm às 10h, 12 cm às 12h e 22 cm às 15h. São dados de exemplo, não regra universal.",
       "correction": "Na tabela simulada do observatório, a sombra mede 30 cm às 8h, 18 cm às 10h, 12 cm às 12h e 22 cm às 15h. São dados de exemplo, não regra universal.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+        "case": "Compare 30, 18, 12 e 22 centímetros.",
+        "simple": "Uma tabela é uma forma de guardar números em linhas e colunas. Aqui ela mostra a hora e o tamanho de cada sombra. Esses números são exemplos inventados para aprender.",
+        "example": "Por exemplo: em outra tabela, uma sombra mede 9 centímetros e outra mede 14. Nove é menor que catorze. Então a sombra de 9 centímetros é a mais curta dessas duas.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Cm é a forma curta de escrever centímetros. Usamos centímetros na régua."
+        ],
+        "lines": [
+          "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+          "Uma tabela é uma forma de guardar números em linhas e colunas. Aqui ela mostra a hora e o tamanho de cada sombra. Esses números são exemplos inventados para aprender.",
+          "Veja outro exemplo. Por exemplo: em outra tabela, uma sombra mede 9 centímetros e outra mede 14. Nove é menor que catorze. Então a sombra de 9 centímetros é a mais curta dessas duas.",
+          "Agora é sua vez. Compare 30, 18, 12 e 22 centímetros.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Uma tabela é uma forma de guardar números em linhas e colunas. Aqui ela mostra a hora e o tamanho de cada sombra. Esses números são exemplos inventados para aprender.",
+        "example_visual": {
+          "kind": "solar",
+          "block": 4,
+          "description": "Por exemplo: em outra tabela, uma sombra mede 9 centímetros e outra mede 14. Nove é menor que catorze. Então a sombra de 9 centímetros é a mais curta dessas duas.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "observatorio-das-sombras-18",
@@ -358,7 +937,41 @@
       ],
       "feedback": "Na tabela simulada do observatório, a sombra mede 30 cm às 8h, 18 cm às 10h, 12 cm às 12h e 22 cm às 15h. São dados de exemplo, não regra universal.",
       "correction": "Na tabela simulada do observatório, a sombra mede 30 cm às 8h, 18 cm às 10h, 12 cm às 12h e 22 cm às 15h. São dados de exemplo, não regra universal.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+        "case": "A menor sombra da tabela simulada mede 12 cm.",
+        "simple": "Uma tabela é uma forma de guardar números em linhas e colunas. Aqui ela mostra a hora e o tamanho de cada sombra. Esses números são exemplos inventados para aprender.",
+        "example": "Por exemplo: em outra tabela, uma sombra mede 9 centímetros e outra mede 14. Nove é menor que catorze. Então a sombra de 9 centímetros é a mais curta dessas duas.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Cm é a forma curta de escrever centímetros. Usamos centímetros na régua."
+        ],
+        "lines": [
+          "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+          "Uma tabela é uma forma de guardar números em linhas e colunas. Aqui ela mostra a hora e o tamanho de cada sombra. Esses números são exemplos inventados para aprender.",
+          "Veja outro exemplo. Por exemplo: em outra tabela, uma sombra mede 9 centímetros e outra mede 14. Nove é menor que catorze. Então a sombra de 9 centímetros é a mais curta dessas duas.",
+          "Agora é sua vez. A menor sombra da tabela simulada mede 12 cm.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Uma tabela é uma forma de guardar números em linhas e colunas. Aqui ela mostra a hora e o tamanho de cada sombra. Esses números são exemplos inventados para aprender.",
+        "example_visual": {
+          "kind": "solar",
+          "block": 4,
+          "description": "Por exemplo: em outra tabela, uma sombra mede 9 centímetros e outra mede 14. Nove é menor que catorze. Então a sombra de 9 centímetros é a mais curta dessas duas.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "observatorio-das-sombras-19",
@@ -376,7 +989,41 @@
       ],
       "feedback": "Na tabela simulada do observatório, a sombra mede 30 cm às 8h, 18 cm às 10h, 12 cm às 12h e 22 cm às 15h. São dados de exemplo, não regra universal.",
       "correction": "Na tabela simulada do observatório, a sombra mede 30 cm às 8h, 18 cm às 10h, 12 cm às 12h e 22 cm às 15h. São dados de exemplo, não regra universal.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+        "case": "Entre 8h e 10h, a sombra passou de 30 para 18 cm.",
+        "simple": "Uma tabela é uma forma de guardar números em linhas e colunas. Aqui ela mostra a hora e o tamanho de cada sombra. Esses números são exemplos inventados para aprender.",
+        "example": "Por exemplo: em outra tabela, uma sombra mede 9 centímetros e outra mede 14. Nove é menor que catorze. Então a sombra de 9 centímetros é a mais curta dessas duas.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Cm é a forma curta de escrever centímetros. Usamos centímetros na régua."
+        ],
+        "lines": [
+          "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+          "Uma tabela é uma forma de guardar números em linhas e colunas. Aqui ela mostra a hora e o tamanho de cada sombra. Esses números são exemplos inventados para aprender.",
+          "Veja outro exemplo. Por exemplo: em outra tabela, uma sombra mede 9 centímetros e outra mede 14. Nove é menor que catorze. Então a sombra de 9 centímetros é a mais curta dessas duas.",
+          "Agora é sua vez. Entre 8h e 10h, a sombra passou de 30 para 18 cm.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Uma tabela é uma forma de guardar números em linhas e colunas. Aqui ela mostra a hora e o tamanho de cada sombra. Esses números são exemplos inventados para aprender.",
+        "example_visual": {
+          "kind": "solar",
+          "block": 4,
+          "description": "Por exemplo: em outra tabela, uma sombra mede 9 centímetros e outra mede 14. Nove é menor que catorze. Então a sombra de 9 centímetros é a mais curta dessas duas.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "observatorio-das-sombras-20",
@@ -394,7 +1041,41 @@
       ],
       "feedback": "Na tabela simulada do observatório, a sombra mede 30 cm às 8h, 18 cm às 10h, 12 cm às 12h e 22 cm às 15h. São dados de exemplo, não regra universal.",
       "correction": "Na tabela simulada do observatório, a sombra mede 30 cm às 8h, 18 cm às 10h, 12 cm às 12h e 22 cm às 15h. São dados de exemplo, não regra universal.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+        "case": "Entre 12h e 15h, a sombra passou de 12 para 22 cm.",
+        "simple": "Uma tabela é uma forma de guardar números em linhas e colunas. Aqui ela mostra a hora e o tamanho de cada sombra. Esses números são exemplos inventados para aprender.",
+        "example": "Por exemplo: em outra tabela, uma sombra mede 9 centímetros e outra mede 14. Nove é menor que catorze. Então a sombra de 9 centímetros é a mais curta dessas duas.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Cm é a forma curta de escrever centímetros. Usamos centímetros na régua."
+        ],
+        "lines": [
+          "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+          "Uma tabela é uma forma de guardar números em linhas e colunas. Aqui ela mostra a hora e o tamanho de cada sombra. Esses números são exemplos inventados para aprender.",
+          "Veja outro exemplo. Por exemplo: em outra tabela, uma sombra mede 9 centímetros e outra mede 14. Nove é menor que catorze. Então a sombra de 9 centímetros é a mais curta dessas duas.",
+          "Agora é sua vez. Entre 12h e 15h, a sombra passou de 12 para 22 cm.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Uma tabela é uma forma de guardar números em linhas e colunas. Aqui ela mostra a hora e o tamanho de cada sombra. Esses números são exemplos inventados para aprender.",
+        "example_visual": {
+          "kind": "solar",
+          "block": 4,
+          "description": "Por exemplo: em outra tabela, uma sombra mede 9 centímetros e outra mede 14. Nove é menor que catorze. Então a sombra de 9 centímetros é a mais curta dessas duas.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "observatorio-das-sombras-21",
@@ -412,7 +1093,42 @@
       ],
       "feedback": "A Terra gira em torno de seu eixo. Essa rotação ajuda a explicar o movimento aparente diário do Sol e a mudança das sombras ao longo do dia.",
       "correction": "A Terra gira em torno de seu eixo. Essa rotação ajuda a explicar o movimento aparente diário do Sol e a mudança das sombras ao longo do dia.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+        "case": "A maquete mostra a Terra girando em torno de si.",
+        "simple": "A Terra gira em torno de si, como um pião. Esse giro se chama rotação. Ele ajuda a explicar por que a posição do Sol parece mudar durante o dia.",
+        "example": "Por exemplo: ilumino um globo e faço o globo girar. Um ponto entra na parte iluminada e depois sai dela. Isso ajuda a entender dia e noite.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Rotação é o giro da Terra em torno de si.",
+          "Eixo é a linha imaginária em torno da qual a Terra gira."
+        ],
+        "lines": [
+          "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+          "A Terra gira em torno de si, como um pião. Esse giro se chama rotação. Ele ajuda a explicar por que a posição do Sol parece mudar durante o dia.",
+          "Veja outro exemplo. Por exemplo: ilumino um globo e faço o globo girar. Um ponto entra na parte iluminada e depois sai dela. Isso ajuda a entender dia e noite.",
+          "Agora é sua vez. A maquete mostra a Terra girando em torno de si.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. A Terra gira em torno de si, como um pião. Esse giro se chama rotação. Ele ajuda a explicar por que a posição do Sol parece mudar durante o dia.",
+        "example_visual": {
+          "kind": "solar",
+          "block": 5,
+          "description": "Por exemplo: ilumino um globo e faço o globo girar. Um ponto entra na parte iluminada e depois sai dela. Isso ajuda a entender dia e noite.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "observatorio-das-sombras-22",
@@ -430,7 +1146,42 @@
       ],
       "feedback": "A Terra gira em torno de seu eixo. Essa rotação ajuda a explicar o movimento aparente diário do Sol e a mudança das sombras ao longo do dia.",
       "correction": "A Terra gira em torno de seu eixo. Essa rotação ajuda a explicar o movimento aparente diário do Sol e a mudança das sombras ao longo do dia.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+        "case": "Um ponto do globo entra e sai da região iluminada.",
+        "simple": "A Terra gira em torno de si, como um pião. Esse giro se chama rotação. Ele ajuda a explicar por que a posição do Sol parece mudar durante o dia.",
+        "example": "Por exemplo: ilumino um globo e faço o globo girar. Um ponto entra na parte iluminada e depois sai dela. Isso ajuda a entender dia e noite.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Rotação é o giro da Terra em torno de si.",
+          "Eixo é a linha imaginária em torno da qual a Terra gira."
+        ],
+        "lines": [
+          "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+          "A Terra gira em torno de si, como um pião. Esse giro se chama rotação. Ele ajuda a explicar por que a posição do Sol parece mudar durante o dia.",
+          "Veja outro exemplo. Por exemplo: ilumino um globo e faço o globo girar. Um ponto entra na parte iluminada e depois sai dela. Isso ajuda a entender dia e noite.",
+          "Agora é sua vez. Um ponto do globo entra e sai da região iluminada.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. A Terra gira em torno de si, como um pião. Esse giro se chama rotação. Ele ajuda a explicar por que a posição do Sol parece mudar durante o dia.",
+        "example_visual": {
+          "kind": "solar",
+          "block": 5,
+          "description": "Por exemplo: ilumino um globo e faço o globo girar. Um ponto entra na parte iluminada e depois sai dela. Isso ajuda a entender dia e noite.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "observatorio-das-sombras-23",
@@ -448,7 +1199,42 @@
       ],
       "feedback": "A Terra gira em torno de seu eixo. Essa rotação ajuda a explicar o movimento aparente diário do Sol e a mudança das sombras ao longo do dia.",
       "correction": "A Terra gira em torno de seu eixo. Essa rotação ajuda a explicar o movimento aparente diário do Sol e a mudança das sombras ao longo do dia.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+        "case": "No pátio, o Sol parece mudar de posição ao longo do dia.",
+        "simple": "A Terra gira em torno de si, como um pião. Esse giro se chama rotação. Ele ajuda a explicar por que a posição do Sol parece mudar durante o dia.",
+        "example": "Por exemplo: ilumino um globo e faço o globo girar. Um ponto entra na parte iluminada e depois sai dela. Isso ajuda a entender dia e noite.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Rotação é o giro da Terra em torno de si.",
+          "Eixo é a linha imaginária em torno da qual a Terra gira."
+        ],
+        "lines": [
+          "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+          "A Terra gira em torno de si, como um pião. Esse giro se chama rotação. Ele ajuda a explicar por que a posição do Sol parece mudar durante o dia.",
+          "Veja outro exemplo. Por exemplo: ilumino um globo e faço o globo girar. Um ponto entra na parte iluminada e depois sai dela. Isso ajuda a entender dia e noite.",
+          "Agora é sua vez. No pátio, o Sol parece mudar de posição ao longo do dia.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. A Terra gira em torno de si, como um pião. Esse giro se chama rotação. Ele ajuda a explicar por que a posição do Sol parece mudar durante o dia.",
+        "example_visual": {
+          "kind": "solar",
+          "block": 5,
+          "description": "Por exemplo: ilumino um globo e faço o globo girar. Um ponto entra na parte iluminada e depois sai dela. Isso ajuda a entender dia e noite.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "observatorio-das-sombras-24",
@@ -466,7 +1252,42 @@
       ],
       "feedback": "A Terra gira em torno de seu eixo. Essa rotação ajuda a explicar o movimento aparente diário do Sol e a mudança das sombras ao longo do dia.",
       "correction": "A Terra gira em torno de seu eixo. Essa rotação ajuda a explicar o movimento aparente diário do Sol e a mudança das sombras ao longo do dia.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+        "case": "A turma vai representar a mudança diária de iluminação.",
+        "simple": "A Terra gira em torno de si, como um pião. Esse giro se chama rotação. Ele ajuda a explicar por que a posição do Sol parece mudar durante o dia.",
+        "example": "Por exemplo: ilumino um globo e faço o globo girar. Um ponto entra na parte iluminada e depois sai dela. Isso ajuda a entender dia e noite.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Rotação é o giro da Terra em torno de si.",
+          "Eixo é a linha imaginária em torno da qual a Terra gira."
+        ],
+        "lines": [
+          "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+          "A Terra gira em torno de si, como um pião. Esse giro se chama rotação. Ele ajuda a explicar por que a posição do Sol parece mudar durante o dia.",
+          "Veja outro exemplo. Por exemplo: ilumino um globo e faço o globo girar. Um ponto entra na parte iluminada e depois sai dela. Isso ajuda a entender dia e noite.",
+          "Agora é sua vez. A turma vai representar a mudança diária de iluminação.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. A Terra gira em torno de si, como um pião. Esse giro se chama rotação. Ele ajuda a explicar por que a posição do Sol parece mudar durante o dia.",
+        "example_visual": {
+          "kind": "solar",
+          "block": 5,
+          "description": "Por exemplo: ilumino um globo e faço o globo girar. Um ponto entra na parte iluminada e depois sai dela. Isso ajuda a entender dia e noite.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "observatorio-das-sombras-25",
@@ -484,7 +1305,42 @@
       ],
       "feedback": "A Terra se desloca ao redor do Sol e tem eixo inclinado. A combinação desses fatores explica mudanças anuais na iluminação e nas sombras.",
       "correction": "A Terra se desloca ao redor do Sol e tem eixo inclinado. A combinação desses fatores explica mudanças anuais na iluminação e nas sombras.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+        "case": "A maquete mostra a Terra dando a volta ao redor do Sol.",
+        "simple": "A Terra também dá uma volta ao redor do Sol. Essa volta se chama translação. O eixo da Terra fica inclinado. A volta e a inclinação mudam a luz recebida ao longo do ano.",
+        "example": "Por exemplo: mantenho o globo inclinado e levo o globo ao redor da lanterna. A luz chega de formas diferentes a cada metade do globo.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Translação é a volta da Terra ao redor do Sol.",
+          "Eixo é a linha imaginária em torno da qual a Terra gira."
+        ],
+        "lines": [
+          "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+          "A Terra também dá uma volta ao redor do Sol. Essa volta se chama translação. O eixo da Terra fica inclinado. A volta e a inclinação mudam a luz recebida ao longo do ano.",
+          "Veja outro exemplo. Por exemplo: mantenho o globo inclinado e levo o globo ao redor da lanterna. A luz chega de formas diferentes a cada metade do globo.",
+          "Agora é sua vez. A maquete mostra a Terra dando a volta ao redor do Sol.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. A Terra também dá uma volta ao redor do Sol. Essa volta se chama translação. O eixo da Terra fica inclinado. A volta e a inclinação mudam a luz recebida ao longo do ano.",
+        "example_visual": {
+          "kind": "solar",
+          "block": 6,
+          "description": "Por exemplo: mantenho o globo inclinado e levo o globo ao redor da lanterna. A luz chega de formas diferentes a cada metade do globo.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "observatorio-das-sombras-26",
@@ -502,7 +1358,41 @@
       ],
       "feedback": "A Terra se desloca ao redor do Sol e tem eixo inclinado. A combinação desses fatores explica mudanças anuais na iluminação e nas sombras.",
       "correction": "A Terra se desloca ao redor do Sol e tem eixo inclinado. A combinação desses fatores explica mudanças anuais na iluminação e nas sombras.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+        "case": "O modelo precisa representar a inclinação do planeta.",
+        "simple": "A Terra também dá uma volta ao redor do Sol. Essa volta se chama translação. O eixo da Terra fica inclinado. A volta e a inclinação mudam a luz recebida ao longo do ano.",
+        "example": "Por exemplo: mantenho o globo inclinado e levo o globo ao redor da lanterna. A luz chega de formas diferentes a cada metade do globo.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Eixo é a linha imaginária em torno da qual a Terra gira."
+        ],
+        "lines": [
+          "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+          "A Terra também dá uma volta ao redor do Sol. Essa volta se chama translação. O eixo da Terra fica inclinado. A volta e a inclinação mudam a luz recebida ao longo do ano.",
+          "Veja outro exemplo. Por exemplo: mantenho o globo inclinado e levo o globo ao redor da lanterna. A luz chega de formas diferentes a cada metade do globo.",
+          "Agora é sua vez. O modelo precisa representar a inclinação do planeta.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. A Terra também dá uma volta ao redor do Sol. Essa volta se chama translação. O eixo da Terra fica inclinado. A volta e a inclinação mudam a luz recebida ao longo do ano.",
+        "example_visual": {
+          "kind": "solar",
+          "block": 6,
+          "description": "Por exemplo: mantenho o globo inclinado e levo o globo ao redor da lanterna. A luz chega de formas diferentes a cada metade do globo.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "observatorio-das-sombras-27",
@@ -520,7 +1410,42 @@
       ],
       "feedback": "A Terra se desloca ao redor do Sol e tem eixo inclinado. A combinação desses fatores explica mudanças anuais na iluminação e nas sombras.",
       "correction": "A Terra se desloca ao redor do Sol e tem eixo inclinado. A combinação desses fatores explica mudanças anuais na iluminação e nas sombras.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+        "case": "O grupo precisa explicar diferenças anuais da iluminação.",
+        "simple": "A Terra também dá uma volta ao redor do Sol. Essa volta se chama translação. O eixo da Terra fica inclinado. A volta e a inclinação mudam a luz recebida ao longo do ano.",
+        "example": "Por exemplo: mantenho o globo inclinado e levo o globo ao redor da lanterna. A luz chega de formas diferentes a cada metade do globo.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Translação é a volta da Terra ao redor do Sol.",
+          "Eixo é a linha imaginária em torno da qual a Terra gira."
+        ],
+        "lines": [
+          "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+          "A Terra também dá uma volta ao redor do Sol. Essa volta se chama translação. O eixo da Terra fica inclinado. A volta e a inclinação mudam a luz recebida ao longo do ano.",
+          "Veja outro exemplo. Por exemplo: mantenho o globo inclinado e levo o globo ao redor da lanterna. A luz chega de formas diferentes a cada metade do globo.",
+          "Agora é sua vez. O grupo precisa explicar diferenças anuais da iluminação.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. A Terra também dá uma volta ao redor do Sol. Essa volta se chama translação. O eixo da Terra fica inclinado. A volta e a inclinação mudam a luz recebida ao longo do ano.",
+        "example_visual": {
+          "kind": "solar",
+          "block": 6,
+          "description": "Por exemplo: mantenho o globo inclinado e levo o globo ao redor da lanterna. A luz chega de formas diferentes a cada metade do globo.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "observatorio-das-sombras-28",
@@ -538,7 +1463,41 @@
       ],
       "feedback": "A Terra se desloca ao redor do Sol e tem eixo inclinado. A combinação desses fatores explica mudanças anuais na iluminação e nas sombras.",
       "correction": "A Terra se desloca ao redor do Sol e tem eixo inclinado. A combinação desses fatores explica mudanças anuais na iluminação e nas sombras.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+        "case": "O observatório compara a sombra na mesma hora em meses diferentes.",
+        "simple": "A Terra também dá uma volta ao redor do Sol. Essa volta se chama translação. O eixo da Terra fica inclinado. A volta e a inclinação mudam a luz recebida ao longo do ano.",
+        "example": "Por exemplo: mantenho o globo inclinado e levo o globo ao redor da lanterna. A luz chega de formas diferentes a cada metade do globo.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Eixo é a linha imaginária em torno da qual a Terra gira."
+        ],
+        "lines": [
+          "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+          "A Terra também dá uma volta ao redor do Sol. Essa volta se chama translação. O eixo da Terra fica inclinado. A volta e a inclinação mudam a luz recebida ao longo do ano.",
+          "Veja outro exemplo. Por exemplo: mantenho o globo inclinado e levo o globo ao redor da lanterna. A luz chega de formas diferentes a cada metade do globo.",
+          "Agora é sua vez. O observatório compara a sombra na mesma hora em meses diferentes.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. A Terra também dá uma volta ao redor do Sol. Essa volta se chama translação. O eixo da Terra fica inclinado. A volta e a inclinação mudam a luz recebida ao longo do ano.",
+        "example_visual": {
+          "kind": "solar",
+          "block": 6,
+          "description": "Por exemplo: mantenho o globo inclinado e levo o globo ao redor da lanterna. A luz chega de formas diferentes a cada metade do globo.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "observatorio-das-sombras-29",
@@ -556,7 +1515,39 @@
       ],
       "feedback": "Uma observação isolada não explica tudo. Compare medidas, horários e condições e use um modelo coerente. O meio-dia do relógio não garante Sol a pino ou ausência de sombra.",
       "correction": "Uma observação isolada não explica tudo. Compare medidas, horários e condições e use um modelo coerente. O meio-dia do relógio não garante Sol a pino ou ausência de sombra.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+        "case": "A sombra ficou pouco visível quando o céu nublou.",
+        "simple": "Antes de explicar uma mudança, veja o que aconteceu. Tinha nuvem? A base saiu do lugar? A hora foi anotada? Uma medida sozinha não conta a história toda.",
+        "example": "Por exemplo: uma nuvem passou e a sombra ficou difícil de ver. Anoto que havia nuvem. Não invento um tamanho que não consegui medir.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+          "Antes de explicar uma mudança, veja o que aconteceu. Tinha nuvem? A base saiu do lugar? A hora foi anotada? Uma medida sozinha não conta a história toda.",
+          "Veja outro exemplo. Por exemplo: uma nuvem passou e a sombra ficou difícil de ver. Anoto que havia nuvem. Não invento um tamanho que não consegui medir.",
+          "Agora é sua vez. A sombra ficou pouco visível quando o céu nublou.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Antes de explicar uma mudança, veja o que aconteceu. Tinha nuvem? A base saiu do lugar? A hora foi anotada? Uma medida sozinha não conta a história toda.",
+        "example_visual": {
+          "kind": "solar",
+          "block": 7,
+          "description": "Por exemplo: uma nuvem passou e a sombra ficou difícil de ver. Anoto que havia nuvem. Não invento um tamanho que não consegui medir.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "observatorio-das-sombras-30",
@@ -574,7 +1565,39 @@
       ],
       "feedback": "Uma observação isolada não explica tudo. Compare medidas, horários e condições e use um modelo coerente. O meio-dia do relógio não garante Sol a pino ou ausência de sombra.",
       "correction": "Uma observação isolada não explica tudo. Compare medidas, horários e condições e use um modelo coerente. O meio-dia do relógio não garante Sol a pino ou ausência de sombra.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+        "case": "Um colega afirma que às 12h nunca existe sombra.",
+        "simple": "Antes de explicar uma mudança, veja o que aconteceu. Tinha nuvem? A base saiu do lugar? A hora foi anotada? Uma medida sozinha não conta a história toda.",
+        "example": "Por exemplo: uma nuvem passou e a sombra ficou difícil de ver. Anoto que havia nuvem. Não invento um tamanho que não consegui medir.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+          "Antes de explicar uma mudança, veja o que aconteceu. Tinha nuvem? A base saiu do lugar? A hora foi anotada? Uma medida sozinha não conta a história toda.",
+          "Veja outro exemplo. Por exemplo: uma nuvem passou e a sombra ficou difícil de ver. Anoto que havia nuvem. Não invento um tamanho que não consegui medir.",
+          "Agora é sua vez. Um colega afirma que às 12h nunca existe sombra.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Antes de explicar uma mudança, veja o que aconteceu. Tinha nuvem? A base saiu do lugar? A hora foi anotada? Uma medida sozinha não conta a história toda.",
+        "example_visual": {
+          "kind": "solar",
+          "block": 7,
+          "description": "Por exemplo: uma nuvem passou e a sombra ficou difícil de ver. Anoto que havia nuvem. Não invento um tamanho que não consegui medir.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "observatorio-das-sombras-31",
@@ -592,7 +1615,39 @@
       ],
       "feedback": "Uma observação isolada não explica tudo. Compare medidas, horários e condições e use um modelo coerente. O meio-dia do relógio não garante Sol a pino ou ausência de sombra.",
       "correction": "Uma observação isolada não explica tudo. Compare medidas, horários e condições e use um modelo coerente. O meio-dia do relógio não garante Sol a pino ou ausência de sombra.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+        "case": "A turma quer defender sua explicação com o que observou.",
+        "simple": "Antes de explicar uma mudança, veja o que aconteceu. Tinha nuvem? A base saiu do lugar? A hora foi anotada? Uma medida sozinha não conta a história toda.",
+        "example": "Por exemplo: uma nuvem passou e a sombra ficou difícil de ver. Anoto que havia nuvem. Não invento um tamanho que não consegui medir.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+          "Antes de explicar uma mudança, veja o que aconteceu. Tinha nuvem? A base saiu do lugar? A hora foi anotada? Uma medida sozinha não conta a história toda.",
+          "Veja outro exemplo. Por exemplo: uma nuvem passou e a sombra ficou difícil de ver. Anoto que havia nuvem. Não invento um tamanho que não consegui medir.",
+          "Agora é sua vez. A turma quer defender sua explicação com o que observou.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Antes de explicar uma mudança, veja o que aconteceu. Tinha nuvem? A base saiu do lugar? A hora foi anotada? Uma medida sozinha não conta a história toda.",
+        "example_visual": {
+          "kind": "solar",
+          "block": 7,
+          "description": "Por exemplo: uma nuvem passou e a sombra ficou difícil de ver. Anoto que havia nuvem. Não invento um tamanho que não consegui medir.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "observatorio-das-sombras-32",
@@ -610,7 +1665,42 @@
       ],
       "feedback": "Uma observação isolada não explica tudo. Compare medidas, horários e condições e use um modelo coerente. O meio-dia do relógio não garante Sol a pino ou ausência de sombra.",
       "correction": "Uma observação isolada não explica tudo. Compare medidas, horários e condições e use um modelo coerente. O meio-dia do relógio não garante Sol a pino ou ausência de sombra.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+        "case": "O mural precisa reunir a explicação diária e anual.",
+        "simple": "Antes de explicar uma mudança, veja o que aconteceu. Tinha nuvem? A base saiu do lugar? A hora foi anotada? Uma medida sozinha não conta a história toda.",
+        "example": "Por exemplo: uma nuvem passou e a sombra ficou difícil de ver. Anoto que havia nuvem. Não invento um tamanho que não consegui medir.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Rotação é o giro da Terra em torno de si.",
+          "Translação é a volta da Terra ao redor do Sol."
+        ],
+        "lines": [
+          "Vamos ajudar a turma a observar uma sombra no pátio. Usaremos uma vareta e a luz de uma lanterna no modelo. Não olhe diretamente para o Sol.",
+          "Antes de explicar uma mudança, veja o que aconteceu. Tinha nuvem? A base saiu do lugar? A hora foi anotada? Uma medida sozinha não conta a história toda.",
+          "Veja outro exemplo. Por exemplo: uma nuvem passou e a sombra ficou difícil de ver. Anoto que havia nuvem. Não invento um tamanho que não consegui medir.",
+          "Agora é sua vez. O mural precisa reunir a explicação diária e anual.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Antes de explicar uma mudança, veja o que aconteceu. Tinha nuvem? A base saiu do lugar? A hora foi anotada? Uma medida sozinha não conta a história toda.",
+        "example_visual": {
+          "kind": "solar",
+          "block": 7,
+          "description": "Por exemplo: uma nuvem passou e a sombra ficou difícil de ver. Anoto que havia nuvem. Não invento um tamanho que não consegui medir.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     }
   ],
   "questions": [
@@ -670,5 +1760,9 @@
         887
       ]
     ]
+  },
+  "presentation_revision": "visual-2-didatica-1",
+  "didatica": {
+    "summary": "Antes de explicar uma mudança, veja o que aconteceu. Tinha nuvem? A base saiu do lugar? A hora foi anotada? Uma medida sozinha não conta a história toda."
   }
 }

@@ -42,3 +42,6 @@ Aplicar [o adendo de registro para o Escola RS](ADENDO_REGISTRO_ESCOLA_RS_3_9_7.
 
 ## Aula jogável — 3.10.0
 Pedidos com essa expressão seguem [o protocolo de missões no próprio jogo](ADENDO_AULA_JOGAVEL_3_10_0.md). É uma modalidade solicitada pelo professor, com perguntas simples no final, não substituição automática de todas as aulas pelos jogos.
+
+## Aula jogável — referência vigente 3.10.2
+Antes de qualquer pedido jogável, ler [PROMPT_AULA_JOGAVEL.md](PROMPT_AULA_JOGAVEL.md). Visual aprovado e linguagem extremamente simples, com situação, exemplo resolvido e ação clara no jogo. A regra é permanente; revisão documental e atualização real das aulas são estados distintos.

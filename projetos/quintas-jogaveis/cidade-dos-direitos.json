@@ -56,7 +56,41 @@
       ],
       "feedback": "Direitos civis protegem liberdades e a igualdade perante a lei. Não dependem da riqueza ou da crença de alguém.",
       "correction": "Direitos civis protegem liberdades e a igualdade perante a lei. Não dependem da riqueza ou da crença de alguém.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+        "case": "Uma pessoa quer escolher um livro sem sofrer censura por sua opinião.",
+        "simple": "Direitos são proteções que as pessoas devem ter. A lei é uma regra pública. Ela protege, por exemplo, a liberdade de falar e de ter uma crença. Essas proteções são chamadas de direitos civis.",
+        "example": "Por exemplo: Ana tem uma crença e Bia tem outra. As duas devem ser respeitadas. Ninguém precisa mudar de crença para entrar na biblioteca.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Censura é impedir uma fala ou publicação por seu conteúdo."
+        ],
+        "lines": [
+          "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+          "Direitos são proteções que as pessoas devem ter. A lei é uma regra pública. Ela protege, por exemplo, a liberdade de falar e de ter uma crença. Essas proteções são chamadas de direitos civis.",
+          "Veja outro exemplo. Por exemplo: Ana tem uma crença e Bia tem outra. As duas devem ser respeitadas. Ninguém precisa mudar de crença para entrar na biblioteca.",
+          "Agora é sua vez. Uma pessoa quer escolher um livro sem sofrer censura por sua opinião.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Direitos são proteções que as pessoas devem ter. A lei é uma regra pública. Ela protege, por exemplo, a liberdade de falar e de ter uma crença. Essas proteções são chamadas de direitos civis.",
+        "example_visual": {
+          "kind": "history",
+          "block": 0,
+          "description": "Por exemplo: Ana tem uma crença e Bia tem outra. As duas devem ser respeitadas. Ninguém precisa mudar de crença para entrar na biblioteca.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "cidade-dos-direitos-02",
@@ -74,7 +108,39 @@
       ],
       "feedback": "Direitos civis protegem liberdades e a igualdade perante a lei. Não dependem da riqueza ou da crença de alguém.",
       "correction": "Direitos civis protegem liberdades e a igualdade perante a lei. Não dependem da riqueza ou da crença de alguém.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+        "case": "Dois vizinhos seguem crenças diferentes e desejam conviver com respeito.",
+        "simple": "Direitos são proteções que as pessoas devem ter. A lei é uma regra pública. Ela protege, por exemplo, a liberdade de falar e de ter uma crença. Essas proteções são chamadas de direitos civis.",
+        "example": "Por exemplo: Ana tem uma crença e Bia tem outra. As duas devem ser respeitadas. Ninguém precisa mudar de crença para entrar na biblioteca.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [],
+        "lines": [
+          "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+          "Direitos são proteções que as pessoas devem ter. A lei é uma regra pública. Ela protege, por exemplo, a liberdade de falar e de ter uma crença. Essas proteções são chamadas de direitos civis.",
+          "Veja outro exemplo. Por exemplo: Ana tem uma crença e Bia tem outra. As duas devem ser respeitadas. Ninguém precisa mudar de crença para entrar na biblioteca.",
+          "Agora é sua vez. Dois vizinhos seguem crenças diferentes e desejam conviver com respeito.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Direitos são proteções que as pessoas devem ter. A lei é uma regra pública. Ela protege, por exemplo, a liberdade de falar e de ter uma crença. Essas proteções são chamadas de direitos civis.",
+        "example_visual": {
+          "kind": "history",
+          "block": 0,
+          "description": "Por exemplo: Ana tem uma crença e Bia tem outra. As duas devem ser respeitadas. Ninguém precisa mudar de crença para entrar na biblioteca.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "cidade-dos-direitos-03",
@@ -92,7 +158,39 @@
       ],
       "feedback": "Direitos civis protegem liberdades e a igualdade perante a lei. Não dependem da riqueza ou da crença de alguém.",
       "correction": "Direitos civis protegem liberdades e a igualdade perante a lei. Não dependem da riqueza ou da crença de alguém.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+        "case": "Uma pessoa do jogo explica que a moradia também tem proteção constitucional.",
+        "simple": "Direitos são proteções que as pessoas devem ter. A lei é uma regra pública. Ela protege, por exemplo, a liberdade de falar e de ter uma crença. Essas proteções são chamadas de direitos civis.",
+        "example": "Por exemplo: Ana tem uma crença e Bia tem outra. As duas devem ser respeitadas. Ninguém precisa mudar de crença para entrar na biblioteca.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [],
+        "lines": [
+          "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+          "Direitos são proteções que as pessoas devem ter. A lei é uma regra pública. Ela protege, por exemplo, a liberdade de falar e de ter uma crença. Essas proteções são chamadas de direitos civis.",
+          "Veja outro exemplo. Por exemplo: Ana tem uma crença e Bia tem outra. As duas devem ser respeitadas. Ninguém precisa mudar de crença para entrar na biblioteca.",
+          "Agora é sua vez. Uma pessoa do jogo explica que a moradia também tem proteção constitucional.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Direitos são proteções que as pessoas devem ter. A lei é uma regra pública. Ela protege, por exemplo, a liberdade de falar e de ter uma crença. Essas proteções são chamadas de direitos civis.",
+        "example_visual": {
+          "kind": "history",
+          "block": 0,
+          "description": "Por exemplo: Ana tem uma crença e Bia tem outra. As duas devem ser respeitadas. Ninguém precisa mudar de crença para entrar na biblioteca.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "cidade-dos-direitos-04",
@@ -110,7 +208,39 @@
       ],
       "feedback": "Direitos civis protegem liberdades e a igualdade perante a lei. Não dependem da riqueza ou da crença de alguém.",
       "correction": "Direitos civis protegem liberdades e a igualdade perante a lei. Não dependem da riqueza ou da crença de alguém.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+        "case": "A cidade quer atender as pessoas sem favorecer a origem familiar.",
+        "simple": "Direitos são proteções que as pessoas devem ter. A lei é uma regra pública. Ela protege, por exemplo, a liberdade de falar e de ter uma crença. Essas proteções são chamadas de direitos civis.",
+        "example": "Por exemplo: Ana tem uma crença e Bia tem outra. As duas devem ser respeitadas. Ninguém precisa mudar de crença para entrar na biblioteca.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [],
+        "lines": [
+          "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+          "Direitos são proteções que as pessoas devem ter. A lei é uma regra pública. Ela protege, por exemplo, a liberdade de falar e de ter uma crença. Essas proteções são chamadas de direitos civis.",
+          "Veja outro exemplo. Por exemplo: Ana tem uma crença e Bia tem outra. As duas devem ser respeitadas. Ninguém precisa mudar de crença para entrar na biblioteca.",
+          "Agora é sua vez. A cidade quer atender as pessoas sem favorecer a origem familiar.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Direitos são proteções que as pessoas devem ter. A lei é uma regra pública. Ela protege, por exemplo, a liberdade de falar e de ter uma crença. Essas proteções são chamadas de direitos civis.",
+        "example_visual": {
+          "kind": "history",
+          "block": 0,
+          "description": "Por exemplo: Ana tem uma crença e Bia tem outra. As duas devem ser respeitadas. Ninguém precisa mudar de crença para entrar na biblioteca.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "cidade-dos-direitos-05",
@@ -128,7 +258,41 @@
       ],
       "feedback": "Direitos políticos se relacionam à participação na vida pública. Votar é uma forma de participação, mas não é a única.",
       "correction": "Direitos políticos se relacionam à participação na vida pública. Votar é uma forma de participação, mas não é a única.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+        "case": "Moradores precisam escolher representantes para discutir melhorias.",
+        "simple": "Participar é poder ajudar a decidir assuntos da comunidade. As pessoas podem votar, conversar e levar propostas. Isso faz parte dos direitos políticos.",
+        "example": "Por exemplo: a turma conversa para escolher uma melhoria no pátio. Cada pessoa pode dar uma ideia. Participar não é só votar.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Direitos políticos se ligam à participação nas decisões públicas."
+        ],
+        "lines": [
+          "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+          "Participar é poder ajudar a decidir assuntos da comunidade. As pessoas podem votar, conversar e levar propostas. Isso faz parte dos direitos políticos.",
+          "Veja outro exemplo. Por exemplo: a turma conversa para escolher uma melhoria no pátio. Cada pessoa pode dar uma ideia. Participar não é só votar.",
+          "Agora é sua vez. Moradores precisam escolher representantes para discutir melhorias.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Participar é poder ajudar a decidir assuntos da comunidade. As pessoas podem votar, conversar e levar propostas. Isso faz parte dos direitos políticos.",
+        "example_visual": {
+          "kind": "history",
+          "block": 1,
+          "description": "Por exemplo: a turma conversa para escolher uma melhoria no pátio. Cada pessoa pode dar uma ideia. Participar não é só votar.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "cidade-dos-direitos-06",
@@ -146,7 +310,41 @@
       ],
       "feedback": "Direitos políticos se relacionam à participação na vida pública. Votar é uma forma de participação, mas não é a única.",
       "correction": "Direitos políticos se relacionam à participação na vida pública. Votar é uma forma de participação, mas não é a única.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+        "case": "Uma exposição mostra a escolha de representantes pelo voto.",
+        "simple": "Participar é poder ajudar a decidir assuntos da comunidade. As pessoas podem votar, conversar e levar propostas. Isso faz parte dos direitos políticos.",
+        "example": "Por exemplo: a turma conversa para escolher uma melhoria no pátio. Cada pessoa pode dar uma ideia. Participar não é só votar.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Direitos políticos se ligam à participação nas decisões públicas."
+        ],
+        "lines": [
+          "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+          "Participar é poder ajudar a decidir assuntos da comunidade. As pessoas podem votar, conversar e levar propostas. Isso faz parte dos direitos políticos.",
+          "Veja outro exemplo. Por exemplo: a turma conversa para escolher uma melhoria no pátio. Cada pessoa pode dar uma ideia. Participar não é só votar.",
+          "Agora é sua vez. Uma exposição mostra a escolha de representantes pelo voto.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Participar é poder ajudar a decidir assuntos da comunidade. As pessoas podem votar, conversar e levar propostas. Isso faz parte dos direitos políticos.",
+        "example_visual": {
+          "kind": "history",
+          "block": 1,
+          "description": "Por exemplo: a turma conversa para escolher uma melhoria no pátio. Cada pessoa pode dar uma ideia. Participar não é só votar.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "cidade-dos-direitos-07",
@@ -164,7 +362,41 @@
       ],
       "feedback": "Direitos políticos se relacionam à participação na vida pública. Votar é uma forma de participação, mas não é a única.",
       "correction": "Direitos políticos se relacionam à participação na vida pública. Votar é uma forma de participação, mas não é a única.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+        "case": "Jovens organizam uma proposta sobre o transporte do bairro.",
+        "simple": "Participar é poder ajudar a decidir assuntos da comunidade. As pessoas podem votar, conversar e levar propostas. Isso faz parte dos direitos políticos.",
+        "example": "Por exemplo: a turma conversa para escolher uma melhoria no pátio. Cada pessoa pode dar uma ideia. Participar não é só votar.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Direitos políticos se ligam à participação nas decisões públicas."
+        ],
+        "lines": [
+          "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+          "Participar é poder ajudar a decidir assuntos da comunidade. As pessoas podem votar, conversar e levar propostas. Isso faz parte dos direitos políticos.",
+          "Veja outro exemplo. Por exemplo: a turma conversa para escolher uma melhoria no pátio. Cada pessoa pode dar uma ideia. Participar não é só votar.",
+          "Agora é sua vez. Jovens organizam uma proposta sobre o transporte do bairro.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Participar é poder ajudar a decidir assuntos da comunidade. As pessoas podem votar, conversar e levar propostas. Isso faz parte dos direitos políticos.",
+        "example_visual": {
+          "kind": "history",
+          "block": 1,
+          "description": "Por exemplo: a turma conversa para escolher uma melhoria no pátio. Cada pessoa pode dar uma ideia. Participar não é só votar.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "cidade-dos-direitos-08",
@@ -182,7 +414,43 @@
       ],
       "feedback": "Direitos políticos se relacionam à participação na vida pública. Votar é uma forma de participação, mas não é a única.",
       "correction": "Direitos políticos se relacionam à participação na vida pública. Votar é uma forma de participação, mas não é a única.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+        "case": "A comunidade quer acompanhar o uso de recursos na escola.",
+        "simple": "Participar é poder ajudar a decidir assuntos da comunidade. As pessoas podem votar, conversar e levar propostas. Isso faz parte dos direitos políticos.",
+        "example": "Por exemplo: a turma conversa para escolher uma melhoria no pátio. Cada pessoa pode dar uma ideia. Participar não é só votar.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Direitos políticos se ligam à participação nas decisões públicas.",
+          "Direitos sociais se ligam às condições de vida, como escola e saúde.",
+          "Controle social é a comunidade acompanhar as decisões e os serviços públicos."
+        ],
+        "lines": [
+          "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+          "Participar é poder ajudar a decidir assuntos da comunidade. As pessoas podem votar, conversar e levar propostas. Isso faz parte dos direitos políticos.",
+          "Veja outro exemplo. Por exemplo: a turma conversa para escolher uma melhoria no pátio. Cada pessoa pode dar uma ideia. Participar não é só votar.",
+          "Agora é sua vez. A comunidade quer acompanhar o uso de recursos na escola.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Participar é poder ajudar a decidir assuntos da comunidade. As pessoas podem votar, conversar e levar propostas. Isso faz parte dos direitos políticos.",
+        "example_visual": {
+          "kind": "history",
+          "block": 1,
+          "description": "Por exemplo: a turma conversa para escolher uma melhoria no pátio. Cada pessoa pode dar uma ideia. Participar não é só votar.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "cidade-dos-direitos-09",
@@ -200,7 +468,39 @@
       ],
       "feedback": "Direitos sociais se relacionam às condições de vida, como educação, saúde, moradia e trabalho. Estar na lei exige ações para se tornar acesso real.",
       "correction": "Direitos sociais se relacionam às condições de vida, como educação, saúde, moradia e trabalho. Estar na lei exige ações para se tornar acesso real.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+        "case": "Uma estudante precisa de vaga e condições para permanecer estudando.",
+        "simple": "As pessoas precisam de escola, saúde e moradia. Esses são exemplos de direitos sociais. Não são um presente de alguém.",
+        "example": "Por exemplo: Caio precisa de uma vaga na escola. Estudar é um direito. Ele não precisa receber a vaga como um favor pessoal.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [],
+        "lines": [
+          "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+          "As pessoas precisam de escola, saúde e moradia. Esses são exemplos de direitos sociais. Não são um presente de alguém.",
+          "Veja outro exemplo. Por exemplo: Caio precisa de uma vaga na escola. Estudar é um direito. Ele não precisa receber a vaga como um favor pessoal.",
+          "Agora é sua vez. Uma estudante precisa de vaga e condições para permanecer estudando.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. As pessoas precisam de escola, saúde e moradia. Esses são exemplos de direitos sociais. Não são um presente de alguém.",
+        "example_visual": {
+          "kind": "history",
+          "block": 2,
+          "description": "Por exemplo: Caio precisa de uma vaga na escola. Estudar é um direito. Ele não precisa receber a vaga como um favor pessoal.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "cidade-dos-direitos-10",
@@ -218,7 +518,39 @@
       ],
       "feedback": "Direitos sociais se relacionam às condições de vida, como educação, saúde, moradia e trabalho. Estar na lei exige ações para se tornar acesso real.",
       "correction": "Direitos sociais se relacionam às condições de vida, como educação, saúde, moradia e trabalho. Estar na lei exige ações para se tornar acesso real.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+        "case": "Um morador precisa de prevenção e atendimento em saúde.",
+        "simple": "As pessoas precisam de escola, saúde e moradia. Esses são exemplos de direitos sociais. Não são um presente de alguém.",
+        "example": "Por exemplo: Caio precisa de uma vaga na escola. Estudar é um direito. Ele não precisa receber a vaga como um favor pessoal.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [],
+        "lines": [
+          "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+          "As pessoas precisam de escola, saúde e moradia. Esses são exemplos de direitos sociais. Não são um presente de alguém.",
+          "Veja outro exemplo. Por exemplo: Caio precisa de uma vaga na escola. Estudar é um direito. Ele não precisa receber a vaga como um favor pessoal.",
+          "Agora é sua vez. Um morador precisa de prevenção e atendimento em saúde.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. As pessoas precisam de escola, saúde e moradia. Esses são exemplos de direitos sociais. Não são um presente de alguém.",
+        "example_visual": {
+          "kind": "history",
+          "block": 2,
+          "description": "Por exemplo: Caio precisa de uma vaga na escola. Estudar é um direito. Ele não precisa receber a vaga como um favor pessoal.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "cidade-dos-direitos-11",
@@ -236,7 +568,39 @@
       ],
       "feedback": "Direitos sociais se relacionam às condições de vida, como educação, saúde, moradia e trabalho. Estar na lei exige ações para se tornar acesso real.",
       "correction": "Direitos sociais se relacionam às condições de vida, como educação, saúde, moradia e trabalho. Estar na lei exige ações para se tornar acesso real.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+        "case": "Uma família busca condições dignas de moradia.",
+        "simple": "As pessoas precisam de escola, saúde e moradia. Esses são exemplos de direitos sociais. Não são um presente de alguém.",
+        "example": "Por exemplo: Caio precisa de uma vaga na escola. Estudar é um direito. Ele não precisa receber a vaga como um favor pessoal.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [],
+        "lines": [
+          "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+          "As pessoas precisam de escola, saúde e moradia. Esses são exemplos de direitos sociais. Não são um presente de alguém.",
+          "Veja outro exemplo. Por exemplo: Caio precisa de uma vaga na escola. Estudar é um direito. Ele não precisa receber a vaga como um favor pessoal.",
+          "Agora é sua vez. Uma família busca condições dignas de moradia.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. As pessoas precisam de escola, saúde e moradia. Esses são exemplos de direitos sociais. Não são um presente de alguém.",
+        "example_visual": {
+          "kind": "history",
+          "block": 2,
+          "description": "Por exemplo: Caio precisa de uma vaga na escola. Estudar é um direito. Ele não precisa receber a vaga como um favor pessoal.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "cidade-dos-direitos-12",
@@ -254,7 +618,39 @@
       ],
       "feedback": "Direitos sociais se relacionam às condições de vida, como educação, saúde, moradia e trabalho. Estar na lei exige ações para se tornar acesso real.",
       "correction": "Direitos sociais se relacionam às condições de vida, como educação, saúde, moradia e trabalho. Estar na lei exige ações para se tornar acesso real.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+        "case": "Uma pessoa procura trabalho com direitos e proteção.",
+        "simple": "As pessoas precisam de escola, saúde e moradia. Esses são exemplos de direitos sociais. Não são um presente de alguém.",
+        "example": "Por exemplo: Caio precisa de uma vaga na escola. Estudar é um direito. Ele não precisa receber a vaga como um favor pessoal.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [],
+        "lines": [
+          "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+          "As pessoas precisam de escola, saúde e moradia. Esses são exemplos de direitos sociais. Não são um presente de alguém.",
+          "Veja outro exemplo. Por exemplo: Caio precisa de uma vaga na escola. Estudar é um direito. Ele não precisa receber a vaga como um favor pessoal.",
+          "Agora é sua vez. Uma pessoa procura trabalho com direitos e proteção.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. As pessoas precisam de escola, saúde e moradia. Esses são exemplos de direitos sociais. Não são um presente de alguém.",
+        "example_visual": {
+          "kind": "history",
+          "block": 2,
+          "description": "Por exemplo: Caio precisa de uma vaga na escola. Estudar é um direito. Ele não precisa receber a vaga como um favor pessoal.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "cidade-dos-direitos-13",
@@ -272,7 +668,39 @@
       ],
       "feedback": "Reconhecer um direito e garantir seu acesso são coisas relacionadas, mas diferentes. Barreiras precisam ser identificadas e enfrentadas.",
       "correction": "Reconhecer um direito e garantir seu acesso são coisas relacionadas, mas diferentes. Barreiras precisam ser identificadas e enfrentadas.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+        "case": "O livro está disponível, mas a entrada tem só escadas.",
+        "simple": "Uma coisa pode ser um direito e ainda ter um problema no caminho. Precisamos ver o que está impedindo a pessoa de usar esse direito.",
+        "example": "Por exemplo: a biblioteca tem livros, mas a entrada só tem escadas. Uma pessoa que usa cadeira de rodas precisa de uma entrada que consiga usar.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [],
+        "lines": [
+          "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+          "Uma coisa pode ser um direito e ainda ter um problema no caminho. Precisamos ver o que está impedindo a pessoa de usar esse direito.",
+          "Veja outro exemplo. Por exemplo: a biblioteca tem livros, mas a entrada só tem escadas. Uma pessoa que usa cadeira de rodas precisa de uma entrada que consiga usar.",
+          "Agora é sua vez. O livro está disponível, mas a entrada tem só escadas.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Uma coisa pode ser um direito e ainda ter um problema no caminho. Precisamos ver o que está impedindo a pessoa de usar esse direito.",
+        "example_visual": {
+          "kind": "history",
+          "block": 3,
+          "description": "Por exemplo: a biblioteca tem livros, mas a entrada só tem escadas. Uma pessoa que usa cadeira de rodas precisa de uma entrada que consiga usar.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "cidade-dos-direitos-14",
@@ -290,7 +718,39 @@
       ],
       "feedback": "Reconhecer um direito e garantir seu acesso são coisas relacionadas, mas diferentes. Barreiras precisam ser identificadas e enfrentadas.",
       "correction": "Reconhecer um direito e garantir seu acesso são coisas relacionadas, mas diferentes. Barreiras precisam ser identificadas e enfrentadas.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+        "case": "Existe escola, mas estudantes do bairro não conseguem chegar.",
+        "simple": "Uma coisa pode ser um direito e ainda ter um problema no caminho. Precisamos ver o que está impedindo a pessoa de usar esse direito.",
+        "example": "Por exemplo: a biblioteca tem livros, mas a entrada só tem escadas. Uma pessoa que usa cadeira de rodas precisa de uma entrada que consiga usar.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [],
+        "lines": [
+          "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+          "Uma coisa pode ser um direito e ainda ter um problema no caminho. Precisamos ver o que está impedindo a pessoa de usar esse direito.",
+          "Veja outro exemplo. Por exemplo: a biblioteca tem livros, mas a entrada só tem escadas. Uma pessoa que usa cadeira de rodas precisa de uma entrada que consiga usar.",
+          "Agora é sua vez. Existe escola, mas estudantes do bairro não conseguem chegar.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Uma coisa pode ser um direito e ainda ter um problema no caminho. Precisamos ver o que está impedindo a pessoa de usar esse direito.",
+        "example_visual": {
+          "kind": "history",
+          "block": 3,
+          "description": "Por exemplo: a biblioteca tem livros, mas a entrada só tem escadas. Uma pessoa que usa cadeira de rodas precisa de uma entrada que consiga usar.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "cidade-dos-direitos-15",
@@ -308,7 +768,41 @@
       ],
       "feedback": "Reconhecer um direito e garantir seu acesso são coisas relacionadas, mas diferentes. Barreiras precisam ser identificadas e enfrentadas.",
       "correction": "Reconhecer um direito e garantir seu acesso são coisas relacionadas, mas diferentes. Barreiras precisam ser identificadas e enfrentadas.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+        "case": "O atendimento existe, mas o aviso não pode ser lido por parte do público.",
+        "simple": "Uma coisa pode ser um direito e ainda ter um problema no caminho. Precisamos ver o que está impedindo a pessoa de usar esse direito.",
+        "example": "Por exemplo: a biblioteca tem livros, mas a entrada só tem escadas. Uma pessoa que usa cadeira de rodas precisa de uma entrada que consiga usar.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Acessível é algo que a pessoa consegue alcançar e usar."
+        ],
+        "lines": [
+          "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+          "Uma coisa pode ser um direito e ainda ter um problema no caminho. Precisamos ver o que está impedindo a pessoa de usar esse direito.",
+          "Veja outro exemplo. Por exemplo: a biblioteca tem livros, mas a entrada só tem escadas. Uma pessoa que usa cadeira de rodas precisa de uma entrada que consiga usar.",
+          "Agora é sua vez. O atendimento existe, mas o aviso não pode ser lido por parte do público.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Uma coisa pode ser um direito e ainda ter um problema no caminho. Precisamos ver o que está impedindo a pessoa de usar esse direito.",
+        "example_visual": {
+          "kind": "history",
+          "block": 3,
+          "description": "Por exemplo: a biblioteca tem livros, mas a entrada só tem escadas. Uma pessoa que usa cadeira de rodas precisa de uma entrada que consiga usar.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "cidade-dos-direitos-16",
@@ -326,7 +820,39 @@
       ],
       "feedback": "Reconhecer um direito e garantir seu acesso são coisas relacionadas, mas diferentes. Barreiras precisam ser identificadas e enfrentadas.",
       "correction": "Reconhecer um direito e garantir seu acesso são coisas relacionadas, mas diferentes. Barreiras precisam ser identificadas e enfrentadas.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+        "case": "A comunidade relata demora e precisa documentar o problema.",
+        "simple": "Uma coisa pode ser um direito e ainda ter um problema no caminho. Precisamos ver o que está impedindo a pessoa de usar esse direito.",
+        "example": "Por exemplo: a biblioteca tem livros, mas a entrada só tem escadas. Uma pessoa que usa cadeira de rodas precisa de uma entrada que consiga usar.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [],
+        "lines": [
+          "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+          "Uma coisa pode ser um direito e ainda ter um problema no caminho. Precisamos ver o que está impedindo a pessoa de usar esse direito.",
+          "Veja outro exemplo. Por exemplo: a biblioteca tem livros, mas a entrada só tem escadas. Uma pessoa que usa cadeira de rodas precisa de uma entrada que consiga usar.",
+          "Agora é sua vez. A comunidade relata demora e precisa documentar o problema.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Uma coisa pode ser um direito e ainda ter um problema no caminho. Precisamos ver o que está impedindo a pessoa de usar esse direito.",
+        "example_visual": {
+          "kind": "history",
+          "block": 3,
+          "description": "Por exemplo: a biblioteca tem livros, mas a entrada só tem escadas. Uma pessoa que usa cadeira de rodas precisa de uma entrada que consiga usar.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "cidade-dos-direitos-17",
@@ -344,7 +870,41 @@
       ],
       "feedback": "O combate ao preconceito integra a cidadania. Uma regra aparentemente igual pode manter uma barreira; é preciso observar seus efeitos.",
       "correction": "O combate ao preconceito integra a cidadania. Uma regra aparentemente igual pode manter uma barreira; é preciso observar seus efeitos.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+        "case": "Um colega é afastado da conversa por falar de outra forma.",
+        "simple": "Não devemos excluir alguém por sua cor, origem, jeito de falar ou outra diferença. É preciso mudar as situações que tratam as pessoas de forma injusta.",
+        "example": "Por exemplo: um colega é deixado de fora por causa do sotaque. A turma pode mudar essa situação e deixar o colega participar.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Cidadania é viver com direitos e participar da comunidade."
+        ],
+        "lines": [
+          "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+          "Não devemos excluir alguém por sua cor, origem, jeito de falar ou outra diferença. É preciso mudar as situações que tratam as pessoas de forma injusta.",
+          "Veja outro exemplo. Por exemplo: um colega é deixado de fora por causa do sotaque. A turma pode mudar essa situação e deixar o colega participar.",
+          "Agora é sua vez. Um colega é afastado da conversa por falar de outra forma.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Não devemos excluir alguém por sua cor, origem, jeito de falar ou outra diferença. É preciso mudar as situações que tratam as pessoas de forma injusta.",
+        "example_visual": {
+          "kind": "history",
+          "block": 4,
+          "description": "Por exemplo: um colega é deixado de fora por causa do sotaque. A turma pode mudar essa situação e deixar o colega participar.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "cidade-dos-direitos-18",
@@ -362,7 +922,41 @@
       ],
       "feedback": "O combate ao preconceito integra a cidadania. Uma regra aparentemente igual pode manter uma barreira; é preciso observar seus efeitos.",
       "correction": "O combate ao preconceito integra a cidadania. Uma regra aparentemente igual pode manter uma barreira; é preciso observar seus efeitos.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+        "case": "Uma pessoa do jogo relata discriminação racial no atendimento.",
+        "simple": "Não devemos excluir alguém por sua cor, origem, jeito de falar ou outra diferença. É preciso mudar as situações que tratam as pessoas de forma injusta.",
+        "example": "Por exemplo: um colega é deixado de fora por causa do sotaque. A turma pode mudar essa situação e deixar o colega participar.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Cidadania é viver com direitos e participar da comunidade."
+        ],
+        "lines": [
+          "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+          "Não devemos excluir alguém por sua cor, origem, jeito de falar ou outra diferença. É preciso mudar as situações que tratam as pessoas de forma injusta.",
+          "Veja outro exemplo. Por exemplo: um colega é deixado de fora por causa do sotaque. A turma pode mudar essa situação e deixar o colega participar.",
+          "Agora é sua vez. Uma pessoa do jogo relata discriminação racial no atendimento.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Não devemos excluir alguém por sua cor, origem, jeito de falar ou outra diferença. É preciso mudar as situações que tratam as pessoas de forma injusta.",
+        "example_visual": {
+          "kind": "history",
+          "block": 4,
+          "description": "Por exemplo: um colega é deixado de fora por causa do sotaque. A turma pode mudar essa situação e deixar o colega participar.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "cidade-dos-direitos-19",
@@ -380,7 +974,42 @@
       ],
       "feedback": "O combate ao preconceito integra a cidadania. Uma regra aparentemente igual pode manter uma barreira; é preciso observar seus efeitos.",
       "correction": "O combate ao preconceito integra a cidadania. Uma regra aparentemente igual pode manter uma barreira; é preciso observar seus efeitos.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+        "case": "Uma equipe quer incluir quem usa comunicação alternativa.",
+        "simple": "Não devemos excluir alguém por sua cor, origem, jeito de falar ou outra diferença. É preciso mudar as situações que tratam as pessoas de forma injusta.",
+        "example": "Por exemplo: um colega é deixado de fora por causa do sotaque. A turma pode mudar essa situação e deixar o colega participar.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Cidadania é viver com direitos e participar da comunidade.",
+          "Acessível é algo que a pessoa consegue alcançar e usar."
+        ],
+        "lines": [
+          "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+          "Não devemos excluir alguém por sua cor, origem, jeito de falar ou outra diferença. É preciso mudar as situações que tratam as pessoas de forma injusta.",
+          "Veja outro exemplo. Por exemplo: um colega é deixado de fora por causa do sotaque. A turma pode mudar essa situação e deixar o colega participar.",
+          "Agora é sua vez. Uma equipe quer incluir quem usa comunicação alternativa.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Não devemos excluir alguém por sua cor, origem, jeito de falar ou outra diferença. É preciso mudar as situações que tratam as pessoas de forma injusta.",
+        "example_visual": {
+          "kind": "history",
+          "block": 4,
+          "description": "Por exemplo: um colega é deixado de fora por causa do sotaque. A turma pode mudar essa situação e deixar o colega participar.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "cidade-dos-direitos-20",
@@ -398,7 +1027,41 @@
       ],
       "feedback": "O combate ao preconceito integra a cidadania. Uma regra aparentemente igual pode manter uma barreira; é preciso observar seus efeitos.",
       "correction": "O combate ao preconceito integra a cidadania. Uma regra aparentemente igual pode manter uma barreira; é preciso observar seus efeitos.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+        "case": "Uma brincadeira exclui pessoas pela origem.",
+        "simple": "Não devemos excluir alguém por sua cor, origem, jeito de falar ou outra diferença. É preciso mudar as situações que tratam as pessoas de forma injusta.",
+        "example": "Por exemplo: um colega é deixado de fora por causa do sotaque. A turma pode mudar essa situação e deixar o colega participar.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Cidadania é viver com direitos e participar da comunidade."
+        ],
+        "lines": [
+          "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+          "Não devemos excluir alguém por sua cor, origem, jeito de falar ou outra diferença. É preciso mudar as situações que tratam as pessoas de forma injusta.",
+          "Veja outro exemplo. Por exemplo: um colega é deixado de fora por causa do sotaque. A turma pode mudar essa situação e deixar o colega participar.",
+          "Agora é sua vez. Uma brincadeira exclui pessoas pela origem.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Não devemos excluir alguém por sua cor, origem, jeito de falar ou outra diferença. É preciso mudar as situações que tratam as pessoas de forma injusta.",
+        "example_visual": {
+          "kind": "history",
+          "block": 4,
+          "description": "Por exemplo: um colega é deixado de fora por causa do sotaque. A turma pode mudar essa situação e deixar o colega participar.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "cidade-dos-direitos-21",
@@ -416,7 +1079,42 @@
       ],
       "feedback": "Uma afirmação precisa ser ligada a uma evidência pertinente. Opinião isolada não descreve todas as condições do bairro.",
       "correction": "Uma afirmação precisa ser ligada a uma evidência pertinente. Opinião isolada não descreve todas as condições do bairro.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+        "case": "O grupo investiga se o posto abre no horário divulgado.",
+        "simple": "Antes de dizer que algo aconteceu, procure uma informação que ajude a conferir. Pode ser um horário anotado, um mapa ou um registro. Essa informação é uma evidência.",
+        "example": "Por exemplo: queremos saber quando a biblioteca abre. Olhamos o aviso de horários e anotamos o atendimento. Um boato sozinho não basta.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Cidadania é viver com direitos e participar da comunidade.",
+          "Evidência é uma informação que ajuda a conferir uma afirmação."
+        ],
+        "lines": [
+          "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+          "Antes de dizer que algo aconteceu, procure uma informação que ajude a conferir. Pode ser um horário anotado, um mapa ou um registro. Essa informação é uma evidência.",
+          "Veja outro exemplo. Por exemplo: queremos saber quando a biblioteca abre. Olhamos o aviso de horários e anotamos o atendimento. Um boato sozinho não basta.",
+          "Agora é sua vez. O grupo investiga se o posto abre no horário divulgado.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Antes de dizer que algo aconteceu, procure uma informação que ajude a conferir. Pode ser um horário anotado, um mapa ou um registro. Essa informação é uma evidência.",
+        "example_visual": {
+          "kind": "history",
+          "block": 5,
+          "description": "Por exemplo: queremos saber quando a biblioteca abre. Olhamos o aviso de horários e anotamos o atendimento. Um boato sozinho não basta.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "cidade-dos-direitos-22",
@@ -434,7 +1132,43 @@
       ],
       "feedback": "Uma afirmação precisa ser ligada a uma evidência pertinente. Opinião isolada não descreve todas as condições do bairro.",
       "correction": "Uma afirmação precisa ser ligada a uma evidência pertinente. Opinião isolada não descreve todas as condições do bairro.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+        "case": "A turma quer saber quais prédios têm entrada acessível.",
+        "simple": "Antes de dizer que algo aconteceu, procure uma informação que ajude a conferir. Pode ser um horário anotado, um mapa ou um registro. Essa informação é uma evidência.",
+        "example": "Por exemplo: queremos saber quando a biblioteca abre. Olhamos o aviso de horários e anotamos o atendimento. Um boato sozinho não basta.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Cidadania é viver com direitos e participar da comunidade.",
+          "Acessível é algo que a pessoa consegue alcançar e usar.",
+          "Evidência é uma informação que ajuda a conferir uma afirmação."
+        ],
+        "lines": [
+          "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+          "Antes de dizer que algo aconteceu, procure uma informação que ajude a conferir. Pode ser um horário anotado, um mapa ou um registro. Essa informação é uma evidência.",
+          "Veja outro exemplo. Por exemplo: queremos saber quando a biblioteca abre. Olhamos o aviso de horários e anotamos o atendimento. Um boato sozinho não basta.",
+          "Agora é sua vez. A turma quer saber quais prédios têm entrada acessível.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Antes de dizer que algo aconteceu, procure uma informação que ajude a conferir. Pode ser um horário anotado, um mapa ou um registro. Essa informação é uma evidência.",
+        "example_visual": {
+          "kind": "history",
+          "block": 5,
+          "description": "Por exemplo: queremos saber quando a biblioteca abre. Olhamos o aviso de horários e anotamos o atendimento. Um boato sozinho não basta.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "cidade-dos-direitos-23",
@@ -452,7 +1186,42 @@
       ],
       "feedback": "Uma afirmação precisa ser ligada a uma evidência pertinente. Opinião isolada não descreve todas as condições do bairro.",
       "correction": "Uma afirmação precisa ser ligada a uma evidência pertinente. Opinião isolada não descreve todas as condições do bairro.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+        "case": "Moradores descrevem dificuldades diferentes para chegar à escola.",
+        "simple": "Antes de dizer que algo aconteceu, procure uma informação que ajude a conferir. Pode ser um horário anotado, um mapa ou um registro. Essa informação é uma evidência.",
+        "example": "Por exemplo: queremos saber quando a biblioteca abre. Olhamos o aviso de horários e anotamos o atendimento. Um boato sozinho não basta.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Cidadania é viver com direitos e participar da comunidade.",
+          "Evidência é uma informação que ajuda a conferir uma afirmação."
+        ],
+        "lines": [
+          "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+          "Antes de dizer que algo aconteceu, procure uma informação que ajude a conferir. Pode ser um horário anotado, um mapa ou um registro. Essa informação é uma evidência.",
+          "Veja outro exemplo. Por exemplo: queremos saber quando a biblioteca abre. Olhamos o aviso de horários e anotamos o atendimento. Um boato sozinho não basta.",
+          "Agora é sua vez. Moradores descrevem dificuldades diferentes para chegar à escola.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Antes de dizer que algo aconteceu, procure uma informação que ajude a conferir. Pode ser um horário anotado, um mapa ou um registro. Essa informação é uma evidência.",
+        "example_visual": {
+          "kind": "history",
+          "block": 5,
+          "description": "Por exemplo: queremos saber quando a biblioteca abre. Olhamos o aviso de horários e anotamos o atendimento. Um boato sozinho não basta.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "cidade-dos-direitos-24",
@@ -470,7 +1239,42 @@
       ],
       "feedback": "Uma afirmação precisa ser ligada a uma evidência pertinente. Opinião isolada não descreve todas as condições do bairro.",
       "correction": "Uma afirmação precisa ser ligada a uma evidência pertinente. Opinião isolada não descreve todas as condições do bairro.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+        "case": "A exposição deve ligar um direito à sua referência pública.",
+        "simple": "Antes de dizer que algo aconteceu, procure uma informação que ajude a conferir. Pode ser um horário anotado, um mapa ou um registro. Essa informação é uma evidência.",
+        "example": "Por exemplo: queremos saber quando a biblioteca abre. Olhamos o aviso de horários e anotamos o atendimento. Um boato sozinho não basta.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Cidadania é viver com direitos e participar da comunidade.",
+          "Evidência é uma informação que ajuda a conferir uma afirmação."
+        ],
+        "lines": [
+          "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+          "Antes de dizer que algo aconteceu, procure uma informação que ajude a conferir. Pode ser um horário anotado, um mapa ou um registro. Essa informação é uma evidência.",
+          "Veja outro exemplo. Por exemplo: queremos saber quando a biblioteca abre. Olhamos o aviso de horários e anotamos o atendimento. Um boato sozinho não basta.",
+          "Agora é sua vez. A exposição deve ligar um direito à sua referência pública.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Antes de dizer que algo aconteceu, procure uma informação que ajude a conferir. Pode ser um horário anotado, um mapa ou um registro. Essa informação é uma evidência.",
+        "example_visual": {
+          "kind": "history",
+          "block": 5,
+          "description": "Por exemplo: queremos saber quando a biblioteca abre. Olhamos o aviso de horários e anotamos o atendimento. Um boato sozinho não basta.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "cidade-dos-direitos-25",
@@ -488,7 +1292,39 @@
       ],
       "feedback": "Participar envolve conhecer o problema, reunir informações, dialogar e apresentar propostas. Uma ação isolada não resolve todos os obstáculos.",
       "correction": "Participar envolve conhecer o problema, reunir informações, dialogar e apresentar propostas. Uma ação isolada não resolve todos os obstáculos.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+        "case": "O bairro quer organizar uma proposta sobre a praça.",
+        "simple": "Primeiro veja qual é o problema. Depois junte informações. Converse com outras pessoas e leve uma proposta. Mais tarde, confira o que mudou.",
+        "example": "Por exemplo: a rua está sem uma faixa para atravessar. Moradores anotam o lugar, conversam e apresentam o pedido. Depois acompanham a resposta.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [],
+        "lines": [
+          "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+          "Primeiro veja qual é o problema. Depois junte informações. Converse com outras pessoas e leve uma proposta. Mais tarde, confira o que mudou.",
+          "Veja outro exemplo. Por exemplo: a rua está sem uma faixa para atravessar. Moradores anotam o lugar, conversam e apresentam o pedido. Depois acompanham a resposta.",
+          "Agora é sua vez. O bairro quer organizar uma proposta sobre a praça.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Primeiro veja qual é o problema. Depois junte informações. Converse com outras pessoas e leve uma proposta. Mais tarde, confira o que mudou.",
+        "example_visual": {
+          "kind": "history",
+          "block": 6,
+          "description": "Por exemplo: a rua está sem uma faixa para atravessar. Moradores anotam o lugar, conversam e apresentam o pedido. Depois acompanham a resposta.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "cidade-dos-direitos-26",
@@ -506,7 +1342,39 @@
       ],
       "feedback": "Participar envolve conhecer o problema, reunir informações, dialogar e apresentar propostas. Uma ação isolada não resolve todos os obstáculos.",
       "correction": "Participar envolve conhecer o problema, reunir informações, dialogar e apresentar propostas. Uma ação isolada não resolve todos os obstáculos.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+        "case": "Há relatos e horários espalhados em papéis.",
+        "simple": "Primeiro veja qual é o problema. Depois junte informações. Converse com outras pessoas e leve uma proposta. Mais tarde, confira o que mudou.",
+        "example": "Por exemplo: a rua está sem uma faixa para atravessar. Moradores anotam o lugar, conversam e apresentam o pedido. Depois acompanham a resposta.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [],
+        "lines": [
+          "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+          "Primeiro veja qual é o problema. Depois junte informações. Converse com outras pessoas e leve uma proposta. Mais tarde, confira o que mudou.",
+          "Veja outro exemplo. Por exemplo: a rua está sem uma faixa para atravessar. Moradores anotam o lugar, conversam e apresentam o pedido. Depois acompanham a resposta.",
+          "Agora é sua vez. Há relatos e horários espalhados em papéis.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Primeiro veja qual é o problema. Depois junte informações. Converse com outras pessoas e leve uma proposta. Mais tarde, confira o que mudou.",
+        "example_visual": {
+          "kind": "history",
+          "block": 6,
+          "description": "Por exemplo: a rua está sem uma faixa para atravessar. Moradores anotam o lugar, conversam e apresentam o pedido. Depois acompanham a resposta.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "cidade-dos-direitos-27",
@@ -524,7 +1392,39 @@
       ],
       "feedback": "Participar envolve conhecer o problema, reunir informações, dialogar e apresentar propostas. Uma ação isolada não resolve todos os obstáculos.",
       "correction": "Participar envolve conhecer o problema, reunir informações, dialogar e apresentar propostas. Uma ação isolada não resolve todos os obstáculos.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+        "case": "A comunidade quer apresentar uma solução discutida.",
+        "simple": "Primeiro veja qual é o problema. Depois junte informações. Converse com outras pessoas e leve uma proposta. Mais tarde, confira o que mudou.",
+        "example": "Por exemplo: a rua está sem uma faixa para atravessar. Moradores anotam o lugar, conversam e apresentam o pedido. Depois acompanham a resposta.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [],
+        "lines": [
+          "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+          "Primeiro veja qual é o problema. Depois junte informações. Converse com outras pessoas e leve uma proposta. Mais tarde, confira o que mudou.",
+          "Veja outro exemplo. Por exemplo: a rua está sem uma faixa para atravessar. Moradores anotam o lugar, conversam e apresentam o pedido. Depois acompanham a resposta.",
+          "Agora é sua vez. A comunidade quer apresentar uma solução discutida.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Primeiro veja qual é o problema. Depois junte informações. Converse com outras pessoas e leve uma proposta. Mais tarde, confira o que mudou.",
+        "example_visual": {
+          "kind": "history",
+          "block": 6,
+          "description": "Por exemplo: a rua está sem uma faixa para atravessar. Moradores anotam o lugar, conversam e apresentam o pedido. Depois acompanham a resposta.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "cidade-dos-direitos-28",
@@ -542,7 +1442,39 @@
       ],
       "feedback": "Participar envolve conhecer o problema, reunir informações, dialogar e apresentar propostas. Uma ação isolada não resolve todos os obstáculos.",
       "correction": "Participar envolve conhecer o problema, reunir informações, dialogar e apresentar propostas. Uma ação isolada não resolve todos os obstáculos.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+        "case": "Uma resposta foi prometida e precisa ser acompanhada.",
+        "simple": "Primeiro veja qual é o problema. Depois junte informações. Converse com outras pessoas e leve uma proposta. Mais tarde, confira o que mudou.",
+        "example": "Por exemplo: a rua está sem uma faixa para atravessar. Moradores anotam o lugar, conversam e apresentam o pedido. Depois acompanham a resposta.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [],
+        "lines": [
+          "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+          "Primeiro veja qual é o problema. Depois junte informações. Converse com outras pessoas e leve uma proposta. Mais tarde, confira o que mudou.",
+          "Veja outro exemplo. Por exemplo: a rua está sem uma faixa para atravessar. Moradores anotam o lugar, conversam e apresentam o pedido. Depois acompanham a resposta.",
+          "Agora é sua vez. Uma resposta foi prometida e precisa ser acompanhada.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Primeiro veja qual é o problema. Depois junte informações. Converse com outras pessoas e leve uma proposta. Mais tarde, confira o que mudou.",
+        "example_visual": {
+          "kind": "history",
+          "block": 6,
+          "description": "Por exemplo: a rua está sem uma faixa para atravessar. Moradores anotam o lugar, conversam e apresentam o pedido. Depois acompanham a resposta.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "cidade-dos-direitos-29",
@@ -560,7 +1492,42 @@
       ],
       "feedback": "Cidadania reúne direitos, participação e respeito à diversidade. Garantias legais e práticas sociais precisam ser relacionadas.",
       "correction": "Cidadania reúne direitos, participação e respeito à diversidade. Garantias legais e práticas sociais precisam ser relacionadas.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+        "case": "A exposição reúne liberdade de crença, voto e educação.",
+        "simple": "Cidadania é viver com direitos e participar da vida em comunidade. Isso inclui respeitar as pessoas e ajudar a enfrentar os problemas.",
+        "example": "Por exemplo: a turma tem opiniões diferentes. Cada pessoa explica sua ideia e escuta a outra. É possível discordar com respeito.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Cidadania é viver com direitos e participar da comunidade.",
+          "Direitos políticos se ligam à participação nas decisões públicas."
+        ],
+        "lines": [
+          "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+          "Cidadania é viver com direitos e participar da vida em comunidade. Isso inclui respeitar as pessoas e ajudar a enfrentar os problemas.",
+          "Veja outro exemplo. Por exemplo: a turma tem opiniões diferentes. Cada pessoa explica sua ideia e escuta a outra. É possível discordar com respeito.",
+          "Agora é sua vez. A exposição reúne liberdade de crença, voto e educação.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Cidadania é viver com direitos e participar da vida em comunidade. Isso inclui respeitar as pessoas e ajudar a enfrentar os problemas.",
+        "example_visual": {
+          "kind": "history",
+          "block": 7,
+          "description": "Por exemplo: a turma tem opiniões diferentes. Cada pessoa explica sua ideia e escuta a outra. É possível discordar com respeito.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "cidade-dos-direitos-30",
@@ -578,7 +1545,41 @@
       ],
       "feedback": "Cidadania reúne direitos, participação e respeito à diversidade. Garantias legais e práticas sociais precisam ser relacionadas.",
       "correction": "Cidadania reúne direitos, participação e respeito à diversidade. Garantias legais e práticas sociais precisam ser relacionadas.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+        "case": "O grupo compara a lei com obstáculos observados no bairro.",
+        "simple": "Cidadania é viver com direitos e participar da vida em comunidade. Isso inclui respeitar as pessoas e ajudar a enfrentar os problemas.",
+        "example": "Por exemplo: a turma tem opiniões diferentes. Cada pessoa explica sua ideia e escuta a outra. É possível discordar com respeito.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Cidadania é viver com direitos e participar da comunidade."
+        ],
+        "lines": [
+          "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+          "Cidadania é viver com direitos e participar da vida em comunidade. Isso inclui respeitar as pessoas e ajudar a enfrentar os problemas.",
+          "Veja outro exemplo. Por exemplo: a turma tem opiniões diferentes. Cada pessoa explica sua ideia e escuta a outra. É possível discordar com respeito.",
+          "Agora é sua vez. O grupo compara a lei com obstáculos observados no bairro.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Cidadania é viver com direitos e participar da vida em comunidade. Isso inclui respeitar as pessoas e ajudar a enfrentar os problemas.",
+        "example_visual": {
+          "kind": "history",
+          "block": 7,
+          "description": "Por exemplo: a turma tem opiniões diferentes. Cada pessoa explica sua ideia e escuta a outra. É possível discordar com respeito.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "cidade-dos-direitos-31",
@@ -596,7 +1597,41 @@
       ],
       "feedback": "Cidadania reúne direitos, participação e respeito à diversidade. Garantias legais e práticas sociais precisam ser relacionadas.",
       "correction": "Cidadania reúne direitos, participação e respeito à diversidade. Garantias legais e práticas sociais precisam ser relacionadas.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+        "case": "Personagens discordam de uma proposta sem se ofender.",
+        "simple": "Cidadania é viver com direitos e participar da vida em comunidade. Isso inclui respeitar as pessoas e ajudar a enfrentar os problemas.",
+        "example": "Por exemplo: a turma tem opiniões diferentes. Cada pessoa explica sua ideia e escuta a outra. É possível discordar com respeito.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Cidadania é viver com direitos e participar da comunidade."
+        ],
+        "lines": [
+          "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+          "Cidadania é viver com direitos e participar da vida em comunidade. Isso inclui respeitar as pessoas e ajudar a enfrentar os problemas.",
+          "Veja outro exemplo. Por exemplo: a turma tem opiniões diferentes. Cada pessoa explica sua ideia e escuta a outra. É possível discordar com respeito.",
+          "Agora é sua vez. Personagens discordam de uma proposta sem se ofender.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Cidadania é viver com direitos e participar da vida em comunidade. Isso inclui respeitar as pessoas e ajudar a enfrentar os problemas.",
+        "example_visual": {
+          "kind": "history",
+          "block": 7,
+          "description": "Por exemplo: a turma tem opiniões diferentes. Cada pessoa explica sua ideia e escuta a outra. É possível discordar com respeito.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "cidade-dos-direitos-32",
@@ -614,7 +1649,41 @@
       ],
       "feedback": "Cidadania reúne direitos, participação e respeito à diversidade. Garantias legais e práticas sociais precisam ser relacionadas.",
       "correction": "Cidadania reúne direitos, participação e respeito à diversidade. Garantias legais e práticas sociais precisam ser relacionadas.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+        "case": "A cidade quer transformar as descobertas em participação.",
+        "simple": "Cidadania é viver com direitos e participar da vida em comunidade. Isso inclui respeitar as pessoas e ajudar a enfrentar os problemas.",
+        "example": "Por exemplo: a turma tem opiniões diferentes. Cada pessoa explica sua ideia e escuta a outra. É possível discordar com respeito.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Cidadania é viver com direitos e participar da comunidade."
+        ],
+        "lines": [
+          "Nossa turma está montando uma cidade de faz de conta. Queremos que as pessoas possam estudar, cuidar da saúde e viver com respeito. Vamos ajudar cada pessoa.",
+          "Cidadania é viver com direitos e participar da vida em comunidade. Isso inclui respeitar as pessoas e ajudar a enfrentar os problemas.",
+          "Veja outro exemplo. Por exemplo: a turma tem opiniões diferentes. Cada pessoa explica sua ideia e escuta a outra. É possível discordar com respeito.",
+          "Agora é sua vez. A cidade quer transformar as descobertas em participação.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Cidadania é viver com direitos e participar da vida em comunidade. Isso inclui respeitar as pessoas e ajudar a enfrentar os problemas.",
+        "example_visual": {
+          "kind": "history",
+          "block": 7,
+          "description": "Por exemplo: a turma tem opiniões diferentes. Cada pessoa explica sua ideia e escuta a outra. É possível discordar com respeito.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     }
   ],
   "questions": [
@@ -674,5 +1743,9 @@
         887
       ]
     ]
+  },
+  "presentation_revision": "visual-2-didatica-1",
+  "didatica": {
+    "summary": "Cidadania é viver com direitos e participar da vida em comunidade. Isso inclui respeitar as pessoas e ajudar a enfrentar os problemas."
   }
 }

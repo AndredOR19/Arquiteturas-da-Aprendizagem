@@ -52,7 +52,42 @@
       ],
       "feedback": "Temperatura descreve o estado térmico. Calor é energia em transferência por diferença de temperatura; espontaneamente, passa do corpo mais quente para o mais frio.",
       "correction": "Temperatura descreve o estado térmico. Calor é energia em transferência por diferença de temperatura; espontaneamente, passa do corpo mais quente para o mais frio.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+        "case": "Uma caneca está mais quente que a mão, sem contato real no jogo.",
+        "simple": "O termômetro mostra a temperatura. Quando dois objetos têm temperaturas diferentes, energia passa do mais quente para o mais frio. Essa passagem de energia se chama calor.",
+        "example": "Por exemplo: um copo está a 40 graus e o ar está a 20 graus. A energia passa do copo mais quente para o ar mais frio. Não toque em objetos quentes.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "A temperatura é o que medimos com o termômetro.",
+          "Térmico quer dizer ligado ao calor e à temperatura."
+        ],
+        "lines": [
+          "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+          "O termômetro mostra a temperatura. Quando dois objetos têm temperaturas diferentes, energia passa do mais quente para o mais frio. Essa passagem de energia se chama calor.",
+          "Veja outro exemplo. Por exemplo: um copo está a 40 graus e o ar está a 20 graus. A energia passa do copo mais quente para o ar mais frio. Não toque em objetos quentes.",
+          "Agora é sua vez. Uma caneca está mais quente que a mão, sem contato real no jogo.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. O termômetro mostra a temperatura. Quando dois objetos têm temperaturas diferentes, energia passa do mais quente para o mais frio. Essa passagem de energia se chama calor.",
+        "example_visual": {
+          "kind": "heat",
+          "block": 0,
+          "description": "Por exemplo: um copo está a 40 graus e o ar está a 20 graus. A energia passa do copo mais quente para o ar mais frio. Não toque em objetos quentes.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "oficina-do-calor-02",
@@ -70,7 +105,42 @@
       ],
       "feedback": "Temperatura descreve o estado térmico. Calor é energia em transferência por diferença de temperatura; espontaneamente, passa do corpo mais quente para o mais frio.",
       "correction": "Temperatura descreve o estado térmico. Calor é energia em transferência por diferença de temperatura; espontaneamente, passa do corpo mais quente para o mais frio.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+        "case": "O grupo quer registrar a temperatura de dois copos.",
+        "simple": "O termômetro mostra a temperatura. Quando dois objetos têm temperaturas diferentes, energia passa do mais quente para o mais frio. Essa passagem de energia se chama calor.",
+        "example": "Por exemplo: um copo está a 40 graus e o ar está a 20 graus. A energia passa do copo mais quente para o ar mais frio. Não toque em objetos quentes.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "A temperatura é o que medimos com o termômetro.",
+          "Térmico quer dizer ligado ao calor e à temperatura."
+        ],
+        "lines": [
+          "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+          "O termômetro mostra a temperatura. Quando dois objetos têm temperaturas diferentes, energia passa do mais quente para o mais frio. Essa passagem de energia se chama calor.",
+          "Veja outro exemplo. Por exemplo: um copo está a 40 graus e o ar está a 20 graus. A energia passa do copo mais quente para o ar mais frio. Não toque em objetos quentes.",
+          "Agora é sua vez. O grupo quer registrar a temperatura de dois copos.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. O termômetro mostra a temperatura. Quando dois objetos têm temperaturas diferentes, energia passa do mais quente para o mais frio. Essa passagem de energia se chama calor.",
+        "example_visual": {
+          "kind": "heat",
+          "block": 0,
+          "description": "Por exemplo: um copo está a 40 graus e o ar está a 20 graus. A energia passa do copo mais quente para o ar mais frio. Não toque em objetos quentes.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "oficina-do-calor-03",
@@ -88,7 +158,42 @@
       ],
       "feedback": "Temperatura descreve o estado térmico. Calor é energia em transferência por diferença de temperatura; espontaneamente, passa do corpo mais quente para o mais frio.",
       "correction": "Temperatura descreve o estado térmico. Calor é energia em transferência por diferença de temperatura; espontaneamente, passa do corpo mais quente para o mais frio.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+        "case": "O ar está mais quente que um cubo de gelo.",
+        "simple": "O termômetro mostra a temperatura. Quando dois objetos têm temperaturas diferentes, energia passa do mais quente para o mais frio. Essa passagem de energia se chama calor.",
+        "example": "Por exemplo: um copo está a 40 graus e o ar está a 20 graus. A energia passa do copo mais quente para o ar mais frio. Não toque em objetos quentes.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "A temperatura é o que medimos com o termômetro.",
+          "Térmico quer dizer ligado ao calor e à temperatura."
+        ],
+        "lines": [
+          "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+          "O termômetro mostra a temperatura. Quando dois objetos têm temperaturas diferentes, energia passa do mais quente para o mais frio. Essa passagem de energia se chama calor.",
+          "Veja outro exemplo. Por exemplo: um copo está a 40 graus e o ar está a 20 graus. A energia passa do copo mais quente para o ar mais frio. Não toque em objetos quentes.",
+          "Agora é sua vez. O ar está mais quente que um cubo de gelo.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. O termômetro mostra a temperatura. Quando dois objetos têm temperaturas diferentes, energia passa do mais quente para o mais frio. Essa passagem de energia se chama calor.",
+        "example_visual": {
+          "kind": "heat",
+          "block": 0,
+          "description": "Por exemplo: um copo está a 40 graus e o ar está a 20 graus. A energia passa do copo mais quente para o ar mais frio. Não toque em objetos quentes.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "oficina-do-calor-04",
@@ -106,7 +211,43 @@
       ],
       "feedback": "Temperatura descreve o estado térmico. Calor é energia em transferência por diferença de temperatura; espontaneamente, passa do corpo mais quente para o mais frio.",
       "correction": "Temperatura descreve o estado térmico. Calor é energia em transferência por diferença de temperatura; espontaneamente, passa do corpo mais quente para o mais frio.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+        "case": "Dois objetos atingiram a mesma temperatura no modelo.",
+        "simple": "O termômetro mostra a temperatura. Quando dois objetos têm temperaturas diferentes, energia passa do mais quente para o mais frio. Essa passagem de energia se chama calor.",
+        "example": "Por exemplo: um copo está a 40 graus e o ar está a 20 graus. A energia passa do copo mais quente para o ar mais frio. Não toque em objetos quentes.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "A temperatura é o que medimos com o termômetro.",
+          "Térmico quer dizer ligado ao calor e à temperatura.",
+          "Equilíbrio térmico acontece quando os corpos chegam à mesma temperatura."
+        ],
+        "lines": [
+          "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+          "O termômetro mostra a temperatura. Quando dois objetos têm temperaturas diferentes, energia passa do mais quente para o mais frio. Essa passagem de energia se chama calor.",
+          "Veja outro exemplo. Por exemplo: um copo está a 40 graus e o ar está a 20 graus. A energia passa do copo mais quente para o ar mais frio. Não toque em objetos quentes.",
+          "Agora é sua vez. Dois objetos atingiram a mesma temperatura no modelo.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. O termômetro mostra a temperatura. Quando dois objetos têm temperaturas diferentes, energia passa do mais quente para o mais frio. Essa passagem de energia se chama calor.",
+        "example_visual": {
+          "kind": "heat",
+          "block": 0,
+          "description": "Por exemplo: um copo está a 40 graus e o ar está a 20 graus. A energia passa do copo mais quente para o ar mais frio. Não toque em objetos quentes.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "oficina-do-calor-05",
@@ -124,7 +265,39 @@
       ],
       "feedback": "Na condução, energia se propaga por interações na matéria, sem transporte macroscópico do material. Metais costumam conduzir calor melhor que madeira ou plástico.",
       "correction": "Na condução, energia se propaga por interações na matéria, sem transporte macroscópico do material. Metais costumam conduzir calor melhor que madeira ou plástico.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+        "case": "No modelo, o calor se propaga ao longo de uma colher metálica.",
+        "simple": "Na condução, o calor passa pela matéria. Uma parte passa energia para outra. O metal costuma deixar o calor passar mais rápido que a madeira.",
+        "example": "Por exemplo: no desenho, uma ponta da colher de metal fica em água quente. A outra ponta também pode esquentar. O calor passa pelo metal.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+          "Na condução, o calor passa pela matéria. Uma parte passa energia para outra. O metal costuma deixar o calor passar mais rápido que a madeira.",
+          "Veja outro exemplo. Por exemplo: no desenho, uma ponta da colher de metal fica em água quente. A outra ponta também pode esquentar. O calor passa pelo metal.",
+          "Agora é sua vez. No modelo, o calor se propaga ao longo de uma colher metálica.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Na condução, o calor passa pela matéria. Uma parte passa energia para outra. O metal costuma deixar o calor passar mais rápido que a madeira.",
+        "example_visual": {
+          "kind": "heat",
+          "block": 1,
+          "description": "Por exemplo: no desenho, uma ponta da colher de metal fica em água quente. A outra ponta também pode esquentar. O calor passa pelo metal.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "oficina-do-calor-06",
@@ -142,7 +315,39 @@
       ],
       "feedback": "Na condução, energia se propaga por interações na matéria, sem transporte macroscópico do material. Metais costumam conduzir calor melhor que madeira ou plástico.",
       "correction": "Na condução, energia se propaga por interações na matéria, sem transporte macroscópico do material. Metais costumam conduzir calor melhor que madeira ou plástico.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+        "case": "A oficina precisa de material que transfira calor com facilidade.",
+        "simple": "Na condução, o calor passa pela matéria. Uma parte passa energia para outra. O metal costuma deixar o calor passar mais rápido que a madeira.",
+        "example": "Por exemplo: no desenho, uma ponta da colher de metal fica em água quente. A outra ponta também pode esquentar. O calor passa pelo metal.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [],
+        "lines": [
+          "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+          "Na condução, o calor passa pela matéria. Uma parte passa energia para outra. O metal costuma deixar o calor passar mais rápido que a madeira.",
+          "Veja outro exemplo. Por exemplo: no desenho, uma ponta da colher de metal fica em água quente. A outra ponta também pode esquentar. O calor passa pelo metal.",
+          "Agora é sua vez. A oficina precisa de material que transfira calor com facilidade.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Na condução, o calor passa pela matéria. Uma parte passa energia para outra. O metal costuma deixar o calor passar mais rápido que a madeira.",
+        "example_visual": {
+          "kind": "heat",
+          "block": 1,
+          "description": "Por exemplo: no desenho, uma ponta da colher de metal fica em água quente. A outra ponta também pode esquentar. O calor passa pelo metal.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "oficina-do-calor-07",
@@ -160,7 +365,41 @@
       ],
       "feedback": "Na condução, energia se propaga por interações na matéria, sem transporte macroscópico do material. Metais costumam conduzir calor melhor que madeira ou plástico.",
       "correction": "Na condução, energia se propaga por interações na matéria, sem transporte macroscópico do material. Metais costumam conduzir calor melhor que madeira ou plástico.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+        "case": "Dois blocos com temperaturas diferentes se encostam.",
+        "simple": "Na condução, o calor passa pela matéria. Uma parte passa energia para outra. O metal costuma deixar o calor passar mais rápido que a madeira.",
+        "example": "Por exemplo: no desenho, uma ponta da colher de metal fica em água quente. A outra ponta também pode esquentar. O calor passa pelo metal.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "A temperatura é o que medimos com o termômetro."
+        ],
+        "lines": [
+          "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+          "Na condução, o calor passa pela matéria. Uma parte passa energia para outra. O metal costuma deixar o calor passar mais rápido que a madeira.",
+          "Veja outro exemplo. Por exemplo: no desenho, uma ponta da colher de metal fica em água quente. A outra ponta também pode esquentar. O calor passa pelo metal.",
+          "Agora é sua vez. Dois blocos com temperaturas diferentes se encostam.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Na condução, o calor passa pela matéria. Uma parte passa energia para outra. O metal costuma deixar o calor passar mais rápido que a madeira.",
+        "example_visual": {
+          "kind": "heat",
+          "block": 1,
+          "description": "Por exemplo: no desenho, uma ponta da colher de metal fica em água quente. A outra ponta também pode esquentar. O calor passa pelo metal.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "oficina-do-calor-08",
@@ -178,7 +417,42 @@
       ],
       "feedback": "Na condução, energia se propaga por interações na matéria, sem transporte macroscópico do material. Metais costumam conduzir calor melhor que madeira ou plástico.",
       "correction": "Na condução, energia se propaga por interações na matéria, sem transporte macroscópico do material. Metais costumam conduzir calor melhor que madeira ou plástico.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+        "case": "A turma escolhe um material condutor para o fundo de uma panela.",
+        "simple": "Na condução, o calor passa pela matéria. Uma parte passa energia para outra. O metal costuma deixar o calor passar mais rápido que a madeira.",
+        "example": "Por exemplo: no desenho, uma ponta da colher de metal fica em água quente. A outra ponta também pode esquentar. O calor passa pelo metal.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Térmico quer dizer ligado ao calor e à temperatura.",
+          "Condutor é um material que deixa o calor passar com facilidade."
+        ],
+        "lines": [
+          "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+          "Na condução, o calor passa pela matéria. Uma parte passa energia para outra. O metal costuma deixar o calor passar mais rápido que a madeira.",
+          "Veja outro exemplo. Por exemplo: no desenho, uma ponta da colher de metal fica em água quente. A outra ponta também pode esquentar. O calor passa pelo metal.",
+          "Agora é sua vez. A turma escolhe um material condutor para o fundo de uma panela.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Na condução, o calor passa pela matéria. Uma parte passa energia para outra. O metal costuma deixar o calor passar mais rápido que a madeira.",
+        "example_visual": {
+          "kind": "heat",
+          "block": 1,
+          "description": "Por exemplo: no desenho, uma ponta da colher de metal fica em água quente. A outra ponta também pode esquentar. O calor passa pelo metal.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "oficina-do-calor-09",
@@ -196,7 +470,41 @@
       ],
       "feedback": "Isolantes reduzem a taxa de transferência de calor. Eles não impedem toda transferência nem produzem calor por si mesmos.",
       "correction": "Isolantes reduzem a taxa de transferência de calor. Eles não impedem toda transferência nem produzem calor por si mesmos.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+        "case": "A oficina quer reduzir o aquecimento do cabo da panela.",
+        "simple": "Um isolante faz o calor passar mais devagar. Ele ajuda a conservar a temperatura por mais tempo. Mas não impede toda a troca de calor.",
+        "example": "Por exemplo: uma caixa com uma camada de espuma demora mais para esquentar por dentro. A espuma faz a troca de calor ficar mais lenta.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Isolante é um material que faz o calor passar mais devagar."
+        ],
+        "lines": [
+          "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+          "Um isolante faz o calor passar mais devagar. Ele ajuda a conservar a temperatura por mais tempo. Mas não impede toda a troca de calor.",
+          "Veja outro exemplo. Por exemplo: uma caixa com uma camada de espuma demora mais para esquentar por dentro. A espuma faz a troca de calor ficar mais lenta.",
+          "Agora é sua vez. A oficina quer reduzir o aquecimento do cabo da panela.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Um isolante faz o calor passar mais devagar. Ele ajuda a conservar a temperatura por mais tempo. Mas não impede toda a troca de calor.",
+        "example_visual": {
+          "kind": "heat",
+          "block": 2,
+          "description": "Por exemplo: uma caixa com uma camada de espuma demora mais para esquentar por dentro. A espuma faz a troca de calor ficar mais lenta.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "oficina-do-calor-10",
@@ -214,7 +522,41 @@
       ],
       "feedback": "Isolantes reduzem a taxa de transferência de calor. Eles não impedem toda transferência nem produzem calor por si mesmos.",
       "correction": "Isolantes reduzem a taxa de transferência de calor. Eles não impedem toda transferência nem produzem calor por si mesmos.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+        "case": "O grupo deseja fazer demorar a entrada de calor numa caixa fria.",
+        "simple": "Um isolante faz o calor passar mais devagar. Ele ajuda a conservar a temperatura por mais tempo. Mas não impede toda a troca de calor.",
+        "example": "Por exemplo: uma caixa com uma camada de espuma demora mais para esquentar por dentro. A espuma faz a troca de calor ficar mais lenta.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Isolante é um material que faz o calor passar mais devagar."
+        ],
+        "lines": [
+          "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+          "Um isolante faz o calor passar mais devagar. Ele ajuda a conservar a temperatura por mais tempo. Mas não impede toda a troca de calor.",
+          "Veja outro exemplo. Por exemplo: uma caixa com uma camada de espuma demora mais para esquentar por dentro. A espuma faz a troca de calor ficar mais lenta.",
+          "Agora é sua vez. O grupo deseja fazer demorar a entrada de calor numa caixa fria.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Um isolante faz o calor passar mais devagar. Ele ajuda a conservar a temperatura por mais tempo. Mas não impede toda a troca de calor.",
+        "example_visual": {
+          "kind": "heat",
+          "block": 2,
+          "description": "Por exemplo: uma caixa com uma camada de espuma demora mais para esquentar por dentro. A espuma faz a troca de calor ficar mais lenta.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "oficina-do-calor-11",
@@ -232,7 +574,41 @@
       ],
       "feedback": "Isolantes reduzem a taxa de transferência de calor. Eles não impedem toda transferência nem produzem calor por si mesmos.",
       "correction": "Isolantes reduzem a taxa de transferência de calor. Eles não impedem toda transferência nem produzem calor por si mesmos.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+        "case": "Um cobertor ajuda a reduzir perdas de energia do corpo.",
+        "simple": "Um isolante faz o calor passar mais devagar. Ele ajuda a conservar a temperatura por mais tempo. Mas não impede toda a troca de calor.",
+        "example": "Por exemplo: uma caixa com uma camada de espuma demora mais para esquentar por dentro. A espuma faz a troca de calor ficar mais lenta.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Isolante é um material que faz o calor passar mais devagar."
+        ],
+        "lines": [
+          "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+          "Um isolante faz o calor passar mais devagar. Ele ajuda a conservar a temperatura por mais tempo. Mas não impede toda a troca de calor.",
+          "Veja outro exemplo. Por exemplo: uma caixa com uma camada de espuma demora mais para esquentar por dentro. A espuma faz a troca de calor ficar mais lenta.",
+          "Agora é sua vez. Um cobertor ajuda a reduzir perdas de energia do corpo.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Um isolante faz o calor passar mais devagar. Ele ajuda a conservar a temperatura por mais tempo. Mas não impede toda a troca de calor.",
+        "example_visual": {
+          "kind": "heat",
+          "block": 2,
+          "description": "Por exemplo: uma caixa com uma camada de espuma demora mais para esquentar por dentro. A espuma faz a troca de calor ficar mais lenta.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "oficina-do-calor-12",
@@ -250,7 +626,41 @@
       ],
       "feedback": "Isolantes reduzem a taxa de transferência de calor. Eles não impedem toda transferência nem produzem calor por si mesmos.",
       "correction": "Isolantes reduzem a taxa de transferência de calor. Eles não impedem toda transferência nem produzem calor por si mesmos.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+        "case": "Uma caixa isolada permaneceu tempo suficiente no ambiente.",
+        "simple": "Um isolante faz o calor passar mais devagar. Ele ajuda a conservar a temperatura por mais tempo. Mas não impede toda a troca de calor.",
+        "example": "Por exemplo: uma caixa com uma camada de espuma demora mais para esquentar por dentro. A espuma faz a troca de calor ficar mais lenta.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Isolante é um material que faz o calor passar mais devagar."
+        ],
+        "lines": [
+          "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+          "Um isolante faz o calor passar mais devagar. Ele ajuda a conservar a temperatura por mais tempo. Mas não impede toda a troca de calor.",
+          "Veja outro exemplo. Por exemplo: uma caixa com uma camada de espuma demora mais para esquentar por dentro. A espuma faz a troca de calor ficar mais lenta.",
+          "Agora é sua vez. Uma caixa isolada permaneceu tempo suficiente no ambiente.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Um isolante faz o calor passar mais devagar. Ele ajuda a conservar a temperatura por mais tempo. Mas não impede toda a troca de calor.",
+        "example_visual": {
+          "kind": "heat",
+          "block": 2,
+          "description": "Por exemplo: uma caixa com uma camada de espuma demora mais para esquentar por dentro. A espuma faz a troca de calor ficar mais lenta.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "oficina-do-calor-13",
@@ -268,7 +678,41 @@
       ],
       "feedback": "Convecção envolve movimento de porções de fluidos, como ar e água. Diferenças de densidade podem organizar correntes durante o aquecimento.",
       "correction": "Convecção envolve movimento de porções de fluidos, como ar e água. Diferenças de densidade podem organizar correntes durante o aquecimento.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+        "case": "No desenho, porções de água aquecida sobem no copo.",
+        "simple": "A água e o ar podem se mover e levar energia junto. Esse modo de passar calor se chama convecção.",
+        "example": "Por exemplo: no desenho, a água aquecida embaixo sobe. Outras partes da água descem. A água em movimento leva energia junto.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Fluido é um líquido ou um gás, como água ou ar."
+        ],
+        "lines": [
+          "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+          "A água e o ar podem se mover e levar energia junto. Esse modo de passar calor se chama convecção.",
+          "Veja outro exemplo. Por exemplo: no desenho, a água aquecida embaixo sobe. Outras partes da água descem. A água em movimento leva energia junto.",
+          "Agora é sua vez. No desenho, porções de água aquecida sobem no copo.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. A água e o ar podem se mover e levar energia junto. Esse modo de passar calor se chama convecção.",
+        "example_visual": {
+          "kind": "heat",
+          "block": 3,
+          "description": "Por exemplo: no desenho, a água aquecida embaixo sobe. Outras partes da água descem. A água em movimento leva energia junto.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "oficina-do-calor-14",
@@ -286,7 +730,41 @@
       ],
       "feedback": "Convecção envolve movimento de porções de fluidos, como ar e água. Diferenças de densidade podem organizar correntes durante o aquecimento.",
       "correction": "Convecção envolve movimento de porções de fluidos, como ar e água. Diferenças de densidade podem organizar correntes durante o aquecimento.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+        "case": "O modelo mostra circulação de ar numa sala aquecida.",
+        "simple": "A água e o ar podem se mover e levar energia junto. Esse modo de passar calor se chama convecção.",
+        "example": "Por exemplo: no desenho, a água aquecida embaixo sobe. Outras partes da água descem. A água em movimento leva energia junto.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Fluido é um líquido ou um gás, como água ou ar."
+        ],
+        "lines": [
+          "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+          "A água e o ar podem se mover e levar energia junto. Esse modo de passar calor se chama convecção.",
+          "Veja outro exemplo. Por exemplo: no desenho, a água aquecida embaixo sobe. Outras partes da água descem. A água em movimento leva energia junto.",
+          "Agora é sua vez. O modelo mostra circulação de ar numa sala aquecida.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. A água e o ar podem se mover e levar energia junto. Esse modo de passar calor se chama convecção.",
+        "example_visual": {
+          "kind": "heat",
+          "block": 3,
+          "description": "Por exemplo: no desenho, a água aquecida embaixo sobe. Outras partes da água descem. A água em movimento leva energia junto.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "oficina-do-calor-15",
@@ -304,7 +782,41 @@
       ],
       "feedback": "Convecção envolve movimento de porções de fluidos, como ar e água. Diferenças de densidade podem organizar correntes durante o aquecimento.",
       "correction": "Convecção envolve movimento de porções de fluidos, como ar e água. Diferenças de densidade podem organizar correntes durante o aquecimento.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+        "case": "O grupo procura materiais em que há correntes de convecção.",
+        "simple": "A água e o ar podem se mover e levar energia junto. Esse modo de passar calor se chama convecção.",
+        "example": "Por exemplo: no desenho, a água aquecida embaixo sobe. Outras partes da água descem. A água em movimento leva energia junto.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Fluido é um líquido ou um gás, como água ou ar."
+        ],
+        "lines": [
+          "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+          "A água e o ar podem se mover e levar energia junto. Esse modo de passar calor se chama convecção.",
+          "Veja outro exemplo. Por exemplo: no desenho, a água aquecida embaixo sobe. Outras partes da água descem. A água em movimento leva energia junto.",
+          "Agora é sua vez. O grupo procura materiais em que há correntes de convecção.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. A água e o ar podem se mover e levar energia junto. Esse modo de passar calor se chama convecção.",
+        "example_visual": {
+          "kind": "heat",
+          "block": 3,
+          "description": "Por exemplo: no desenho, a água aquecida embaixo sobe. Outras partes da água descem. A água em movimento leva energia junto.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "oficina-do-calor-16",
@@ -322,7 +834,41 @@
       ],
       "feedback": "Convecção envolve movimento de porções de fluidos, como ar e água. Diferenças de densidade podem organizar correntes durante o aquecimento.",
       "correction": "Convecção envolve movimento de porções de fluidos, como ar e água. Diferenças de densidade podem organizar correntes durante o aquecimento.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+        "case": "A turma precisa representar energia levada pelo movimento do fluido.",
+        "simple": "A água e o ar podem se mover e levar energia junto. Esse modo de passar calor se chama convecção.",
+        "example": "Por exemplo: no desenho, a água aquecida embaixo sobe. Outras partes da água descem. A água em movimento leva energia junto.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Fluido é um líquido ou um gás, como água ou ar."
+        ],
+        "lines": [
+          "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+          "A água e o ar podem se mover e levar energia junto. Esse modo de passar calor se chama convecção.",
+          "Veja outro exemplo. Por exemplo: no desenho, a água aquecida embaixo sobe. Outras partes da água descem. A água em movimento leva energia junto.",
+          "Agora é sua vez. A turma precisa representar energia levada pelo movimento do fluido.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. A água e o ar podem se mover e levar energia junto. Esse modo de passar calor se chama convecção.",
+        "example_visual": {
+          "kind": "heat",
+          "block": 3,
+          "description": "Por exemplo: no desenho, a água aquecida embaixo sobe. Outras partes da água descem. A água em movimento leva energia junto.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "oficina-do-calor-17",
@@ -340,7 +886,41 @@
       ],
       "feedback": "A radiação térmica transfere energia por ondas eletromagnéticas. Ela pode atravessar o vácuo e não exige contato entre os corpos.",
       "correction": "A radiação térmica transfere energia por ondas eletromagnéticas. Ela pode atravessar o vácuo e não exige contato entre os corpos.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+        "case": "Energia solar chega ao planeta através do espaço.",
+        "simple": "A energia do Sol chega até a Terra sem encostar nela. Ela vem por ondas. Esse modo de passar energia se chama radiação.",
+        "example": "Por exemplo: a luz do Sol atravessa o espaço e chega ao chão. Não precisa haver ar por todo o caminho.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Vácuo é um espaço sem matéria ou com muito pouca matéria."
+        ],
+        "lines": [
+          "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+          "A energia do Sol chega até a Terra sem encostar nela. Ela vem por ondas. Esse modo de passar energia se chama radiação.",
+          "Veja outro exemplo. Por exemplo: a luz do Sol atravessa o espaço e chega ao chão. Não precisa haver ar por todo o caminho.",
+          "Agora é sua vez. Energia solar chega ao planeta através do espaço.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. A energia do Sol chega até a Terra sem encostar nela. Ela vem por ondas. Esse modo de passar energia se chama radiação.",
+        "example_visual": {
+          "kind": "heat",
+          "block": 4,
+          "description": "Por exemplo: a luz do Sol atravessa o espaço e chega ao chão. Não precisa haver ar por todo o caminho.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "oficina-do-calor-18",
@@ -358,7 +938,41 @@
       ],
       "feedback": "A radiação térmica transfere energia por ondas eletromagnéticas. Ela pode atravessar o vácuo e não exige contato entre os corpos.",
       "correction": "A radiação térmica transfere energia por ondas eletromagnéticas. Ela pode atravessar o vácuo e não exige contato entre os corpos.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+        "case": "Um aparelho recebe energia térmica de uma fonte sem tocá-la.",
+        "simple": "A energia do Sol chega até a Terra sem encostar nela. Ela vem por ondas. Esse modo de passar energia se chama radiação.",
+        "example": "Por exemplo: a luz do Sol atravessa o espaço e chega ao chão. Não precisa haver ar por todo o caminho.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Vácuo é um espaço sem matéria ou com muito pouca matéria."
+        ],
+        "lines": [
+          "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+          "A energia do Sol chega até a Terra sem encostar nela. Ela vem por ondas. Esse modo de passar energia se chama radiação.",
+          "Veja outro exemplo. Por exemplo: a luz do Sol atravessa o espaço e chega ao chão. Não precisa haver ar por todo o caminho.",
+          "Agora é sua vez. Um aparelho recebe energia térmica de uma fonte sem tocá-la.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. A energia do Sol chega até a Terra sem encostar nela. Ela vem por ondas. Esse modo de passar energia se chama radiação.",
+        "example_visual": {
+          "kind": "heat",
+          "block": 4,
+          "description": "Por exemplo: a luz do Sol atravessa o espaço e chega ao chão. Não precisa haver ar por todo o caminho.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "oficina-do-calor-19",
@@ -376,7 +990,41 @@
       ],
       "feedback": "A radiação térmica transfere energia por ondas eletromagnéticas. Ela pode atravessar o vácuo e não exige contato entre os corpos.",
       "correction": "A radiação térmica transfere energia por ondas eletromagnéticas. Ela pode atravessar o vácuo e não exige contato entre os corpos.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+        "case": "A turma representa o espaço entre Terra e Sol.",
+        "simple": "A energia do Sol chega até a Terra sem encostar nela. Ela vem por ondas. Esse modo de passar energia se chama radiação.",
+        "example": "Por exemplo: a luz do Sol atravessa o espaço e chega ao chão. Não precisa haver ar por todo o caminho.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Vácuo é um espaço sem matéria ou com muito pouca matéria."
+        ],
+        "lines": [
+          "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+          "A energia do Sol chega até a Terra sem encostar nela. Ela vem por ondas. Esse modo de passar energia se chama radiação.",
+          "Veja outro exemplo. Por exemplo: a luz do Sol atravessa o espaço e chega ao chão. Não precisa haver ar por todo o caminho.",
+          "Agora é sua vez. A turma representa o espaço entre Terra e Sol.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. A energia do Sol chega até a Terra sem encostar nela. Ela vem por ondas. Esse modo de passar energia se chama radiação.",
+        "example_visual": {
+          "kind": "heat",
+          "block": 4,
+          "description": "Por exemplo: a luz do Sol atravessa o espaço e chega ao chão. Não precisa haver ar por todo o caminho.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "oficina-do-calor-20",
@@ -394,7 +1042,41 @@
       ],
       "feedback": "A radiação térmica transfere energia por ondas eletromagnéticas. Ela pode atravessar o vácuo e não exige contato entre os corpos.",
       "correction": "A radiação térmica transfere energia por ondas eletromagnéticas. Ela pode atravessar o vácuo e não exige contato entre os corpos.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+        "case": "Uma superfície adequada pode refletir parte da radiação que chega.",
+        "simple": "A energia do Sol chega até a Terra sem encostar nela. Ela vem por ondas. Esse modo de passar energia se chama radiação.",
+        "example": "Por exemplo: a luz do Sol atravessa o espaço e chega ao chão. Não precisa haver ar por todo o caminho.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Vácuo é um espaço sem matéria ou com muito pouca matéria."
+        ],
+        "lines": [
+          "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+          "A energia do Sol chega até a Terra sem encostar nela. Ela vem por ondas. Esse modo de passar energia se chama radiação.",
+          "Veja outro exemplo. Por exemplo: a luz do Sol atravessa o espaço e chega ao chão. Não precisa haver ar por todo o caminho.",
+          "Agora é sua vez. Uma superfície adequada pode refletir parte da radiação que chega.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. A energia do Sol chega até a Terra sem encostar nela. Ela vem por ondas. Esse modo de passar energia se chama radiação.",
+        "example_visual": {
+          "kind": "heat",
+          "block": 4,
+          "description": "Por exemplo: a luz do Sol atravessa o espaço e chega ao chão. Não precisa haver ar por todo o caminho.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "oficina-do-calor-21",
@@ -412,7 +1094,41 @@
       ],
       "feedback": "Uma garrafa térmica combina recursos para reduzir transferências. O vácuo entre paredes reduz condução e convecção; superfícies refletoras reduzem trocas por radiação; a tampa limita trocas pela abertura.",
       "correction": "Uma garrafa térmica combina recursos para reduzir transferências. O vácuo entre paredes reduz condução e convecção; superfícies refletoras reduzem trocas por radiação; a tampa limita trocas pela abertura.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+        "case": "O projeto reduz contato entre as paredes.",
+        "simple": "A garrafa térmica junta várias formas de diminuir a troca de calor. As paredes, a tampa e a parte que reflete a radiação trabalham juntas.",
+        "example": "Por exemplo: uma caixa bem isolada ainda tem uma abertura. Colocar a tampa ajuda. Só cuidar da parede da caixa não é suficiente.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Vácuo é um espaço sem matéria ou com muito pouca matéria."
+        ],
+        "lines": [
+          "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+          "A garrafa térmica junta várias formas de diminuir a troca de calor. As paredes, a tampa e a parte que reflete a radiação trabalham juntas.",
+          "Veja outro exemplo. Por exemplo: uma caixa bem isolada ainda tem uma abertura. Colocar a tampa ajuda. Só cuidar da parede da caixa não é suficiente.",
+          "Agora é sua vez. O projeto reduz contato entre as paredes.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. A garrafa térmica junta várias formas de diminuir a troca de calor. As paredes, a tampa e a parte que reflete a radiação trabalham juntas.",
+        "example_visual": {
+          "kind": "heat",
+          "block": 5,
+          "description": "Por exemplo: uma caixa bem isolada ainda tem uma abertura. Colocar a tampa ajuda. Só cuidar da parede da caixa não é suficiente.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "oficina-do-calor-22",
@@ -430,7 +1146,41 @@
       ],
       "feedback": "Uma garrafa térmica combina recursos para reduzir transferências. O vácuo entre paredes reduz condução e convecção; superfícies refletoras reduzem trocas por radiação; a tampa limita trocas pela abertura.",
       "correction": "Uma garrafa térmica combina recursos para reduzir transferências. O vácuo entre paredes reduz condução e convecção; superfícies refletoras reduzem trocas por radiação; a tampa limita trocas pela abertura.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+        "case": "O revestimento reflete parte da radiação térmica.",
+        "simple": "A garrafa térmica junta várias formas de diminuir a troca de calor. As paredes, a tampa e a parte que reflete a radiação trabalham juntas.",
+        "example": "Por exemplo: uma caixa bem isolada ainda tem uma abertura. Colocar a tampa ajuda. Só cuidar da parede da caixa não é suficiente.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Vácuo é um espaço sem matéria ou com muito pouca matéria."
+        ],
+        "lines": [
+          "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+          "A garrafa térmica junta várias formas de diminuir a troca de calor. As paredes, a tampa e a parte que reflete a radiação trabalham juntas.",
+          "Veja outro exemplo. Por exemplo: uma caixa bem isolada ainda tem uma abertura. Colocar a tampa ajuda. Só cuidar da parede da caixa não é suficiente.",
+          "Agora é sua vez. O revestimento reflete parte da radiação térmica.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. A garrafa térmica junta várias formas de diminuir a troca de calor. As paredes, a tampa e a parte que reflete a radiação trabalham juntas.",
+        "example_visual": {
+          "kind": "heat",
+          "block": 5,
+          "description": "Por exemplo: uma caixa bem isolada ainda tem uma abertura. Colocar a tampa ajuda. Só cuidar da parede da caixa não é suficiente.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "oficina-do-calor-23",
@@ -448,7 +1198,41 @@
       ],
       "feedback": "Uma garrafa térmica combina recursos para reduzir transferências. O vácuo entre paredes reduz condução e convecção; superfícies refletoras reduzem trocas por radiação; a tampa limita trocas pela abertura.",
       "correction": "Uma garrafa térmica combina recursos para reduzir transferências. O vácuo entre paredes reduz condução e convecção; superfícies refletoras reduzem trocas por radiação; a tampa limita trocas pela abertura.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+        "case": "Uma abertura deixa o conteúdo trocar energia com o ambiente.",
+        "simple": "A garrafa térmica junta várias formas de diminuir a troca de calor. As paredes, a tampa e a parte que reflete a radiação trabalham juntas.",
+        "example": "Por exemplo: uma caixa bem isolada ainda tem uma abertura. Colocar a tampa ajuda. Só cuidar da parede da caixa não é suficiente.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Vácuo é um espaço sem matéria ou com muito pouca matéria."
+        ],
+        "lines": [
+          "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+          "A garrafa térmica junta várias formas de diminuir a troca de calor. As paredes, a tampa e a parte que reflete a radiação trabalham juntas.",
+          "Veja outro exemplo. Por exemplo: uma caixa bem isolada ainda tem uma abertura. Colocar a tampa ajuda. Só cuidar da parede da caixa não é suficiente.",
+          "Agora é sua vez. Uma abertura deixa o conteúdo trocar energia com o ambiente.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. A garrafa térmica junta várias formas de diminuir a troca de calor. As paredes, a tampa e a parte que reflete a radiação trabalham juntas.",
+        "example_visual": {
+          "kind": "heat",
+          "block": 5,
+          "description": "Por exemplo: uma caixa bem isolada ainda tem uma abertura. Colocar a tampa ajuda. Só cuidar da parede da caixa não é suficiente.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "oficina-do-calor-24",
@@ -466,7 +1250,41 @@
       ],
       "feedback": "Uma garrafa térmica combina recursos para reduzir transferências. O vácuo entre paredes reduz condução e convecção; superfícies refletoras reduzem trocas por radiação; a tampa limita trocas pela abertura.",
       "correction": "Uma garrafa térmica combina recursos para reduzir transferências. O vácuo entre paredes reduz condução e convecção; superfícies refletoras reduzem trocas por radiação; a tampa limita trocas pela abertura.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+        "case": "Uma única peça não resolve todas as formas de transferência.",
+        "simple": "A garrafa térmica junta várias formas de diminuir a troca de calor. As paredes, a tampa e a parte que reflete a radiação trabalham juntas.",
+        "example": "Por exemplo: uma caixa bem isolada ainda tem uma abertura. Colocar a tampa ajuda. Só cuidar da parede da caixa não é suficiente.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Vácuo é um espaço sem matéria ou com muito pouca matéria."
+        ],
+        "lines": [
+          "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+          "A garrafa térmica junta várias formas de diminuir a troca de calor. As paredes, a tampa e a parte que reflete a radiação trabalham juntas.",
+          "Veja outro exemplo. Por exemplo: uma caixa bem isolada ainda tem uma abertura. Colocar a tampa ajuda. Só cuidar da parede da caixa não é suficiente.",
+          "Agora é sua vez. Uma única peça não resolve todas as formas de transferência.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. A garrafa térmica junta várias formas de diminuir a troca de calor. As paredes, a tampa e a parte que reflete a radiação trabalham juntas.",
+        "example_visual": {
+          "kind": "heat",
+          "block": 5,
+          "description": "Por exemplo: uma caixa bem isolada ainda tem uma abertura. Colocar a tampa ajuda. Só cuidar da parede da caixa não é suficiente.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "oficina-do-calor-25",
@@ -484,7 +1302,41 @@
       ],
       "feedback": "Uma comparação justa muda uma variável de cada vez e mantém as demais semelhantes. Registre condições, tempo e temperatura sem realizar aquecimento perigoso.",
       "correction": "Uma comparação justa muda uma variável de cada vez e mantém as demais semelhantes. Registre condições, tempo e temperatura sem realizar aquecimento perigoso.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+        "case": "O grupo compara coberturas diferentes em copos iguais.",
+        "simple": "Para comparar dois materiais, mude uma coisa de cada vez. Deixe o resto parecido. Assim fica mais fácil entender o que fez diferença.",
+        "example": "Por exemplo: quero comparar duas capas. Uso copos iguais, o mesmo tempo e a mesma temperatura no começo. Mudo apenas a capa.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "A temperatura é o que medimos com o termômetro."
+        ],
+        "lines": [
+          "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+          "Para comparar dois materiais, mude uma coisa de cada vez. Deixe o resto parecido. Assim fica mais fácil entender o que fez diferença.",
+          "Veja outro exemplo. Por exemplo: quero comparar duas capas. Uso copos iguais, o mesmo tempo e a mesma temperatura no começo. Mudo apenas a capa.",
+          "Agora é sua vez. O grupo compara coberturas diferentes em copos iguais.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Para comparar dois materiais, mude uma coisa de cada vez. Deixe o resto parecido. Assim fica mais fácil entender o que fez diferença.",
+        "example_visual": {
+          "kind": "heat",
+          "block": 6,
+          "description": "Por exemplo: quero comparar duas capas. Uso copos iguais, o mesmo tempo e a mesma temperatura no começo. Mudo apenas a capa.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "oficina-do-calor-26",
@@ -502,7 +1354,41 @@
       ],
       "feedback": "Uma comparação justa muda uma variável de cada vez e mantém as demais semelhantes. Registre condições, tempo e temperatura sem realizar aquecimento perigoso.",
       "correction": "Uma comparação justa muda uma variável de cada vez e mantém as demais semelhantes. Registre condições, tempo e temperatura sem realizar aquecimento perigoso.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+        "case": "Um copo começou muito mais quente que o outro.",
+        "simple": "Para comparar dois materiais, mude uma coisa de cada vez. Deixe o resto parecido. Assim fica mais fácil entender o que fez diferença.",
+        "example": "Por exemplo: quero comparar duas capas. Uso copos iguais, o mesmo tempo e a mesma temperatura no começo. Mudo apenas a capa.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "A temperatura é o que medimos com o termômetro."
+        ],
+        "lines": [
+          "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+          "Para comparar dois materiais, mude uma coisa de cada vez. Deixe o resto parecido. Assim fica mais fácil entender o que fez diferença.",
+          "Veja outro exemplo. Por exemplo: quero comparar duas capas. Uso copos iguais, o mesmo tempo e a mesma temperatura no começo. Mudo apenas a capa.",
+          "Agora é sua vez. Um copo começou muito mais quente que o outro.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Para comparar dois materiais, mude uma coisa de cada vez. Deixe o resto parecido. Assim fica mais fácil entender o que fez diferença.",
+        "example_visual": {
+          "kind": "heat",
+          "block": 6,
+          "description": "Por exemplo: quero comparar duas capas. Uso copos iguais, o mesmo tempo e a mesma temperatura no começo. Mudo apenas a capa.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "oficina-do-calor-27",
@@ -520,7 +1406,41 @@
       ],
       "feedback": "Uma comparação justa muda uma variável de cada vez e mantém as demais semelhantes. Registre condições, tempo e temperatura sem realizar aquecimento perigoso.",
       "correction": "Uma comparação justa muda uma variável de cada vez e mantém as demais semelhantes. Registre condições, tempo e temperatura sem realizar aquecimento perigoso.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+        "case": "Dois copos foram medidos após intervalos diferentes.",
+        "simple": "Para comparar dois materiais, mude uma coisa de cada vez. Deixe o resto parecido. Assim fica mais fácil entender o que fez diferença.",
+        "example": "Por exemplo: quero comparar duas capas. Uso copos iguais, o mesmo tempo e a mesma temperatura no começo. Mudo apenas a capa.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "A temperatura é o que medimos com o termômetro."
+        ],
+        "lines": [
+          "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+          "Para comparar dois materiais, mude uma coisa de cada vez. Deixe o resto parecido. Assim fica mais fácil entender o que fez diferença.",
+          "Veja outro exemplo. Por exemplo: quero comparar duas capas. Uso copos iguais, o mesmo tempo e a mesma temperatura no começo. Mudo apenas a capa.",
+          "Agora é sua vez. Dois copos foram medidos após intervalos diferentes.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Para comparar dois materiais, mude uma coisa de cada vez. Deixe o resto parecido. Assim fica mais fácil entender o que fez diferença.",
+        "example_visual": {
+          "kind": "heat",
+          "block": 6,
+          "description": "Por exemplo: quero comparar duas capas. Uso copos iguais, o mesmo tempo e a mesma temperatura no começo. Mudo apenas a capa.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "oficina-do-calor-28",
@@ -538,7 +1458,41 @@
       ],
       "feedback": "Uma comparação justa muda uma variável de cada vez e mantém as demais semelhantes. Registre condições, tempo e temperatura sem realizar aquecimento perigoso.",
       "correction": "Uma comparação justa muda uma variável de cada vez e mantém as demais semelhantes. Registre condições, tempo e temperatura sem realizar aquecimento perigoso.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+        "case": "O grupo precisa sustentar a comparação.",
+        "simple": "Para comparar dois materiais, mude uma coisa de cada vez. Deixe o resto parecido. Assim fica mais fácil entender o que fez diferença.",
+        "example": "Por exemplo: quero comparar duas capas. Uso copos iguais, o mesmo tempo e a mesma temperatura no começo. Mudo apenas a capa.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "A temperatura é o que medimos com o termômetro."
+        ],
+        "lines": [
+          "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+          "Para comparar dois materiais, mude uma coisa de cada vez. Deixe o resto parecido. Assim fica mais fácil entender o que fez diferença.",
+          "Veja outro exemplo. Por exemplo: quero comparar duas capas. Uso copos iguais, o mesmo tempo e a mesma temperatura no começo. Mudo apenas a capa.",
+          "Agora é sua vez. O grupo precisa sustentar a comparação.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Para comparar dois materiais, mude uma coisa de cada vez. Deixe o resto parecido. Assim fica mais fácil entender o que fez diferença.",
+        "example_visual": {
+          "kind": "heat",
+          "block": 6,
+          "description": "Por exemplo: quero comparar duas capas. Uso copos iguais, o mesmo tempo e a mesma temperatura no começo. Mudo apenas a capa.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "oficina-do-calor-29",
@@ -556,7 +1510,42 @@
       ],
       "feedback": "Escolha um material a partir da função e das evidências. Um bom condutor é útil para transferir energia; um isolante, para retardar a troca. Nenhum material é a melhor escolha para tudo.",
       "correction": "Escolha um material a partir da função e das evidências. Um bom condutor é útil para transferir energia; um isolante, para retardar a troca. Nenhum material é a melhor escolha para tudo.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+        "case": "Uma peça deve facilitar a transferência de calor.",
+        "simple": "Escolha o material pensando no que a peça precisa fazer. Para o calor passar rápido, use um bom condutor. Para passar devagar, use um isolante.",
+        "example": "Por exemplo: o corpo da panela pode ser de metal para deixar o calor passar. O cabo pode ter material isolante para passar menos calor para a mão.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Condutor é um material que deixa o calor passar com facilidade.",
+          "Isolante é um material que faz o calor passar mais devagar."
+        ],
+        "lines": [
+          "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+          "Escolha o material pensando no que a peça precisa fazer. Para o calor passar rápido, use um bom condutor. Para passar devagar, use um isolante.",
+          "Veja outro exemplo. Por exemplo: o corpo da panela pode ser de metal para deixar o calor passar. O cabo pode ter material isolante para passar menos calor para a mão.",
+          "Agora é sua vez. Uma peça deve facilitar a transferência de calor.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Escolha o material pensando no que a peça precisa fazer. Para o calor passar rápido, use um bom condutor. Para passar devagar, use um isolante.",
+        "example_visual": {
+          "kind": "heat",
+          "block": 7,
+          "description": "Por exemplo: o corpo da panela pode ser de metal para deixar o calor passar. O cabo pode ter material isolante para passar menos calor para a mão.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "oficina-do-calor-30",
@@ -574,7 +1563,42 @@
       ],
       "feedback": "Escolha um material a partir da função e das evidências. Um bom condutor é útil para transferir energia; um isolante, para retardar a troca. Nenhum material é a melhor escolha para tudo.",
       "correction": "Escolha um material a partir da função e das evidências. Um bom condutor é útil para transferir energia; um isolante, para retardar a troca. Nenhum material é a melhor escolha para tudo.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+        "case": "Uma caixa deve fazer demorar o aquecimento do conteúdo frio.",
+        "simple": "Escolha o material pensando no que a peça precisa fazer. Para o calor passar rápido, use um bom condutor. Para passar devagar, use um isolante.",
+        "example": "Por exemplo: o corpo da panela pode ser de metal para deixar o calor passar. O cabo pode ter material isolante para passar menos calor para a mão.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Condutor é um material que deixa o calor passar com facilidade.",
+          "Isolante é um material que faz o calor passar mais devagar."
+        ],
+        "lines": [
+          "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+          "Escolha o material pensando no que a peça precisa fazer. Para o calor passar rápido, use um bom condutor. Para passar devagar, use um isolante.",
+          "Veja outro exemplo. Por exemplo: o corpo da panela pode ser de metal para deixar o calor passar. O cabo pode ter material isolante para passar menos calor para a mão.",
+          "Agora é sua vez. Uma caixa deve fazer demorar o aquecimento do conteúdo frio.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Escolha o material pensando no que a peça precisa fazer. Para o calor passar rápido, use um bom condutor. Para passar devagar, use um isolante.",
+        "example_visual": {
+          "kind": "heat",
+          "block": 7,
+          "description": "Por exemplo: o corpo da panela pode ser de metal para deixar o calor passar. O cabo pode ter material isolante para passar menos calor para a mão.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "oficina-do-calor-31",
@@ -592,7 +1616,43 @@
       ],
       "feedback": "Escolha um material a partir da função e das evidências. Um bom condutor é útil para transferir energia; um isolante, para retardar a troca. Nenhum material é a melhor escolha para tudo.",
       "correction": "Escolha um material a partir da função e das evidências. Um bom condutor é útil para transferir energia; um isolante, para retardar a troca. Nenhum material é a melhor escolha para tudo.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+        "case": "O resultado não correspondeu ao previsto.",
+        "simple": "Escolha o material pensando no que a peça precisa fazer. Para o calor passar rápido, use um bom condutor. Para passar devagar, use um isolante.",
+        "example": "Por exemplo: o corpo da panela pode ser de metal para deixar o calor passar. O cabo pode ter material isolante para passar menos calor para a mão.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Condutor é um material que deixa o calor passar com facilidade.",
+          "Isolante é um material que faz o calor passar mais devagar.",
+          "Hipótese é uma ideia que ainda vamos conferir."
+        ],
+        "lines": [
+          "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+          "Escolha o material pensando no que a peça precisa fazer. Para o calor passar rápido, use um bom condutor. Para passar devagar, use um isolante.",
+          "Veja outro exemplo. Por exemplo: o corpo da panela pode ser de metal para deixar o calor passar. O cabo pode ter material isolante para passar menos calor para a mão.",
+          "Agora é sua vez. O resultado não correspondeu ao previsto.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Escolha o material pensando no que a peça precisa fazer. Para o calor passar rápido, use um bom condutor. Para passar devagar, use um isolante.",
+        "example_visual": {
+          "kind": "heat",
+          "block": 7,
+          "description": "Por exemplo: o corpo da panela pode ser de metal para deixar o calor passar. O cabo pode ter material isolante para passar menos calor para a mão.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     },
     {
       "id": "oficina-do-calor-32",
@@ -610,7 +1670,42 @@
       ],
       "feedback": "Escolha um material a partir da função e das evidências. Um bom condutor é útil para transferir energia; um isolante, para retardar a troca. Nenhum material é a melhor escolha para tudo.",
       "correction": "Escolha um material a partir da função e das evidências. Um bom condutor é útil para transferir energia; um isolante, para retardar a troca. Nenhum material é a melhor escolha para tudo.",
-      "visual": {}
+      "visual": {},
+      "didatica": {
+        "context": "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+        "case": "O mural reúne os três modos de passagem.",
+        "simple": "Escolha o material pensando no que a peça precisa fazer. Para o calor passar rápido, use um bom condutor. Para passar devagar, use um isolante.",
+        "example": "Por exemplo: o corpo da panela pode ser de metal para deixar o calor passar. O cabo pode ter material isolante para passar menos calor para a mão.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Condutor é um material que deixa o calor passar com facilidade.",
+          "Isolante é um material que faz o calor passar mais devagar."
+        ],
+        "lines": [
+          "Vamos ajudar uma oficina da escola a escolher materiais. Alguns deixam o calor passar mais rápido. Outros fazem essa passagem ficar mais lenta. Tudo aqui é um modelo no jogo.",
+          "Escolha o material pensando no que a peça precisa fazer. Para o calor passar rápido, use um bom condutor. Para passar devagar, use um isolante.",
+          "Veja outro exemplo. Por exemplo: o corpo da panela pode ser de metal para deixar o calor passar. O cabo pode ter material isolante para passar menos calor para a mão.",
+          "Agora é sua vez. O mural reúne os três modos de passagem.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Escolha o material pensando no que a peça precisa fazer. Para o calor passar rápido, use um bom condutor. Para passar devagar, use um isolante.",
+        "example_visual": {
+          "kind": "heat",
+          "block": 7,
+          "description": "Por exemplo: o corpo da panela pode ser de metal para deixar o calor passar. O cabo pode ter material isolante para passar menos calor para a mão.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
+      }
     }
   ],
   "questions": [
@@ -670,5 +1765,9 @@
         887
       ]
     ]
+  },
+  "presentation_revision": "visual-2-didatica-1",
+  "didatica": {
+    "summary": "Escolha o material pensando no que a peça precisa fazer. Para o calor passar rápido, use um bom condutor. Para passar devagar, use um isolante."
   }
 }

@@ -56,6 +56,41 @@
         "total": 24,
         "parts": 4,
         "answer": 24
+      },
+      "didatica": {
+        "context": "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+        "case": "O plano de estudo tem 24 minutos ao todo. Antes de separar etapas, encontre o total.",
+        "simple": "O total é o tempo todo, antes de separar as tarefas. Primeiro veja quanto tempo temos. Depois podemos dividir esse tempo.",
+        "example": "Por exemplo: tenho 20 minutos para estudar. Ainda não separei as tarefas. O tempo todo, ou total, é 20 minutos.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Min é a forma curta de escrever minutos.",
+          "Total é tudo o que temos antes de dividir."
+        ],
+        "lines": [
+          "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+          "O total é o tempo todo, antes de separar as tarefas. Primeiro veja quanto tempo temos. Depois podemos dividir esse tempo.",
+          "Veja outro exemplo. Por exemplo: tenho 20 minutos para estudar. Ainda não separei as tarefas. O tempo todo, ou total, é 20 minutos.",
+          "Agora é sua vez. O plano de estudo tem 24 minutos ao todo. Antes de separar etapas, encontre o total.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. O total é o tempo todo, antes de separar as tarefas. Primeiro veja quanto tempo temos. Depois podemos dividir esse tempo.",
+        "example_visual": {
+          "kind": "math",
+          "block": 0,
+          "description": "Por exemplo: tenho 20 minutos para estudar. Ainda não separei as tarefas. O tempo todo, ou total, é 20 minutos.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
       }
     },
     {
@@ -78,6 +113,41 @@
         "total": 32,
         "parts": 4,
         "answer": 32
+      },
+      "didatica": {
+        "context": "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+        "case": "O plano de estudo tem 32 minutos ao todo. Antes de separar etapas, encontre o total.",
+        "simple": "O total é o tempo todo, antes de separar as tarefas. Primeiro veja quanto tempo temos. Depois podemos dividir esse tempo.",
+        "example": "Por exemplo: tenho 20 minutos para estudar. Ainda não separei as tarefas. O tempo todo, ou total, é 20 minutos.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Min é a forma curta de escrever minutos.",
+          "Total é tudo o que temos antes de dividir."
+        ],
+        "lines": [
+          "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+          "O total é o tempo todo, antes de separar as tarefas. Primeiro veja quanto tempo temos. Depois podemos dividir esse tempo.",
+          "Veja outro exemplo. Por exemplo: tenho 20 minutos para estudar. Ainda não separei as tarefas. O tempo todo, ou total, é 20 minutos.",
+          "Agora é sua vez. O plano de estudo tem 32 minutos ao todo. Antes de separar etapas, encontre o total.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. O total é o tempo todo, antes de separar as tarefas. Primeiro veja quanto tempo temos. Depois podemos dividir esse tempo.",
+        "example_visual": {
+          "kind": "math",
+          "block": 0,
+          "description": "Por exemplo: tenho 20 minutos para estudar. Ainda não separei as tarefas. O tempo todo, ou total, é 20 minutos.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
       }
     },
     {
@@ -100,6 +170,41 @@
         "total": 40,
         "parts": 4,
         "answer": 40
+      },
+      "didatica": {
+        "context": "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+        "case": "O plano de estudo tem 40 minutos ao todo. Antes de separar etapas, encontre o total.",
+        "simple": "O total é o tempo todo, antes de separar as tarefas. Primeiro veja quanto tempo temos. Depois podemos dividir esse tempo.",
+        "example": "Por exemplo: tenho 20 minutos para estudar. Ainda não separei as tarefas. O tempo todo, ou total, é 20 minutos.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Min é a forma curta de escrever minutos.",
+          "Total é tudo o que temos antes de dividir."
+        ],
+        "lines": [
+          "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+          "O total é o tempo todo, antes de separar as tarefas. Primeiro veja quanto tempo temos. Depois podemos dividir esse tempo.",
+          "Veja outro exemplo. Por exemplo: tenho 20 minutos para estudar. Ainda não separei as tarefas. O tempo todo, ou total, é 20 minutos.",
+          "Agora é sua vez. O plano de estudo tem 40 minutos ao todo. Antes de separar etapas, encontre o total.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. O total é o tempo todo, antes de separar as tarefas. Primeiro veja quanto tempo temos. Depois podemos dividir esse tempo.",
+        "example_visual": {
+          "kind": "math",
+          "block": 0,
+          "description": "Por exemplo: tenho 20 minutos para estudar. Ainda não separei as tarefas. O tempo todo, ou total, é 20 minutos.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
       }
     },
     {
@@ -122,6 +227,41 @@
         "total": 48,
         "parts": 4,
         "answer": 48
+      },
+      "didatica": {
+        "context": "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+        "case": "O plano de estudo tem 48 minutos ao todo. Antes de separar etapas, encontre o total.",
+        "simple": "O total é o tempo todo, antes de separar as tarefas. Primeiro veja quanto tempo temos. Depois podemos dividir esse tempo.",
+        "example": "Por exemplo: tenho 20 minutos para estudar. Ainda não separei as tarefas. O tempo todo, ou total, é 20 minutos.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Min é a forma curta de escrever minutos.",
+          "Total é tudo o que temos antes de dividir."
+        ],
+        "lines": [
+          "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+          "O total é o tempo todo, antes de separar as tarefas. Primeiro veja quanto tempo temos. Depois podemos dividir esse tempo.",
+          "Veja outro exemplo. Por exemplo: tenho 20 minutos para estudar. Ainda não separei as tarefas. O tempo todo, ou total, é 20 minutos.",
+          "Agora é sua vez. O plano de estudo tem 48 minutos ao todo. Antes de separar etapas, encontre o total.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. O total é o tempo todo, antes de separar as tarefas. Primeiro veja quanto tempo temos. Depois podemos dividir esse tempo.",
+        "example_visual": {
+          "kind": "math",
+          "block": 0,
+          "description": "Por exemplo: tenho 20 minutos para estudar. Ainda não separei as tarefas. O tempo todo, ou total, é 20 minutos.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
       }
     },
     {
@@ -144,6 +284,42 @@
         "total": 24,
         "parts": 4,
         "answer": 12
+      },
+      "didatica": {
+        "context": "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+        "case": "Uma pessoa do jogo separa metade de 24 minutos para leitura.",
+        "simple": "Metade é uma de duas partes iguais. Para achar a metade, divida o tempo por 2. As duas partes precisam ter o mesmo tamanho.",
+        "example": "Por exemplo: tenho 20 minutos e quero duas partes iguais. Faço 20 dividido por 2. Cada parte fica com 10 minutos. Dez mais dez dá vinte.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Min é a forma curta de escrever minutos.",
+          "Total é tudo o que temos antes de dividir.",
+          "Metade é uma de duas partes iguais."
+        ],
+        "lines": [
+          "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+          "Metade é uma de duas partes iguais. Para achar a metade, divida o tempo por 2. As duas partes precisam ter o mesmo tamanho.",
+          "Veja outro exemplo. Por exemplo: tenho 20 minutos e quero duas partes iguais. Faço 20 dividido por 2. Cada parte fica com 10 minutos. Dez mais dez dá vinte.",
+          "Agora é sua vez. Uma pessoa do jogo separa metade de 24 minutos para leitura.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Metade é uma de duas partes iguais. Para achar a metade, divida o tempo por 2. As duas partes precisam ter o mesmo tamanho.",
+        "example_visual": {
+          "kind": "math",
+          "block": 1,
+          "description": "Por exemplo: tenho 20 minutos e quero duas partes iguais. Faço 20 dividido por 2. Cada parte fica com 10 minutos. Dez mais dez dá vinte.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
       }
     },
     {
@@ -166,6 +342,42 @@
         "total": 32,
         "parts": 4,
         "answer": 16
+      },
+      "didatica": {
+        "context": "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+        "case": "Uma pessoa do jogo separa metade de 32 minutos para leitura.",
+        "simple": "Metade é uma de duas partes iguais. Para achar a metade, divida o tempo por 2. As duas partes precisam ter o mesmo tamanho.",
+        "example": "Por exemplo: tenho 20 minutos e quero duas partes iguais. Faço 20 dividido por 2. Cada parte fica com 10 minutos. Dez mais dez dá vinte.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Min é a forma curta de escrever minutos.",
+          "Total é tudo o que temos antes de dividir.",
+          "Metade é uma de duas partes iguais."
+        ],
+        "lines": [
+          "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+          "Metade é uma de duas partes iguais. Para achar a metade, divida o tempo por 2. As duas partes precisam ter o mesmo tamanho.",
+          "Veja outro exemplo. Por exemplo: tenho 20 minutos e quero duas partes iguais. Faço 20 dividido por 2. Cada parte fica com 10 minutos. Dez mais dez dá vinte.",
+          "Agora é sua vez. Uma pessoa do jogo separa metade de 32 minutos para leitura.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Metade é uma de duas partes iguais. Para achar a metade, divida o tempo por 2. As duas partes precisam ter o mesmo tamanho.",
+        "example_visual": {
+          "kind": "math",
+          "block": 1,
+          "description": "Por exemplo: tenho 20 minutos e quero duas partes iguais. Faço 20 dividido por 2. Cada parte fica com 10 minutos. Dez mais dez dá vinte.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
       }
     },
     {
@@ -188,6 +400,42 @@
         "total": 40,
         "parts": 4,
         "answer": 20
+      },
+      "didatica": {
+        "context": "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+        "case": "Uma pessoa do jogo separa metade de 40 minutos para leitura.",
+        "simple": "Metade é uma de duas partes iguais. Para achar a metade, divida o tempo por 2. As duas partes precisam ter o mesmo tamanho.",
+        "example": "Por exemplo: tenho 20 minutos e quero duas partes iguais. Faço 20 dividido por 2. Cada parte fica com 10 minutos. Dez mais dez dá vinte.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Min é a forma curta de escrever minutos.",
+          "Total é tudo o que temos antes de dividir.",
+          "Metade é uma de duas partes iguais."
+        ],
+        "lines": [
+          "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+          "Metade é uma de duas partes iguais. Para achar a metade, divida o tempo por 2. As duas partes precisam ter o mesmo tamanho.",
+          "Veja outro exemplo. Por exemplo: tenho 20 minutos e quero duas partes iguais. Faço 20 dividido por 2. Cada parte fica com 10 minutos. Dez mais dez dá vinte.",
+          "Agora é sua vez. Uma pessoa do jogo separa metade de 40 minutos para leitura.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Metade é uma de duas partes iguais. Para achar a metade, divida o tempo por 2. As duas partes precisam ter o mesmo tamanho.",
+        "example_visual": {
+          "kind": "math",
+          "block": 1,
+          "description": "Por exemplo: tenho 20 minutos e quero duas partes iguais. Faço 20 dividido por 2. Cada parte fica com 10 minutos. Dez mais dez dá vinte.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
       }
     },
     {
@@ -210,6 +458,42 @@
         "total": 48,
         "parts": 4,
         "answer": 24
+      },
+      "didatica": {
+        "context": "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+        "case": "Uma pessoa do jogo separa metade de 48 minutos para leitura.",
+        "simple": "Metade é uma de duas partes iguais. Para achar a metade, divida o tempo por 2. As duas partes precisam ter o mesmo tamanho.",
+        "example": "Por exemplo: tenho 20 minutos e quero duas partes iguais. Faço 20 dividido por 2. Cada parte fica com 10 minutos. Dez mais dez dá vinte.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Min é a forma curta de escrever minutos.",
+          "Total é tudo o que temos antes de dividir.",
+          "Metade é uma de duas partes iguais."
+        ],
+        "lines": [
+          "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+          "Metade é uma de duas partes iguais. Para achar a metade, divida o tempo por 2. As duas partes precisam ter o mesmo tamanho.",
+          "Veja outro exemplo. Por exemplo: tenho 20 minutos e quero duas partes iguais. Faço 20 dividido por 2. Cada parte fica com 10 minutos. Dez mais dez dá vinte.",
+          "Agora é sua vez. Uma pessoa do jogo separa metade de 48 minutos para leitura.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Metade é uma de duas partes iguais. Para achar a metade, divida o tempo por 2. As duas partes precisam ter o mesmo tamanho.",
+        "example_visual": {
+          "kind": "math",
+          "block": 1,
+          "description": "Por exemplo: tenho 20 minutos e quero duas partes iguais. Faço 20 dividido por 2. Cada parte fica com 10 minutos. Dez mais dez dá vinte.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
       }
     },
     {
@@ -232,6 +516,43 @@
         "total": 24,
         "parts": 4,
         "answer": 6
+      },
+      "didatica": {
+        "context": "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+        "case": "Um quarto de 24 minutos será usado para revisar.",
+        "simple": "Um quarto é uma de quatro partes iguais. Para achar um quarto, divida o tempo por 4. Cada parte fica com o mesmo número de minutos.",
+        "example": "Por exemplo: separo 20 minutos em quatro partes iguais. Faço 20 dividido por 4. Cada parte fica com 5 minutos.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Min é a forma curta de escrever minutos.",
+          "Total é tudo o que temos antes de dividir.",
+          "Um quarto é uma de quatro partes iguais.",
+          "Revisar é estudar de novo o que já vimos."
+        ],
+        "lines": [
+          "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+          "Um quarto é uma de quatro partes iguais. Para achar um quarto, divida o tempo por 4. Cada parte fica com o mesmo número de minutos.",
+          "Veja outro exemplo. Por exemplo: separo 20 minutos em quatro partes iguais. Faço 20 dividido por 4. Cada parte fica com 5 minutos.",
+          "Agora é sua vez. Um quarto de 24 minutos será usado para revisar.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Um quarto é uma de quatro partes iguais. Para achar um quarto, divida o tempo por 4. Cada parte fica com o mesmo número de minutos.",
+        "example_visual": {
+          "kind": "math",
+          "block": 2,
+          "description": "Por exemplo: separo 20 minutos em quatro partes iguais. Faço 20 dividido por 4. Cada parte fica com 5 minutos.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
       }
     },
     {
@@ -254,6 +575,43 @@
         "total": 32,
         "parts": 4,
         "answer": 8
+      },
+      "didatica": {
+        "context": "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+        "case": "Um quarto de 32 minutos será usado para revisar.",
+        "simple": "Um quarto é uma de quatro partes iguais. Para achar um quarto, divida o tempo por 4. Cada parte fica com o mesmo número de minutos.",
+        "example": "Por exemplo: separo 20 minutos em quatro partes iguais. Faço 20 dividido por 4. Cada parte fica com 5 minutos.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Min é a forma curta de escrever minutos.",
+          "Total é tudo o que temos antes de dividir.",
+          "Um quarto é uma de quatro partes iguais.",
+          "Revisar é estudar de novo o que já vimos."
+        ],
+        "lines": [
+          "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+          "Um quarto é uma de quatro partes iguais. Para achar um quarto, divida o tempo por 4. Cada parte fica com o mesmo número de minutos.",
+          "Veja outro exemplo. Por exemplo: separo 20 minutos em quatro partes iguais. Faço 20 dividido por 4. Cada parte fica com 5 minutos.",
+          "Agora é sua vez. Um quarto de 32 minutos será usado para revisar.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Um quarto é uma de quatro partes iguais. Para achar um quarto, divida o tempo por 4. Cada parte fica com o mesmo número de minutos.",
+        "example_visual": {
+          "kind": "math",
+          "block": 2,
+          "description": "Por exemplo: separo 20 minutos em quatro partes iguais. Faço 20 dividido por 4. Cada parte fica com 5 minutos.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
       }
     },
     {
@@ -276,6 +634,43 @@
         "total": 40,
         "parts": 4,
         "answer": 10
+      },
+      "didatica": {
+        "context": "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+        "case": "Um quarto de 40 minutos será usado para revisar.",
+        "simple": "Um quarto é uma de quatro partes iguais. Para achar um quarto, divida o tempo por 4. Cada parte fica com o mesmo número de minutos.",
+        "example": "Por exemplo: separo 20 minutos em quatro partes iguais. Faço 20 dividido por 4. Cada parte fica com 5 minutos.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Min é a forma curta de escrever minutos.",
+          "Total é tudo o que temos antes de dividir.",
+          "Um quarto é uma de quatro partes iguais.",
+          "Revisar é estudar de novo o que já vimos."
+        ],
+        "lines": [
+          "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+          "Um quarto é uma de quatro partes iguais. Para achar um quarto, divida o tempo por 4. Cada parte fica com o mesmo número de minutos.",
+          "Veja outro exemplo. Por exemplo: separo 20 minutos em quatro partes iguais. Faço 20 dividido por 4. Cada parte fica com 5 minutos.",
+          "Agora é sua vez. Um quarto de 40 minutos será usado para revisar.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Um quarto é uma de quatro partes iguais. Para achar um quarto, divida o tempo por 4. Cada parte fica com o mesmo número de minutos.",
+        "example_visual": {
+          "kind": "math",
+          "block": 2,
+          "description": "Por exemplo: separo 20 minutos em quatro partes iguais. Faço 20 dividido por 4. Cada parte fica com 5 minutos.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
       }
     },
     {
@@ -298,6 +693,43 @@
         "total": 48,
         "parts": 4,
         "answer": 12
+      },
+      "didatica": {
+        "context": "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+        "case": "Um quarto de 48 minutos será usado para revisar.",
+        "simple": "Um quarto é uma de quatro partes iguais. Para achar um quarto, divida o tempo por 4. Cada parte fica com o mesmo número de minutos.",
+        "example": "Por exemplo: separo 20 minutos em quatro partes iguais. Faço 20 dividido por 4. Cada parte fica com 5 minutos.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Min é a forma curta de escrever minutos.",
+          "Total é tudo o que temos antes de dividir.",
+          "Um quarto é uma de quatro partes iguais.",
+          "Revisar é estudar de novo o que já vimos."
+        ],
+        "lines": [
+          "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+          "Um quarto é uma de quatro partes iguais. Para achar um quarto, divida o tempo por 4. Cada parte fica com o mesmo número de minutos.",
+          "Veja outro exemplo. Por exemplo: separo 20 minutos em quatro partes iguais. Faço 20 dividido por 4. Cada parte fica com 5 minutos.",
+          "Agora é sua vez. Um quarto de 48 minutos será usado para revisar.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Um quarto é uma de quatro partes iguais. Para achar um quarto, divida o tempo por 4. Cada parte fica com o mesmo número de minutos.",
+        "example_visual": {
+          "kind": "math",
+          "block": 2,
+          "description": "Por exemplo: separo 20 minutos em quatro partes iguais. Faço 20 dividido por 4. Cada parte fica com 5 minutos.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
       }
     },
     {
@@ -320,6 +752,41 @@
         "total": 24,
         "parts": 4,
         "answer": 18
+      },
+      "didatica": {
+        "context": "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+        "case": "A turma usa três quartos de 24 minutos em uma tarefa.",
+        "simple": "Três quartos são três de quatro partes iguais. Primeiro divida por 4. Depois junte três dessas partes.",
+        "example": "Por exemplo: separo 20 minutos em quatro partes de 5. Junto três partes: 5 mais 5 mais 5. Isso dá 15 minutos.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Min é a forma curta de escrever minutos.",
+          "Um quarto é uma de quatro partes iguais."
+        ],
+        "lines": [
+          "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+          "Três quartos são três de quatro partes iguais. Primeiro divida por 4. Depois junte três dessas partes.",
+          "Veja outro exemplo. Por exemplo: separo 20 minutos em quatro partes de 5. Junto três partes: 5 mais 5 mais 5. Isso dá 15 minutos.",
+          "Agora é sua vez. A turma usa três quartos de 24 minutos em uma tarefa.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Três quartos são três de quatro partes iguais. Primeiro divida por 4. Depois junte três dessas partes.",
+        "example_visual": {
+          "kind": "math",
+          "block": 3,
+          "description": "Por exemplo: separo 20 minutos em quatro partes de 5. Junto três partes: 5 mais 5 mais 5. Isso dá 15 minutos.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
       }
     },
     {
@@ -342,6 +809,41 @@
         "total": 32,
         "parts": 4,
         "answer": 24
+      },
+      "didatica": {
+        "context": "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+        "case": "A turma usa três quartos de 32 minutos em uma tarefa.",
+        "simple": "Três quartos são três de quatro partes iguais. Primeiro divida por 4. Depois junte três dessas partes.",
+        "example": "Por exemplo: separo 20 minutos em quatro partes de 5. Junto três partes: 5 mais 5 mais 5. Isso dá 15 minutos.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Min é a forma curta de escrever minutos.",
+          "Um quarto é uma de quatro partes iguais."
+        ],
+        "lines": [
+          "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+          "Três quartos são três de quatro partes iguais. Primeiro divida por 4. Depois junte três dessas partes.",
+          "Veja outro exemplo. Por exemplo: separo 20 minutos em quatro partes de 5. Junto três partes: 5 mais 5 mais 5. Isso dá 15 minutos.",
+          "Agora é sua vez. A turma usa três quartos de 32 minutos em uma tarefa.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Três quartos são três de quatro partes iguais. Primeiro divida por 4. Depois junte três dessas partes.",
+        "example_visual": {
+          "kind": "math",
+          "block": 3,
+          "description": "Por exemplo: separo 20 minutos em quatro partes de 5. Junto três partes: 5 mais 5 mais 5. Isso dá 15 minutos.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
       }
     },
     {
@@ -364,6 +866,41 @@
         "total": 40,
         "parts": 4,
         "answer": 30
+      },
+      "didatica": {
+        "context": "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+        "case": "A turma usa três quartos de 40 minutos em uma tarefa.",
+        "simple": "Três quartos são três de quatro partes iguais. Primeiro divida por 4. Depois junte três dessas partes.",
+        "example": "Por exemplo: separo 20 minutos em quatro partes de 5. Junto três partes: 5 mais 5 mais 5. Isso dá 15 minutos.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Min é a forma curta de escrever minutos.",
+          "Um quarto é uma de quatro partes iguais."
+        ],
+        "lines": [
+          "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+          "Três quartos são três de quatro partes iguais. Primeiro divida por 4. Depois junte três dessas partes.",
+          "Veja outro exemplo. Por exemplo: separo 20 minutos em quatro partes de 5. Junto três partes: 5 mais 5 mais 5. Isso dá 15 minutos.",
+          "Agora é sua vez. A turma usa três quartos de 40 minutos em uma tarefa.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Três quartos são três de quatro partes iguais. Primeiro divida por 4. Depois junte três dessas partes.",
+        "example_visual": {
+          "kind": "math",
+          "block": 3,
+          "description": "Por exemplo: separo 20 minutos em quatro partes de 5. Junto três partes: 5 mais 5 mais 5. Isso dá 15 minutos.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
       }
     },
     {
@@ -386,6 +923,41 @@
         "total": 48,
         "parts": 4,
         "answer": 36
+      },
+      "didatica": {
+        "context": "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+        "case": "A turma usa três quartos de 48 minutos em uma tarefa.",
+        "simple": "Três quartos são três de quatro partes iguais. Primeiro divida por 4. Depois junte três dessas partes.",
+        "example": "Por exemplo: separo 20 minutos em quatro partes de 5. Junto três partes: 5 mais 5 mais 5. Isso dá 15 minutos.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Min é a forma curta de escrever minutos.",
+          "Um quarto é uma de quatro partes iguais."
+        ],
+        "lines": [
+          "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+          "Três quartos são três de quatro partes iguais. Primeiro divida por 4. Depois junte três dessas partes.",
+          "Veja outro exemplo. Por exemplo: separo 20 minutos em quatro partes de 5. Junto três partes: 5 mais 5 mais 5. Isso dá 15 minutos.",
+          "Agora é sua vez. A turma usa três quartos de 48 minutos em uma tarefa.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Três quartos são três de quatro partes iguais. Primeiro divida por 4. Depois junte três dessas partes.",
+        "example_visual": {
+          "kind": "math",
+          "block": 3,
+          "description": "Por exemplo: separo 20 minutos em quatro partes de 5. Junto três partes: 5 mais 5 mais 5. Isso dá 15 minutos.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
       }
     },
     {
@@ -408,6 +980,43 @@
         "total": 32,
         "parts": 4,
         "answer": 24
+      },
+      "didatica": {
+        "context": "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+        "case": "Uma etapa dura 16 minutos e a outra dura 8 minutos. Monte a duração das duas juntas.",
+        "simple": "Agora vamos juntar dois tempos. Some os minutos da primeira tarefa com os minutos da segunda. Use a mesma unidade: minutos.",
+        "example": "Por exemplo: leio por 10 minutos e faço uma tarefa por 5 minutos. Junto os dois tempos: 10 mais 5. Usei 15 minutos.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Min é a forma curta de escrever minutos.",
+          "Total é tudo o que temos antes de dividir.",
+          "Metade é uma de duas partes iguais.",
+          "Um quarto é uma de quatro partes iguais."
+        ],
+        "lines": [
+          "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+          "Agora vamos juntar dois tempos. Some os minutos da primeira tarefa com os minutos da segunda. Use a mesma unidade: minutos.",
+          "Veja outro exemplo. Por exemplo: leio por 10 minutos e faço uma tarefa por 5 minutos. Junto os dois tempos: 10 mais 5. Usei 15 minutos.",
+          "Agora é sua vez. Uma etapa dura 16 minutos e a outra dura 8 minutos. Monte a duração das duas juntas.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Agora vamos juntar dois tempos. Some os minutos da primeira tarefa com os minutos da segunda. Use a mesma unidade: minutos.",
+        "example_visual": {
+          "kind": "math",
+          "block": 4,
+          "description": "Por exemplo: leio por 10 minutos e faço uma tarefa por 5 minutos. Junto os dois tempos: 10 mais 5. Usei 15 minutos.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
       }
     },
     {
@@ -430,6 +1039,43 @@
         "total": 40,
         "parts": 4,
         "answer": 30
+      },
+      "didatica": {
+        "context": "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+        "case": "Uma etapa dura 20 minutos e a outra dura 10 minutos. Monte a duração das duas juntas.",
+        "simple": "Agora vamos juntar dois tempos. Some os minutos da primeira tarefa com os minutos da segunda. Use a mesma unidade: minutos.",
+        "example": "Por exemplo: leio por 10 minutos e faço uma tarefa por 5 minutos. Junto os dois tempos: 10 mais 5. Usei 15 minutos.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Min é a forma curta de escrever minutos.",
+          "Total é tudo o que temos antes de dividir.",
+          "Metade é uma de duas partes iguais.",
+          "Um quarto é uma de quatro partes iguais."
+        ],
+        "lines": [
+          "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+          "Agora vamos juntar dois tempos. Some os minutos da primeira tarefa com os minutos da segunda. Use a mesma unidade: minutos.",
+          "Veja outro exemplo. Por exemplo: leio por 10 minutos e faço uma tarefa por 5 minutos. Junto os dois tempos: 10 mais 5. Usei 15 minutos.",
+          "Agora é sua vez. Uma etapa dura 20 minutos e a outra dura 10 minutos. Monte a duração das duas juntas.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Agora vamos juntar dois tempos. Some os minutos da primeira tarefa com os minutos da segunda. Use a mesma unidade: minutos.",
+        "example_visual": {
+          "kind": "math",
+          "block": 4,
+          "description": "Por exemplo: leio por 10 minutos e faço uma tarefa por 5 minutos. Junto os dois tempos: 10 mais 5. Usei 15 minutos.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
       }
     },
     {
@@ -452,6 +1098,43 @@
         "total": 48,
         "parts": 4,
         "answer": 36
+      },
+      "didatica": {
+        "context": "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+        "case": "Uma etapa dura 24 minutos e a outra dura 12 minutos. Monte a duração das duas juntas.",
+        "simple": "Agora vamos juntar dois tempos. Some os minutos da primeira tarefa com os minutos da segunda. Use a mesma unidade: minutos.",
+        "example": "Por exemplo: leio por 10 minutos e faço uma tarefa por 5 minutos. Junto os dois tempos: 10 mais 5. Usei 15 minutos.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Min é a forma curta de escrever minutos.",
+          "Total é tudo o que temos antes de dividir.",
+          "Metade é uma de duas partes iguais.",
+          "Um quarto é uma de quatro partes iguais."
+        ],
+        "lines": [
+          "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+          "Agora vamos juntar dois tempos. Some os minutos da primeira tarefa com os minutos da segunda. Use a mesma unidade: minutos.",
+          "Veja outro exemplo. Por exemplo: leio por 10 minutos e faço uma tarefa por 5 minutos. Junto os dois tempos: 10 mais 5. Usei 15 minutos.",
+          "Agora é sua vez. Uma etapa dura 24 minutos e a outra dura 12 minutos. Monte a duração das duas juntas.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Agora vamos juntar dois tempos. Some os minutos da primeira tarefa com os minutos da segunda. Use a mesma unidade: minutos.",
+        "example_visual": {
+          "kind": "math",
+          "block": 4,
+          "description": "Por exemplo: leio por 10 minutos e faço uma tarefa por 5 minutos. Junto os dois tempos: 10 mais 5. Usei 15 minutos.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
       }
     },
     {
@@ -474,6 +1157,43 @@
         "total": 56,
         "parts": 4,
         "answer": 42
+      },
+      "didatica": {
+        "context": "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+        "case": "Uma etapa dura 28 minutos e a outra dura 14 minutos. Monte a duração das duas juntas.",
+        "simple": "Agora vamos juntar dois tempos. Some os minutos da primeira tarefa com os minutos da segunda. Use a mesma unidade: minutos.",
+        "example": "Por exemplo: leio por 10 minutos e faço uma tarefa por 5 minutos. Junto os dois tempos: 10 mais 5. Usei 15 minutos.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Min é a forma curta de escrever minutos.",
+          "Total é tudo o que temos antes de dividir.",
+          "Metade é uma de duas partes iguais.",
+          "Um quarto é uma de quatro partes iguais."
+        ],
+        "lines": [
+          "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+          "Agora vamos juntar dois tempos. Some os minutos da primeira tarefa com os minutos da segunda. Use a mesma unidade: minutos.",
+          "Veja outro exemplo. Por exemplo: leio por 10 minutos e faço uma tarefa por 5 minutos. Junto os dois tempos: 10 mais 5. Usei 15 minutos.",
+          "Agora é sua vez. Uma etapa dura 28 minutos e a outra dura 14 minutos. Monte a duração das duas juntas.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Agora vamos juntar dois tempos. Some os minutos da primeira tarefa com os minutos da segunda. Use a mesma unidade: minutos.",
+        "example_visual": {
+          "kind": "math",
+          "block": 4,
+          "description": "Por exemplo: leio por 10 minutos e faço uma tarefa por 5 minutos. Junto os dois tempos: 10 mais 5. Usei 15 minutos.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
       }
     },
     {
@@ -496,6 +1216,42 @@
         "total": 32,
         "parts": 4,
         "answer": 8
+      },
+      "didatica": {
+        "context": "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+        "case": "O plano tem 32 minutos. Já foram usados 24. Leve a peça do tempo que resta.",
+        "simple": "Restante é o tempo que ainda não usamos. Tire do tempo todo os minutos que já foram usados.",
+        "example": "Por exemplo: eu tinha 20 minutos. Já usei 15. Faço 20 menos 15. Ainda tenho 5 minutos.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Min é a forma curta de escrever minutos.",
+          "Total é tudo o que temos antes de dividir.",
+          "Restante é o que ainda sobra."
+        ],
+        "lines": [
+          "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+          "Restante é o tempo que ainda não usamos. Tire do tempo todo os minutos que já foram usados.",
+          "Veja outro exemplo. Por exemplo: eu tinha 20 minutos. Já usei 15. Faço 20 menos 15. Ainda tenho 5 minutos.",
+          "Agora é sua vez. O plano tem 32 minutos. Já foram usados 24. Leve a peça do tempo que resta.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Restante é o tempo que ainda não usamos. Tire do tempo todo os minutos que já foram usados.",
+        "example_visual": {
+          "kind": "math",
+          "block": 5,
+          "description": "Por exemplo: eu tinha 20 minutos. Já usei 15. Faço 20 menos 15. Ainda tenho 5 minutos.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
       }
     },
     {
@@ -518,6 +1274,42 @@
         "total": 40,
         "parts": 4,
         "answer": 10
+      },
+      "didatica": {
+        "context": "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+        "case": "O plano tem 40 minutos. Já foram usados 30. Leve a peça do tempo que resta.",
+        "simple": "Restante é o tempo que ainda não usamos. Tire do tempo todo os minutos que já foram usados.",
+        "example": "Por exemplo: eu tinha 20 minutos. Já usei 15. Faço 20 menos 15. Ainda tenho 5 minutos.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Min é a forma curta de escrever minutos.",
+          "Total é tudo o que temos antes de dividir.",
+          "Restante é o que ainda sobra."
+        ],
+        "lines": [
+          "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+          "Restante é o tempo que ainda não usamos. Tire do tempo todo os minutos que já foram usados.",
+          "Veja outro exemplo. Por exemplo: eu tinha 20 minutos. Já usei 15. Faço 20 menos 15. Ainda tenho 5 minutos.",
+          "Agora é sua vez. O plano tem 40 minutos. Já foram usados 30. Leve a peça do tempo que resta.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Restante é o tempo que ainda não usamos. Tire do tempo todo os minutos que já foram usados.",
+        "example_visual": {
+          "kind": "math",
+          "block": 5,
+          "description": "Por exemplo: eu tinha 20 minutos. Já usei 15. Faço 20 menos 15. Ainda tenho 5 minutos.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
       }
     },
     {
@@ -540,6 +1332,42 @@
         "total": 48,
         "parts": 4,
         "answer": 12
+      },
+      "didatica": {
+        "context": "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+        "case": "O plano tem 48 minutos. Já foram usados 36. Leve a peça do tempo que resta.",
+        "simple": "Restante é o tempo que ainda não usamos. Tire do tempo todo os minutos que já foram usados.",
+        "example": "Por exemplo: eu tinha 20 minutos. Já usei 15. Faço 20 menos 15. Ainda tenho 5 minutos.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Min é a forma curta de escrever minutos.",
+          "Total é tudo o que temos antes de dividir.",
+          "Restante é o que ainda sobra."
+        ],
+        "lines": [
+          "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+          "Restante é o tempo que ainda não usamos. Tire do tempo todo os minutos que já foram usados.",
+          "Veja outro exemplo. Por exemplo: eu tinha 20 minutos. Já usei 15. Faço 20 menos 15. Ainda tenho 5 minutos.",
+          "Agora é sua vez. O plano tem 48 minutos. Já foram usados 36. Leve a peça do tempo que resta.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Restante é o tempo que ainda não usamos. Tire do tempo todo os minutos que já foram usados.",
+        "example_visual": {
+          "kind": "math",
+          "block": 5,
+          "description": "Por exemplo: eu tinha 20 minutos. Já usei 15. Faço 20 menos 15. Ainda tenho 5 minutos.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
       }
     },
     {
@@ -562,6 +1390,42 @@
         "total": 56,
         "parts": 4,
         "answer": 14
+      },
+      "didatica": {
+        "context": "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+        "case": "O plano tem 56 minutos. Já foram usados 42. Leve a peça do tempo que resta.",
+        "simple": "Restante é o tempo que ainda não usamos. Tire do tempo todo os minutos que já foram usados.",
+        "example": "Por exemplo: eu tinha 20 minutos. Já usei 15. Faço 20 menos 15. Ainda tenho 5 minutos.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Min é a forma curta de escrever minutos.",
+          "Total é tudo o que temos antes de dividir.",
+          "Restante é o que ainda sobra."
+        ],
+        "lines": [
+          "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+          "Restante é o tempo que ainda não usamos. Tire do tempo todo os minutos que já foram usados.",
+          "Veja outro exemplo. Por exemplo: eu tinha 20 minutos. Já usei 15. Faço 20 menos 15. Ainda tenho 5 minutos.",
+          "Agora é sua vez. O plano tem 56 minutos. Já foram usados 42. Leve a peça do tempo que resta.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Restante é o tempo que ainda não usamos. Tire do tempo todo os minutos que já foram usados.",
+        "example_visual": {
+          "kind": "math",
+          "block": 5,
+          "description": "Por exemplo: eu tinha 20 minutos. Já usei 15. Faço 20 menos 15. Ainda tenho 5 minutos.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
       }
     },
     {
@@ -584,6 +1448,41 @@
         "total": 32,
         "parts": 4,
         "answer": 8
+      },
+      "didatica": {
+        "context": "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+        "case": "32 minutos serão divididos igualmente em quatro etapas. Leve a duração de uma etapa.",
+        "simple": "Vamos dar o mesmo tempo a cada tarefa. Divida o tempo todo pelo número de tarefas. Depois junte as partes para conferir.",
+        "example": "Por exemplo: tenho 20 minutos para quatro tarefas iguais. Cada uma recebe 5 minutos. Para conferir: 5 mais 5 mais 5 mais 5 dá 20.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Min é a forma curta de escrever minutos.",
+          "Total é tudo o que temos antes de dividir."
+        ],
+        "lines": [
+          "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+          "Vamos dar o mesmo tempo a cada tarefa. Divida o tempo todo pelo número de tarefas. Depois junte as partes para conferir.",
+          "Veja outro exemplo. Por exemplo: tenho 20 minutos para quatro tarefas iguais. Cada uma recebe 5 minutos. Para conferir: 5 mais 5 mais 5 mais 5 dá 20.",
+          "Agora é sua vez. 32 minutos serão divididos igualmente em quatro etapas. Leve a duração de uma etapa.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Vamos dar o mesmo tempo a cada tarefa. Divida o tempo todo pelo número de tarefas. Depois junte as partes para conferir.",
+        "example_visual": {
+          "kind": "math",
+          "block": 6,
+          "description": "Por exemplo: tenho 20 minutos para quatro tarefas iguais. Cada uma recebe 5 minutos. Para conferir: 5 mais 5 mais 5 mais 5 dá 20.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
       }
     },
     {
@@ -606,6 +1505,41 @@
         "total": 40,
         "parts": 4,
         "answer": 10
+      },
+      "didatica": {
+        "context": "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+        "case": "40 minutos serão divididos igualmente em quatro etapas. Leve a duração de uma etapa.",
+        "simple": "Vamos dar o mesmo tempo a cada tarefa. Divida o tempo todo pelo número de tarefas. Depois junte as partes para conferir.",
+        "example": "Por exemplo: tenho 20 minutos para quatro tarefas iguais. Cada uma recebe 5 minutos. Para conferir: 5 mais 5 mais 5 mais 5 dá 20.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Min é a forma curta de escrever minutos.",
+          "Total é tudo o que temos antes de dividir."
+        ],
+        "lines": [
+          "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+          "Vamos dar o mesmo tempo a cada tarefa. Divida o tempo todo pelo número de tarefas. Depois junte as partes para conferir.",
+          "Veja outro exemplo. Por exemplo: tenho 20 minutos para quatro tarefas iguais. Cada uma recebe 5 minutos. Para conferir: 5 mais 5 mais 5 mais 5 dá 20.",
+          "Agora é sua vez. 40 minutos serão divididos igualmente em quatro etapas. Leve a duração de uma etapa.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Vamos dar o mesmo tempo a cada tarefa. Divida o tempo todo pelo número de tarefas. Depois junte as partes para conferir.",
+        "example_visual": {
+          "kind": "math",
+          "block": 6,
+          "description": "Por exemplo: tenho 20 minutos para quatro tarefas iguais. Cada uma recebe 5 minutos. Para conferir: 5 mais 5 mais 5 mais 5 dá 20.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
       }
     },
     {
@@ -628,6 +1562,41 @@
         "total": 48,
         "parts": 4,
         "answer": 12
+      },
+      "didatica": {
+        "context": "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+        "case": "48 minutos serão divididos igualmente em quatro etapas. Leve a duração de uma etapa.",
+        "simple": "Vamos dar o mesmo tempo a cada tarefa. Divida o tempo todo pelo número de tarefas. Depois junte as partes para conferir.",
+        "example": "Por exemplo: tenho 20 minutos para quatro tarefas iguais. Cada uma recebe 5 minutos. Para conferir: 5 mais 5 mais 5 mais 5 dá 20.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Min é a forma curta de escrever minutos.",
+          "Total é tudo o que temos antes de dividir."
+        ],
+        "lines": [
+          "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+          "Vamos dar o mesmo tempo a cada tarefa. Divida o tempo todo pelo número de tarefas. Depois junte as partes para conferir.",
+          "Veja outro exemplo. Por exemplo: tenho 20 minutos para quatro tarefas iguais. Cada uma recebe 5 minutos. Para conferir: 5 mais 5 mais 5 mais 5 dá 20.",
+          "Agora é sua vez. 48 minutos serão divididos igualmente em quatro etapas. Leve a duração de uma etapa.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Vamos dar o mesmo tempo a cada tarefa. Divida o tempo todo pelo número de tarefas. Depois junte as partes para conferir.",
+        "example_visual": {
+          "kind": "math",
+          "block": 6,
+          "description": "Por exemplo: tenho 20 minutos para quatro tarefas iguais. Cada uma recebe 5 minutos. Para conferir: 5 mais 5 mais 5 mais 5 dá 20.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
       }
     },
     {
@@ -650,6 +1619,41 @@
         "total": 56,
         "parts": 4,
         "answer": 14
+      },
+      "didatica": {
+        "context": "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+        "case": "56 minutos serão divididos igualmente em quatro etapas. Leve a duração de uma etapa.",
+        "simple": "Vamos dar o mesmo tempo a cada tarefa. Divida o tempo todo pelo número de tarefas. Depois junte as partes para conferir.",
+        "example": "Por exemplo: tenho 20 minutos para quatro tarefas iguais. Cada uma recebe 5 minutos. Para conferir: 5 mais 5 mais 5 mais 5 dá 20.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Min é a forma curta de escrever minutos.",
+          "Total é tudo o que temos antes de dividir."
+        ],
+        "lines": [
+          "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+          "Vamos dar o mesmo tempo a cada tarefa. Divida o tempo todo pelo número de tarefas. Depois junte as partes para conferir.",
+          "Veja outro exemplo. Por exemplo: tenho 20 minutos para quatro tarefas iguais. Cada uma recebe 5 minutos. Para conferir: 5 mais 5 mais 5 mais 5 dá 20.",
+          "Agora é sua vez. 56 minutos serão divididos igualmente em quatro etapas. Leve a duração de uma etapa.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Vamos dar o mesmo tempo a cada tarefa. Divida o tempo todo pelo número de tarefas. Depois junte as partes para conferir.",
+        "example_visual": {
+          "kind": "math",
+          "block": 6,
+          "description": "Por exemplo: tenho 20 minutos para quatro tarefas iguais. Cada uma recebe 5 minutos. Para conferir: 5 mais 5 mais 5 mais 5 dá 20.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
       }
     },
     {
@@ -672,6 +1676,44 @@
         "total": 32,
         "parts": 4,
         "answer": 8
+      },
+      "didatica": {
+        "context": "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+        "case": "Um novo plano tem 32 minutos. Metade será usada no exercício e um quarto na revisão. Monte o tempo que sobra.",
+        "simple": "Vamos usar o que aprendemos em outro plano. Ache a metade e um quarto. Some os tempos usados. Depois veja quanto tempo ainda sobra.",
+        "example": "Por exemplo: tenho 20 minutos. Uso 10 para ler e 5 para revisar. Já usei 15. Sobra 20 menos 15: 5 minutos.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Min é a forma curta de escrever minutos.",
+          "Total é tudo o que temos antes de dividir.",
+          "Metade é uma de duas partes iguais.",
+          "Um quarto é uma de quatro partes iguais.",
+          "Restante é o que ainda sobra."
+        ],
+        "lines": [
+          "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+          "Vamos usar o que aprendemos em outro plano. Ache a metade e um quarto. Some os tempos usados. Depois veja quanto tempo ainda sobra.",
+          "Veja outro exemplo. Por exemplo: tenho 20 minutos. Uso 10 para ler e 5 para revisar. Já usei 15. Sobra 20 menos 15: 5 minutos.",
+          "Agora é sua vez. Um novo plano tem 32 minutos. Metade será usada no exercício e um quarto na revisão. Monte o tempo que sobra.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Vamos usar o que aprendemos em outro plano. Ache a metade e um quarto. Some os tempos usados. Depois veja quanto tempo ainda sobra.",
+        "example_visual": {
+          "kind": "math",
+          "block": 7,
+          "description": "Por exemplo: tenho 20 minutos. Uso 10 para ler e 5 para revisar. Já usei 15. Sobra 20 menos 15: 5 minutos.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
       }
     },
     {
@@ -694,6 +1736,44 @@
         "total": 40,
         "parts": 4,
         "answer": 10
+      },
+      "didatica": {
+        "context": "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+        "case": "Um novo plano tem 40 minutos. Metade será usada no exercício e um quarto na revisão. Monte o tempo que sobra.",
+        "simple": "Vamos usar o que aprendemos em outro plano. Ache a metade e um quarto. Some os tempos usados. Depois veja quanto tempo ainda sobra.",
+        "example": "Por exemplo: tenho 20 minutos. Uso 10 para ler e 5 para revisar. Já usei 15. Sobra 20 menos 15: 5 minutos.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Min é a forma curta de escrever minutos.",
+          "Total é tudo o que temos antes de dividir.",
+          "Metade é uma de duas partes iguais.",
+          "Um quarto é uma de quatro partes iguais.",
+          "Restante é o que ainda sobra."
+        ],
+        "lines": [
+          "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+          "Vamos usar o que aprendemos em outro plano. Ache a metade e um quarto. Some os tempos usados. Depois veja quanto tempo ainda sobra.",
+          "Veja outro exemplo. Por exemplo: tenho 20 minutos. Uso 10 para ler e 5 para revisar. Já usei 15. Sobra 20 menos 15: 5 minutos.",
+          "Agora é sua vez. Um novo plano tem 40 minutos. Metade será usada no exercício e um quarto na revisão. Monte o tempo que sobra.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Vamos usar o que aprendemos em outro plano. Ache a metade e um quarto. Some os tempos usados. Depois veja quanto tempo ainda sobra.",
+        "example_visual": {
+          "kind": "math",
+          "block": 7,
+          "description": "Por exemplo: tenho 20 minutos. Uso 10 para ler e 5 para revisar. Já usei 15. Sobra 20 menos 15: 5 minutos.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
       }
     },
     {
@@ -716,6 +1796,44 @@
         "total": 48,
         "parts": 4,
         "answer": 12
+      },
+      "didatica": {
+        "context": "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+        "case": "Um novo plano tem 48 minutos. Metade será usada no exercício e um quarto na revisão. Monte o tempo que sobra.",
+        "simple": "Vamos usar o que aprendemos em outro plano. Ache a metade e um quarto. Some os tempos usados. Depois veja quanto tempo ainda sobra.",
+        "example": "Por exemplo: tenho 20 minutos. Uso 10 para ler e 5 para revisar. Já usei 15. Sobra 20 menos 15: 5 minutos.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Min é a forma curta de escrever minutos.",
+          "Total é tudo o que temos antes de dividir.",
+          "Metade é uma de duas partes iguais.",
+          "Um quarto é uma de quatro partes iguais.",
+          "Restante é o que ainda sobra."
+        ],
+        "lines": [
+          "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+          "Vamos usar o que aprendemos em outro plano. Ache a metade e um quarto. Some os tempos usados. Depois veja quanto tempo ainda sobra.",
+          "Veja outro exemplo. Por exemplo: tenho 20 minutos. Uso 10 para ler e 5 para revisar. Já usei 15. Sobra 20 menos 15: 5 minutos.",
+          "Agora é sua vez. Um novo plano tem 48 minutos. Metade será usada no exercício e um quarto na revisão. Monte o tempo que sobra.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Vamos usar o que aprendemos em outro plano. Ache a metade e um quarto. Some os tempos usados. Depois veja quanto tempo ainda sobra.",
+        "example_visual": {
+          "kind": "math",
+          "block": 7,
+          "description": "Por exemplo: tenho 20 minutos. Uso 10 para ler e 5 para revisar. Já usei 15. Sobra 20 menos 15: 5 minutos.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
       }
     },
     {
@@ -738,6 +1856,44 @@
         "total": 56,
         "parts": 4,
         "answer": 14
+      },
+      "didatica": {
+        "context": "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+        "case": "Um novo plano tem 56 minutos. Metade será usada no exercício e um quarto na revisão. Monte o tempo que sobra.",
+        "simple": "Vamos usar o que aprendemos em outro plano. Ache a metade e um quarto. Some os tempos usados. Depois veja quanto tempo ainda sobra.",
+        "example": "Por exemplo: tenho 20 minutos. Uso 10 para ler e 5 para revisar. Já usei 15. Sobra 20 menos 15: 5 minutos.",
+        "steps": [
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar.",
+          "Se precisar, abra Pausa e recursos. Ajudar a atravessar leva você ao próximo lugar."
+        ],
+        "words": [
+          "Min é a forma curta de escrever minutos.",
+          "Total é tudo o que temos antes de dividir.",
+          "Metade é uma de duas partes iguais.",
+          "Um quarto é uma de quatro partes iguais.",
+          "Restante é o que ainda sobra."
+        ],
+        "lines": [
+          "Vamos ajudar a organizar um tempo para estudar. O relógio marca esse tempo em minutos. Uma hora tem 60 minutos. Aqui vamos usar tempos menores.",
+          "Vamos usar o que aprendemos em outro plano. Ache a metade e um quarto. Some os tempos usados. Depois veja quanto tempo ainda sobra.",
+          "Veja outro exemplo. Por exemplo: tenho 20 minutos. Uso 10 para ler e 5 para revisar. Já usei 15. Sobra 20 menos 15: 5 minutos.",
+          "Agora é sua vez. Um novo plano tem 56 minutos. Metade será usada no exercício e um quarto na revisão. Monte o tempo que sobra.",
+          "Olhe as três peças no caminho. Use o que acabamos de conversar para escolher a peça da missão.",
+          "Use as setas para andar. Para subir, use Pular.",
+          "Pare perto da peça escolhida e use Interagir. A peça vai para a mochila.",
+          "Vá até o professor André e use Interagir para entregar."
+        ],
+        "feedback": "Você trouxe a peça certa. Vamos usar o que aprendemos em outro plano. Ache a metade e um quarto. Some os tempos usados. Depois veja quanto tempo ainda sobra.",
+        "example_visual": {
+          "kind": "math",
+          "block": 7,
+          "description": "Por exemplo: tenho 20 minutos. Uso 10 para ler e 5 para revisar. Já usei 15. Sobra 20 menos 15: 5 minutos.",
+          "total": 20,
+          "parts": 4
+        },
+        "revision": "didatica-1"
       }
     }
   ],
@@ -798,5 +1954,9 @@
         887
       ]
     ]
+  },
+  "presentation_revision": "visual-2-didatica-1",
+  "didatica": {
+    "summary": "Vamos usar o que aprendemos em outro plano. Ache a metade e um quarto. Some os tempos usados. Depois veja quanto tempo ainda sobra."
   }
 }

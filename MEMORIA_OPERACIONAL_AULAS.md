@@ -75,3 +75,6 @@ Consultar [protocolo 3.10.0](prompts/ADENDO_AULA_JOGAVEL_3_10_0.md) em futuros p
 ## Lote jogável de quinta 03/12
 
 Horário confirmado pelo professor: manhã192 História,171 Práticas Experimentais; tarde162 Práticas Experimentais,172 Estudos Orientados. Conteúdos e estados reais em projetos/quintas-jogaveis; adendo3.10.1. Não confundir com a grade de terça nem com a entrega172 de02/12.
+
+## Decisão autoral permanente — visual e didática das aulas jogáveis
+O Prof. André aprovou o visual-2 das quatro aulas jogáveis e determinou que não precise pedir novamente fundos elaborados e personagens escolares detalhados. Consultar sempre prompts/PROMPT_AULA_JOGAVEL.md (3.10.2), o lote aulas/quintas-jogaveis e o componente central. Nova exigência: linguagem extremamente simples para crianças, contexto antes das medidas/números, exemplo fácil e completo, botão/objeto/lugar/próxima ação explícitos. Incluir ajuda dentro dos diálogos sem penalizar. Não voltar a falas técnicas e soltas nem a cenário padrão de blocos. Registro documental não é memória universal: cada execução deve consultar essas fontes vivas.

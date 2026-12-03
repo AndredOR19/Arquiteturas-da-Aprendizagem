@@ -1,3 +1,6 @@
+## 3.10.2 — visual aprovado e diálogo extremamente simples
+Pedido expresso do Prof. André nesta sessão: registrar o padrão para não ter de repeti-lo; atualizar prompt e melhorar diálogos das quatro aulas. Prompt consolidado em prompts/PROMPT_AULA_JOGAVEL.md, entradas de AGENTS/memória/índice e espelho na Biblioteca. Aulas recebem situação, explicação fácil, exemplo de outro caso, passos no jogo e ajudas com retorno à mesma fala. IDs, respostas, versões de conteúdo, arte aprovada, bancos inclusivos e chave do progresso preservados. Testes DOM e publicação documentados no lote; eficácia em sala permanece sob observação.
+
 ## 3.10.1 — 02/12/2026 — Quatro aulas jogáveis de quinta
 
 Produzidas para o horário confirmado da192,171,162 e172. Adaptador central com32 missões,96 exemplos e apoio96+96; testes DOM de512 missões e768 associações/frases, erro e correção, devolutiva e relatórios. PDFs ilustrados e aula expositiva separada. Publicação solicitada com pendências de homologação física/em sala e planos específicos171/172. Sem migração de sessões anteriores. Ver projetos/quintas-jogaveis/COMPOSICAO.md.

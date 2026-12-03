@@ -1,0 +1,93 @@
+{
+  "checks": [
+    {
+      "slug": "cidade-dos-direitos",
+      "route": "principal",
+      "missions": 32,
+      "wrongDelivery": true,
+      "finalWrongPreserved": true,
+      "feedbackRequired": true
+    },
+    {
+      "slug": "cidade-dos-direitos",
+      "route": "exemplos",
+      "missions": 96,
+      "wrongDelivery": true,
+      "finalWrongPreserved": true,
+      "feedbackRequired": true
+    },
+    {
+      "slug": "expedicao-do-tempo",
+      "route": "principal",
+      "missions": 32,
+      "wrongDelivery": true,
+      "finalWrongPreserved": true,
+      "feedbackRequired": true
+    },
+    {
+      "slug": "expedicao-do-tempo",
+      "route": "exemplos",
+      "missions": 96,
+      "wrongDelivery": true,
+      "finalWrongPreserved": true,
+      "feedbackRequired": true
+    },
+    {
+      "slug": "observatorio-das-sombras",
+      "route": "principal",
+      "missions": 32,
+      "wrongDelivery": true,
+      "finalWrongPreserved": true,
+      "feedbackRequired": true
+    },
+    {
+      "slug": "observatorio-das-sombras",
+      "route": "exemplos",
+      "missions": 96,
+      "wrongDelivery": true,
+      "finalWrongPreserved": true,
+      "feedbackRequired": true
+    },
+    {
+      "slug": "oficina-do-calor",
+      "route": "principal",
+      "missions": 32,
+      "wrongDelivery": true,
+      "finalWrongPreserved": true,
+      "feedbackRequired": true
+    },
+    {
+      "slug": "oficina-do-calor",
+      "route": "exemplos",
+      "missions": 96,
+      "wrongDelivery": true,
+      "finalWrongPreserved": true,
+      "feedbackRequired": true
+    },
+    {
+      "slug": "cidade-dos-direitos",
+      "apoio": 96,
+      "frases": 96,
+      "completed": true
+    },
+    {
+      "slug": "expedicao-do-tempo",
+      "apoio": 96,
+      "frases": 96,
+      "completed": true
+    },
+    {
+      "slug": "observatorio-das-sombras",
+      "apoio": 96,
+      "frases": 96,
+      "completed": true
+    },
+    {
+      "slug": "oficina-do-calor",
+      "apoio": 96,
+      "frases": 96,
+      "completed": true
+    }
+  ],
+  "passed": true
+}

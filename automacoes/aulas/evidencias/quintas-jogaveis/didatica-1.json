@@ -1,0 +1,54 @@
+{
+  "observatorio-das-sombras": {
+    "conteudo_e_respostas_preservados": true,
+    "apoio_banco_preservado": true,
+    "missões": 32,
+    "exemplos": 96,
+    "falas_por_missao": 8,
+    "ajudas": [
+      "Não entendi",
+      "Mostre um exemplo",
+      "Como faço no jogo?"
+    ],
+    "estado": "testado em DOM; conferir publicação e navegador"
+  },
+  "cidade-dos-direitos": {
+    "conteudo_e_respostas_preservados": true,
+    "apoio_banco_preservado": true,
+    "missões": 32,
+    "exemplos": 96,
+    "falas_por_missao": 8,
+    "ajudas": [
+      "Não entendi",
+      "Mostre um exemplo",
+      "Como faço no jogo?"
+    ],
+    "estado": "testado em DOM; conferir publicação e navegador"
+  },
+  "expedicao-do-tempo": {
+    "conteudo_e_respostas_preservados": true,
+    "apoio_banco_preservado": true,
+    "missões": 32,
+    "exemplos": 96,
+    "falas_por_missao": 8,
+    "ajudas": [
+      "Não entendi",
+      "Mostre um exemplo",
+      "Como faço no jogo?"
+    ],
+    "estado": "testado em DOM; conferir publicação e navegador"
+  },
+  "oficina-do-calor": {
+    "conteudo_e_respostas_preservados": true,
+    "apoio_banco_preservado": true,
+    "missões": 32,
+    "exemplos": 96,
+    "falas_por_missao": 8,
+    "ajudas": [
+      "Não entendi",
+      "Mostre um exemplo",
+      "Como faço no jogo?"
+    ],
+    "estado": "testado em DOM; conferir publicação e navegador"
+  }
+}

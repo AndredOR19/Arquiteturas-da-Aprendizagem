@@ -231,3 +231,6 @@ Antes de **toda** produção ou revisão, consultar diretamente a versão atual 
 
 ## Aula jogável — 3.10.0
 Quando o professor pedir “aula jogável”, ler prompts/ADENDO_AULA_JOGAVEL_3_10_0.md. Missões, saltos, diálogos com voz opcional, transporte e descobertas no próprio mundo; poucas perguntas muito fáceis somente no final. Destreza não é nota. Trechos demonstrativos ficam separados das aulas integrais e da referência canônica.
+
+## Aula jogável — 3.10.2, leitura obrigatória
+Consultar prompts/PROMPT_AULA_JOGAVEL.md a cada pedido. Manter visual-2 aprovado e personagens escolares detalhados. Linguagem extremamente simples, contexto antes de número/medida, exemplo fácil resolvido com outros dados e passo exato no jogo. Ajudas Não entendi / Mostre um exemplo / Como faço no jogo retornam à mesma fala sem penalização. Preservar bancos, IDs, critérios e progresso em revisão. Conferir a implementação real antes de afirmar atualização.

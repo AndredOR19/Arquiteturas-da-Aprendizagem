@@ -9,25 +9,26 @@
       "conteudo_sha256": null,
       "clareza_sha256": null,
       "plataforma_arquivos": {
-        "conteudo.json": "af1b5784efd2107b516e59a157bdb458e6f3cbeab8fbfa6e6dbcee21c4ae7f22",
-        "index.html": "86dc3888416f67332e4fbc511295ca7e9820ce2e7cff3d8f0137b441badf6a69",
-        "assets/style.css": "7a92c0f271b408db03f5339d3c33973897d14e446417971fbcb2765fa9efa3e7",
+        "conteudo.json": "558fcbb702390f76b66cae7423e75a71c4c830775596dcd0628481f2c94dca63",
+        "index.html": "2b4de56d2032abd2c4fe4a0e1ae63e2640d811400bbcc99ecd0e4c91e0024fb1",
+        "assets/style.css": "4836a87cf874570e3cd78dc6460196141beb4d6b85dbc84572191f96a66b398c",
         "assets/cenario-v2.webp": "c1e8ccd3bf9044c4ec2245a447cf6e12b485bef6a9e29fca70fac18f001ca32d",
         "assets/personagens-v2.webp": "2c9e3197806b4edcc9cac191a28b0b676161add2f35a5f1b0147788af52f45a3",
-        "assets/game.js": "1e23c842ba77d1f19d00c4e5c57f8da2dec4cc2a668a879c5c0fb7170d02c767",
+        "assets/game.js": "dfca029cdc4a4d28b7adca9236936460ccf3a3d2c382e6ad808957d11329f37c",
         "apoio/apoio.css": "40feb49744c0cd3587b84aff31fe3f1f40a36dcf028b37633797887fc8fc86fd",
         "apoio/banco.json": "8854b805cc80f65f79e5810615b42da5558c25edfaf65226848da61e67512bf1",
         "apoio/apoio.js": "9be8a37d7d27b1b3ad86cbe44f25c5fe88ef353e13e93f3b575999840f1491dd",
         "apoio/index.html": "01ed6ad15abff1766fe434293ef7a617c4dec41d2c9b1a0fdce2cdaee68cb4a2",
-        "exemplos/conteudo.json": "0aa228274478b8d292dc985d42a5708357450d1f52c0dfbb510dc72b27065731",
-        "exemplos/index.html": "0b7073aed5e846545bb028cf0a7521c517651ad795494106fcedd8ea971ff16d",
-        "exemplos/assets/style.css": "7a92c0f271b408db03f5339d3c33973897d14e446417971fbcb2765fa9efa3e7",
+        "exemplos/conteudo.json": "c9029b68442e356841efd596495c2c1b5fc14eabf587a548772e1ee16f3b1ad0",
+        "exemplos/index.html": "67087afee6e014eacd76e3190c7363c8f0925ab2920200f9f7f44656920d14bc",
+        "exemplos/assets/style.css": "4836a87cf874570e3cd78dc6460196141beb4d6b85dbc84572191f96a66b398c",
         "exemplos/assets/cenario-v2.webp": "c1e8ccd3bf9044c4ec2245a447cf6e12b485bef6a9e29fca70fac18f001ca32d",
         "exemplos/assets/personagens-v2.webp": "2c9e3197806b4edcc9cac191a28b0b676161add2f35a5f1b0147788af52f45a3",
-        "exemplos/assets/game.js": "9bdc64c6a864ec4d22784d685c069e52db15a5c1dd3185da6b1868a6987a7c75"
+        "exemplos/assets/game.js": "d9742e62895b03d977ec4f82052eadca1e1789f903c9d1d8be06e3d34fd23644"
       },
       "revisao_humana": "Relações e exemplos revistos na autoria; compreensão em sala e aparelho físico pendentes.",
-      "revisao_visual": "Fundos por tema e sprite sheet gerados; missões, versões, bancos e chave de progresso comparados ao estado anterior."
+      "revisao_visual": "Fundos por tema e sprite sheet gerados; missões, versões, bancos e chave de progresso comparados ao estado anterior.",
+      "revisao_didatica": "didatica-1: contexto, palavras fáceis, exemplo resolvido, desenho e passos; ajudas retornam à mesma fala sem avanço ou nota."
     },
     "expedicao-do-tempo": {
       "bloqueado": 0,
@@ -36,25 +37,26 @@
       "conteudo_sha256": null,
       "clareza_sha256": null,
       "plataforma_arquivos": {
-        "conteudo.json": "2fc29b172a85031a2bbf7da57b3a58fb0f8999a7257d36cbd8ff714303dbda19",
-        "index.html": "bf6d90b1dc3113522775ede13414ba4d66b07132f91388fbef647a94f75e3d95",
-        "assets/style.css": "7a92c0f271b408db03f5339d3c33973897d14e446417971fbcb2765fa9efa3e7",
+        "conteudo.json": "d7bd4b56d09e6b976c7aafecfd2c73731dd6876c2b7124507344e1542d59aef0",
+        "index.html": "6797f97a83e390b0b4d48351d665736cbe4c34d7665cf3c3abb4368ed5baa98c",
+        "assets/style.css": "4836a87cf874570e3cd78dc6460196141beb4d6b85dbc84572191f96a66b398c",
         "assets/cenario-v2.webp": "ff01ecd6674c0fa3a7063d3cb0b3da7930fe5a31d47a924c9fde4e54c1f87d7d",
         "assets/personagens-v2.webp": "2c9e3197806b4edcc9cac191a28b0b676161add2f35a5f1b0147788af52f45a3",
-        "assets/game.js": "1e23c842ba77d1f19d00c4e5c57f8da2dec4cc2a668a879c5c0fb7170d02c767",
+        "assets/game.js": "dfca029cdc4a4d28b7adca9236936460ccf3a3d2c382e6ad808957d11329f37c",
         "apoio/apoio.css": "e683c3568d6c67b46ebfe461caf4bacc5cc541245a05411e697b4b31f8b933b6",
         "apoio/banco.json": "b89032319e32db3e94bd1662d00459db9a069497c20309bf28d813a59c7061ed",
         "apoio/apoio.js": "9be8a37d7d27b1b3ad86cbe44f25c5fe88ef353e13e93f3b575999840f1491dd",
         "apoio/index.html": "500083c1fe750e04c6dc755d3963921cf850112bf32b68a26631a9c3f217853b",
-        "exemplos/conteudo.json": "f41e7dace563db2b0a858c4213a153df4a7208c61e55a6bc55b6f49492dcc086",
-        "exemplos/index.html": "c2c91dab7c7906f17001019c58addd3ceb75fe8b60b9ccee36b063e3f4be6b28",
-        "exemplos/assets/style.css": "7a92c0f271b408db03f5339d3c33973897d14e446417971fbcb2765fa9efa3e7",
+        "exemplos/conteudo.json": "9a729018a55ba80904a06e011d09812e42537cfd5c15c7df863785e85f44e045",
+        "exemplos/index.html": "dbf621e7b6f85f5c981e45b0eaec310d051481915a5b025349959cd757bbea7c",
+        "exemplos/assets/style.css": "4836a87cf874570e3cd78dc6460196141beb4d6b85dbc84572191f96a66b398c",
         "exemplos/assets/cenario-v2.webp": "ff01ecd6674c0fa3a7063d3cb0b3da7930fe5a31d47a924c9fde4e54c1f87d7d",
         "exemplos/assets/personagens-v2.webp": "2c9e3197806b4edcc9cac191a28b0b676161add2f35a5f1b0147788af52f45a3",
-        "exemplos/assets/game.js": "9bdc64c6a864ec4d22784d685c069e52db15a5c1dd3185da6b1868a6987a7c75"
+        "exemplos/assets/game.js": "d9742e62895b03d977ec4f82052eadca1e1789f903c9d1d8be06e3d34fd23644"
       },
       "revisao_humana": "Relações e exemplos revistos na autoria; compreensão em sala e aparelho físico pendentes.",
-      "revisao_visual": "Fundos por tema e sprite sheet gerados; missões, versões, bancos e chave de progresso comparados ao estado anterior."
+      "revisao_visual": "Fundos por tema e sprite sheet gerados; missões, versões, bancos e chave de progresso comparados ao estado anterior.",
+      "revisao_didatica": "didatica-1: contexto, palavras fáceis, exemplo resolvido, desenho e passos; ajudas retornam à mesma fala sem avanço ou nota."
     },
     "observatorio-das-sombras": {
       "bloqueado": 0,
@@ -63,25 +65,26 @@
       "conteudo_sha256": null,
       "clareza_sha256": null,
       "plataforma_arquivos": {
-        "conteudo.json": "753fa4fe48c4c897039696b2b39d39995dd2154f43f92cdc8a2966baf2ffc567",
-        "index.html": "bb1ce64ec3ecde25d90125ef451e7f4a706ba75fde507e304f12fdc456fd76fb",
-        "assets/style.css": "7a92c0f271b408db03f5339d3c33973897d14e446417971fbcb2765fa9efa3e7",
+        "conteudo.json": "5b29405ae7832746578d09eaa8c34417df0ad14ccfd811348957c0cb988373d5",
+        "index.html": "bfc0fcfdbe1a339e9e6722dd8e83f9ffd5f971cd1f33d3d8a4585904d5dcda59",
+        "assets/style.css": "4836a87cf874570e3cd78dc6460196141beb4d6b85dbc84572191f96a66b398c",
         "assets/cenario-v2.webp": "39c22c455b600827fec0b6d0ce68ddb6eb146994a4b86c28d673732cbdb6065f",
         "assets/personagens-v2.webp": "2c9e3197806b4edcc9cac191a28b0b676161add2f35a5f1b0147788af52f45a3",
-        "assets/game.js": "1e23c842ba77d1f19d00c4e5c57f8da2dec4cc2a668a879c5c0fb7170d02c767",
+        "assets/game.js": "dfca029cdc4a4d28b7adca9236936460ccf3a3d2c382e6ad808957d11329f37c",
         "apoio/apoio.css": "e5e13dcc94f52a103384d20c8f7b8e67b9075d55e89863f37cf0d5ef54ff94a2",
         "apoio/banco.json": "e462994e4f46d322716a2988ca51c5cbfb9e9b958c945e96c4f9b44bb7719422",
         "apoio/apoio.js": "9be8a37d7d27b1b3ad86cbe44f25c5fe88ef353e13e93f3b575999840f1491dd",
         "apoio/index.html": "a4a6f36b3bb7270892266db331ba9e936d83a411ca6e19829cfe33454773ca6a",
-        "exemplos/conteudo.json": "ecaccf14f6a9bf4f197ad119561eb70a69f9f2058c2bf1c445eb63a6f0094e2b",
-        "exemplos/index.html": "514904ced8e60f9c0c8f2ef8c2c9330b39e89ec2167cacfc16563bee05338f0a",
-        "exemplos/assets/style.css": "7a92c0f271b408db03f5339d3c33973897d14e446417971fbcb2765fa9efa3e7",
+        "exemplos/conteudo.json": "fe6a5050609f126dc589878ceb2103e02225546bd8b0039284508aba0bc51387",
+        "exemplos/index.html": "02d6dad8612cb9c08fd2035f9e65993262b1c734d360c09de3d2c3986370d522",
+        "exemplos/assets/style.css": "4836a87cf874570e3cd78dc6460196141beb4d6b85dbc84572191f96a66b398c",
         "exemplos/assets/cenario-v2.webp": "39c22c455b600827fec0b6d0ce68ddb6eb146994a4b86c28d673732cbdb6065f",
         "exemplos/assets/personagens-v2.webp": "2c9e3197806b4edcc9cac191a28b0b676161add2f35a5f1b0147788af52f45a3",
-        "exemplos/assets/game.js": "9bdc64c6a864ec4d22784d685c069e52db15a5c1dd3185da6b1868a6987a7c75"
+        "exemplos/assets/game.js": "d9742e62895b03d977ec4f82052eadca1e1789f903c9d1d8be06e3d34fd23644"
       },
       "revisao_humana": "Relações e exemplos revistos na autoria; compreensão em sala e aparelho físico pendentes.",
-      "revisao_visual": "Fundos por tema e sprite sheet gerados; missões, versões, bancos e chave de progresso comparados ao estado anterior."
+      "revisao_visual": "Fundos por tema e sprite sheet gerados; missões, versões, bancos e chave de progresso comparados ao estado anterior.",
+      "revisao_didatica": "didatica-1: contexto, palavras fáceis, exemplo resolvido, desenho e passos; ajudas retornam à mesma fala sem avanço ou nota."
     },
     "oficina-do-calor": {
       "bloqueado": 0,
@@ -90,25 +93,26 @@
       "conteudo_sha256": null,
       "clareza_sha256": null,
       "plataforma_arquivos": {
-        "conteudo.json": "68c622bb5cdc93da6255bb951710da699bc797587a6a99dac6cf397a268d9ceb",
-        "index.html": "92a7b58ffb92f0cb760ebcc2ae2d613976640f9beb9c69dc8702a8691dadfefa",
-        "assets/style.css": "7a92c0f271b408db03f5339d3c33973897d14e446417971fbcb2765fa9efa3e7",
+        "conteudo.json": "c134b1a2a95459fb8805b850615ec3b42cb34d6b2e2ac752f056102bbef15c51",
+        "index.html": "1fad689b84af307a811c09d3a4d47f4678349d62c13c3d519ae605c2a7c91f54",
+        "assets/style.css": "4836a87cf874570e3cd78dc6460196141beb4d6b85dbc84572191f96a66b398c",
         "assets/cenario-v2.webp": "a73c898890e78140305728681d3f00ed6a9c97ca28a88e891b7a30febf9d1566",
         "assets/personagens-v2.webp": "2c9e3197806b4edcc9cac191a28b0b676161add2f35a5f1b0147788af52f45a3",
-        "assets/game.js": "1e23c842ba77d1f19d00c4e5c57f8da2dec4cc2a668a879c5c0fb7170d02c767",
+        "assets/game.js": "dfca029cdc4a4d28b7adca9236936460ccf3a3d2c382e6ad808957d11329f37c",
         "apoio/apoio.css": "45cc460f0916b23c8f875a104c95ed6d68c87e3e96175408beeb6adb499fa23d",
         "apoio/banco.json": "0bb3fd56cbbd93dfa6ace2f967541914ad168ffd20263fc7fee7cd1276f74dd2",
         "apoio/apoio.js": "9be8a37d7d27b1b3ad86cbe44f25c5fe88ef353e13e93f3b575999840f1491dd",
         "apoio/index.html": "ae1807eb8667639e20523b6d2571683b88b0a37fd42004fe0e5f509eb51a0459",
-        "exemplos/conteudo.json": "aa61641ebd94d47bdc3a95db7b2dc8a566a4473d1e56dfa8d843cab0c6cb3408",
-        "exemplos/index.html": "1f963381664e242fd5495915e6e5c27ec56524e4bfde5176b1a1ccffbb74e409",
-        "exemplos/assets/style.css": "7a92c0f271b408db03f5339d3c33973897d14e446417971fbcb2765fa9efa3e7",
+        "exemplos/conteudo.json": "8e2609e5a886a74e98a766e10e2dd3f56108fe17a614efe5d7c4d680d441cd07",
+        "exemplos/index.html": "da967bdf6cded2cbb15a0e57ed797de572316122b65444d06f3efc7adbb83187",
+        "exemplos/assets/style.css": "4836a87cf874570e3cd78dc6460196141beb4d6b85dbc84572191f96a66b398c",
         "exemplos/assets/cenario-v2.webp": "a73c898890e78140305728681d3f00ed6a9c97ca28a88e891b7a30febf9d1566",
         "exemplos/assets/personagens-v2.webp": "2c9e3197806b4edcc9cac191a28b0b676161add2f35a5f1b0147788af52f45a3",
-        "exemplos/assets/game.js": "9bdc64c6a864ec4d22784d685c069e52db15a5c1dd3185da6b1868a6987a7c75"
+        "exemplos/assets/game.js": "d9742e62895b03d977ec4f82052eadca1e1789f903c9d1d8be06e3d34fd23644"
       },
       "revisao_humana": "Relações e exemplos revistos na autoria; compreensão em sala e aparelho físico pendentes.",
-      "revisao_visual": "Fundos por tema e sprite sheet gerados; missões, versões, bancos e chave de progresso comparados ao estado anterior."
+      "revisao_visual": "Fundos por tema e sprite sheet gerados; missões, versões, bancos e chave de progresso comparados ao estado anterior.",
+      "revisao_didatica": "didatica-1: contexto, palavras fáceis, exemplo resolvido, desenho e passos; ajudas retornam à mesma fala sem avanço ou nota."
     }
   }
 }
