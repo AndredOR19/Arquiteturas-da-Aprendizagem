@@ -78,3 +78,7 @@ Horário confirmado pelo professor: manhã192 História,171 Práticas Experiment
 
 ## Decisão autoral permanente — visual e didática das aulas jogáveis
 O Prof. André aprovou o visual-2 das quatro aulas jogáveis e determinou que não precise pedir novamente fundos elaborados e personagens escolares detalhados. Consultar sempre prompts/PROMPT_AULA_JOGAVEL.md (3.10.2), o lote aulas/quintas-jogaveis e o componente central. Nova exigência: linguagem extremamente simples para crianças, contexto antes das medidas/números, exemplo fácil e completo, botão/objeto/lugar/próxima ação explícitos. Incluir ajuda dentro dos diálogos sem penalizar. Não voltar a falas técnicas e soltas nem a cenário padrão de blocos. Registro documental não é memória universal: cada execução deve consultar essas fontes vivas.
+
+
+## Próximas aulas jogáveis — 03/12/2026
+Consultar prompts/PROMPT_AULA_JOGAVEL.md (3.10.3), seção 7. Priorizar montar estruturas, experimentar com efeitos visíveis e conversar para resolver situações, conforme o conteúdo. O professor restringiu estas novidades às próximas aulas. É requisito futuro: não declarar motor implementado nem alterar as quatro aulas atuais por este pedido. Manter linguagem extremamente simples, exemplo anterior à tarefa, acessibilidade e visual aprovado.

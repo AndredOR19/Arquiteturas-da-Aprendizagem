@@ -1,5 +1,5 @@
 # Prompt vigente — Aula jogável
-Versão pedagógica: **3.10.2**. Diretriz expressa do Prof. André, registrada nesta sessão de 02/12/2026 (Vacaria/RS).
+Versão pedagógica: **3.10.3**. Diretriz expressa do Prof. André, registrada nesta sessão de 02/12/2026 (Vacaria/RS).
 
 ## Consulta obrigatória em cada pedido
 Leia este arquivo, AGENTS.md, MEMORIA_OPERACIONAL_AULAS.md e o Prompt Mestre na revisão atual de AndredOR19/Arquiteturas-da-Aprendizagem. Consulte também docs/AULAS-JOGAVEIS.md, docs/DIRETRIZ-VISUAL-EIE-JUVENIL.md e o motor estacao/plataforma na revisão atual de AndredOR19/Biblioteca-de-Diagramacao. Não depender da lembrança do chat. Use planos, currículo e horário confirmados. Fonte documental consultável não equivale a memória automática em qualquer conversa.
@@ -45,3 +45,17 @@ A aventura ensina: conversar, explorar, saltar, recolher, transportar, usar desc
 
 ## Estado desta revisão
 Diretriz autoral permanente, aplicável às próximas aulas jogáveis. O visual-2 é aprovado pelo professor. Os diálogos didatica-1 são a revisão solicitada para estas quatro aulas; a eficácia com estudantes continua a ser observada pelo professor. Não recertifica todo o acervo nem muda a referência geral de outras modalidades de aula.
+
+## 7. Novas mecânicas para as próximas aulas — diretriz de 03/12/2026
+Pedido do Prof. André: aplicar nas próximas produções; não alterar as quatro aulas atuais por esta diretriz. Esta seção define requisitos de implementação futura, não declara recursos já implementados no motor.
+
+Priorizar três formas de aprender agindo, escolhidas conforme o objetivo curricular:
+- **Montar estruturas:** encaixar ou organizar peças para construir algo que funcione. Exemplo: montar uma ponte com partes iguais para trabalhar frações. Oferecer seleção e encaixe por botões/teclado, além de eventual arraste.
+- **Experimentar com resultados visíveis:** manipular uma variável e observar o efeito, podendo repetir e comparar. Exemplos: mover a luz e observar a sombra; trocar o revestimento de um recipiente e comparar a conservação do calor. Identificar simulações e suas simplificações; não inventar medições físicas.
+- **Conversar para resolver situações:** ouvir necessidades dos personagens, escolher uma ação concreta, observar a consequência e poder rever a decisão. Em História, usar contexto e fontes; não reduzir conflitos históricos a uma única resposta moral descontextualizada.
+
+Sequência obrigatória: situação cotidiana → explicação extremamente simples → exemplo resolvido diferente → ação do aluno → efeito visível → explicação do resultado. Não transformar as novas ações em perguntas de múltipla escolha a cada obstáculo. Perguntas fáceis ficam na retomada final.
+
+Garantir TTS opcional, instruções curtas, ajuda sem penalização e alternativa sem rapidez, precisão motora ou arraste obrigatório. Não usar destreza como nota curricular. Mostrar a relação entre ação e conteúdo para evitar acertos por tentativa sem compreensão.
+
+Implementar no componente central, testar e integrar à próxima aula adequada antes de declarar disponível. Preservar cenários/personagens aprovados, percursos inclusivos, relatórios e o progresso das aulas existentes. Atualizações em sessões existentes exigem compatibilidade explícita; esta autorização trata das próximas aulas.

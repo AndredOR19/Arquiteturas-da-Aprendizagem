@@ -234,3 +234,7 @@ Quando o professor pedir “aula jogável”, ler prompts/ADENDO_AULA_JOGAVEL_3_
 
 ## Aula jogável — 3.10.2, leitura obrigatória
 Consultar prompts/PROMPT_AULA_JOGAVEL.md a cada pedido. Manter visual-2 aprovado e personagens escolares detalhados. Linguagem extremamente simples, contexto antes de número/medida, exemplo fácil resolvido com outros dados e passo exato no jogo. Ajudas Não entendi / Mostre um exemplo / Como faço no jogo retornam à mesma fala sem penalização. Preservar bancos, IDs, critérios e progresso em revisão. Conferir a implementação real antes de afirmar atualização.
+
+
+## Próximas aulas jogáveis — 03/12/2026
+Consultar prompts/PROMPT_AULA_JOGAVEL.md (3.10.3), seção 7. Priorizar montar estruturas, experimentar com efeitos visíveis e conversar para resolver situações, conforme o conteúdo. O professor restringiu estas novidades às próximas aulas. É requisito futuro: não declarar motor implementado nem alterar as quatro aulas atuais por este pedido. Manter linguagem extremamente simples, exemplo anterior à tarefa, acessibilidade e visual aprovado.
