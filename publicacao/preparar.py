@@ -14,7 +14,7 @@ from alfabetizacao.validar import validar_apoio
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / '_site'
-ALLOWED = {'.html', '.css', '.js', '.json', '.svg', '.png', '.jpg', '.jpeg', '.webp', '.gif', '.mp3', '.wav', '.ogg', '.woff', '.woff2', '.ico', '.pdf'}
+ALLOWED = {'.html', '.css', '.js', '.mjs', '.json', '.svg', '.png', '.jpg', '.jpeg', '.webp', '.gif', '.mp3', '.wav', '.ogg', '.woff', '.woff2', '.ico', '.pdf'}
 
 def safe_path(base, name):
     p = (base / name).resolve()
