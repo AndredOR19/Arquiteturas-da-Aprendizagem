@@ -35,7 +35,7 @@ function teachingHelp(mode){
  if(!dialog||dialog.isHelp)return;const saved={dialog,line,onEnd},m=current(),d=m.didatica;
  const lines=mode==='example'?[d?.example||m.example]:mode==='action'?(d?.steps||[m.action]):[d?.simple||m.teach,...(d?.words||[])];
  event('teaching_help',{id:m.id,mode});stopVoice();
- talk(mode==='action'?'Como fazer no jogo':'Lia explica de outro jeito',lines,()=>{dialog=saved.dialog;line=saved.line;onEnd=saved.onEnd;showLine();$('teachingFigure').hidden=true;});
+ talk(mode==='action'?'Como fazer no jogo':'Lia explica de outro jeito',lines,()=>{dialog=saved.dialog;line=saved.line;onEnd=saved.onEnd;$('dialogue').hidden=false;showLine();$('teachingFigure').hidden=true;});
  dialog.isHelp=true;showLine();if(mode==='example'){const fig=$('teachingFigure');fig.innerHTML=exampleFigure(d?.example_visual);fig.hidden=false;}
 }
 function exampleFigure(v){if(!v)return '';const start='<svg viewBox="0 0 520 145" role="img" aria-label="'+esc(v.description)+'" xmlns="http://www.w3.org/2000/svg"><rect width="520" height="145" rx="14" fill="#fff3d7"/><g fill="#244954" font-family="system-ui" text-anchor="middle">';let body='';
