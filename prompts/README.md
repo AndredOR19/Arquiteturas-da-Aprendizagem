@@ -45,3 +45,7 @@ Pedidos com essa expressão seguem [o protocolo de missões no próprio jogo](AD
 
 ## Aula jogável — referência vigente 3.10.2
 Antes de qualquer pedido jogável, ler [PROMPT_AULA_JOGAVEL.md](PROMPT_AULA_JOGAVEL.md). Visual aprovado e linguagem extremamente simples, com situação, exemplo resolvido e ação clara no jogo. A regra é permanente; revisão documental e atualização real das aulas são estados distintos.
+
+
+## Aula jogável 3.10.4 — passagens de luz
+Consultar prompts/PROMPT_AULA_JOGAVEL.md, seção 8: lançar luz em blocos e alavancas, desviar de bolas e passagem assistida sem efeito na nota. Novas aulas somente; preservar as publicadas. Motor e integração opcional testados em software; publicação e conferência por aula são estados separados.

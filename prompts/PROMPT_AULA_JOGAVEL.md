@@ -1,5 +1,5 @@
 # Prompt vigente — Aula jogável
-Versão pedagógica: **3.10.3**. Diretriz expressa do Prof. André, registrada nesta sessão de 02/12/2026 (Vacaria/RS).
+Versão pedagógica: **3.10.4**. Diretriz expressa do Prof. André, registrada nesta sessão de 02/12/2026 (Vacaria/RS).
 
 ## Consulta obrigatória em cada pedido
 Leia este arquivo, AGENTS.md, MEMORIA_OPERACIONAL_AULAS.md e o Prompt Mestre na revisão atual de AndredOR19/Arquiteturas-da-Aprendizagem. Consulte também docs/AULAS-JOGAVEIS.md, docs/DIRETRIZ-VISUAL-EIE-JUVENIL.md e o motor estacao/plataforma na revisão atual de AndredOR19/Biblioteca-de-Diagramacao. Não depender da lembrança do chat. Use planos, currículo e horário confirmados. Fonte documental consultável não equivale a memória automática em qualquer conversa.
@@ -59,3 +59,13 @@ Sequência obrigatória: situação cotidiana → explicação extremamente simp
 Garantir TTS opcional, instruções curtas, ajuda sem penalização e alternativa sem rapidez, precisão motora ou arraste obrigatório. Não usar destreza como nota curricular. Mostrar a relação entre ação e conteúdo para evitar acertos por tentativa sem compreensão.
 
 Implementar no componente central, testar e integrar à próxima aula adequada antes de declarar disponível. Preservar cenários/personagens aprovados, percursos inclusivos, relatórios e o progresso das aulas existentes. Atualizações em sessões existentes exigem compatibilidade explícita; esta autorização trata das próximas aulas.
+
+## 8. Desviar, lançar luz e abrir passagens — 03/12/2026
+Diretriz solicitada pelo professor para as próximas aulas, incluindo o lote de sexta-feira confirmado nesta sessão.
+- Bolas rolando, blocos destrutíveis, alvos e alavancas distantes podem compor trechos de aventura. Usar lançador de luz; personagens escolares são parceiros, não alvos.
+- Ensinar com fala simples: “Veja o bloco rachado. Fique perto dele, olhe para o bloco e use Lançar luz. Depois de três acertos, o caminho abre.” A alavanca recebe um acerto e altera uma plataforma.
+- Controles por toque e teclado (F), mira assistida ativada inicialmente e botão “Abrir passagem com ajuda”. Possibilidade de repetir sem vidas limitadas, perda de descobertas ou cronômetro obrigatório. Avisar o trajeto das bolas; começar devagar.
+- Colisão com bola retorna ao ponto seguro. Destruição, disparos, rapidez, saltos e assistência são eventos motores separados da avaliação curricular; nunca transformá-los em nota ou prova de compreensão.
+- Preservar conteúdo, relatório, apoio associativo direto e sessões anteriores. Não impor plataforma, mira, combate ou desvio ao apoio não leitor. Não alterar automaticamente as aulas já publicadas.
+- Implementar e testar no motor central: colisão dos disparos, limites/cadência, barreira removida também na física, alavanca/plataforma, persistência, pausa nos diálogos e alternativa assistida. Registrar publicação por aula separadamente.
+Estado desta revisão: componente técnico passagens.mjs e integração opcional na fábrica preparados e testados em software; verificar publicação e interface de cada nova aula antes de anunciar pronta.

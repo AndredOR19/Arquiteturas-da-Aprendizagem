@@ -238,3 +238,7 @@ Consultar prompts/PROMPT_AULA_JOGAVEL.md a cada pedido. Manter visual-2 aprovado
 
 ## Próximas aulas jogáveis — 03/12/2026
 Consultar prompts/PROMPT_AULA_JOGAVEL.md (3.10.3), seção 7. Priorizar montar estruturas, experimentar com efeitos visíveis e conversar para resolver situações, conforme o conteúdo. O professor restringiu estas novidades às próximas aulas. É requisito futuro: não declarar motor implementado nem alterar as quatro aulas atuais por este pedido. Manter linguagem extremamente simples, exemplo anterior à tarefa, acessibilidade e visual aprovado.
+
+
+## Aula jogável 3.10.4 — passagens de luz
+Consultar prompts/PROMPT_AULA_JOGAVEL.md, seção 8: lançar luz em blocos e alavancas, desviar de bolas e passagem assistida sem efeito na nota. Novas aulas somente; preservar as publicadas. Motor e integração opcional testados em software; publicação e conferência por aula são estados separados.

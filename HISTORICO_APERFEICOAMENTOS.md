@@ -456,3 +456,7 @@ Após a aplicação em sala, os estudantes continuaram sem entender relações e
 
 ## Integração documental SEDUC-RS — 17/11/2026
 Pedido: concluir a integração do portal Ensino Médio Gaúcho. Incorporados os originais RCGEM_Jul_22.pdf e cadernos_eletivas.pdf (edição 2023, atualizada em 04/04/2023), extrações de consulta, metadados de proveniência e SHA-256 no catálogo curricular. Índice e README conectados aos arquivos reais. Acrescentada validação de integridade da base. Não há alteração pedagógica do Prompt Mestre nem migração de aulas/motor privado. Eletivas 2024, Redação e Resolução de Problemas permanecem aguardando documento após HTTP 404; aprofundamento_enem.pdf também indisponível. Vigência de todas as fontes para 2026 não confirmada. Verificações: leitura de capa/folha de rosto e amostras por página, pdfinfo/pdftotext, hashes, validador curricular, banco pedagógico e catálogo de arquiteturas.
+
+
+## Aula jogável 3.10.4 — passagens de luz
+Consultar prompts/PROMPT_AULA_JOGAVEL.md, seção 8: lançar luz em blocos e alavancas, desviar de bolas e passagem assistida sem efeito na nota. Novas aulas somente; preservar as publicadas. Motor e integração opcional testados em software; publicação e conferência por aula são estados separados.
