@@ -86,3 +86,8 @@ Consultar prompts/PROMPT_AULA_JOGAVEL.md (3.10.3), seção 7. Priorizar montar e
 
 ## Aula jogável 3.10.4 — passagens de luz
 Consultar prompts/PROMPT_AULA_JOGAVEL.md, seção 8: lançar luz em blocos e alavancas, desviar de bolas e passagem assistida sem efeito na nota. Novas aulas somente; preservar as publicadas. Motor e integração opcional testados em software; publicação e conferência por aula são estados separados.
+
+
+## Sexta-feira 04/12/2026 — grade confirmada e lote novo
+Confirmação expressa do Prof. André em 03/12: manhã 1º–2º 192 Práticas Experimentais (Herbert), 3º 221 História, 4º–5º 182 Cultura Digital; tarde 1º–2º 161 Práticas Experimentais (Mariana), 3º–4º 211 História. Sem Ensino Religioso adicional neste lote. Esta confirmação não torna o horário permanentemente válido para outras datas.
+Lote `aulas/passagens-de-luz`, prompt 3.10.4. Lançador de luz, blocos destrutíveis, alavanca e bolas são eventos motores sem efeito na avaliação. Cinco conteúdos com 32 missões cada; exemplos opcionais e apoio associativo em rotas separadas. 152 arquivos do lote conferidos nos dois destinos; teste de disparos e viewport móvel no navegador. Observação em sala e aparelho físico permanecem pendentes. Plano de Herbert não localizado; proposta metodológica identificada. Manter os arquivos antigos e suas sessões.

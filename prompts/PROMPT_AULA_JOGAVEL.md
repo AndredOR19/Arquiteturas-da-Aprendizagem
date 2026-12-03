@@ -69,3 +69,7 @@ Diretriz solicitada pelo professor para as próximas aulas, incluindo o lote de 
 - Preservar conteúdo, relatório, apoio associativo direto e sessões anteriores. Não impor plataforma, mira, combate ou desvio ao apoio não leitor. Não alterar automaticamente as aulas já publicadas.
 - Implementar e testar no motor central: colisão dos disparos, limites/cadência, barreira removida também na física, alavanca/plataforma, persistência, pausa nos diálogos e alternativa assistida. Registrar publicação por aula separadamente.
 Estado desta revisão: componente técnico passagens.mjs e integração opcional na fábrica preparados e testados em software; verificar publicação e interface de cada nova aula antes de anunciar pronta.
+
+
+## Referência funcional — lote de sexta confirmado
+As cinco aulas do lote `aulas/passagens-de-luz` usam o componente central opcional `estacao/plataforma/passagens.mjs`. Hub: https://arquiteturas-aulas.vercel.app/laboratorios/passagens-de-luz/ . Arquivos e endereços foram conferidos nos dois destinos; disparos, barreira e ajuda foram testados no navegador. Testes técnicos não comprovam aprendizagem nem homologação em aparelho físico. Aulas antigas continuam preservadas; a referência visual aprovada permanece a indicada na seção 1 até nova aprovação docente.
