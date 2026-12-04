@@ -14,3 +14,6 @@ label{display:block;margin:15px 0}input,select{font:inherit;max-width:100%;paddi
 
 /* Controles 1: direções independentes do salto. */
 .walk{display:flex;gap:6px;flex-wrap:wrap;max-width:220px}.walk button{min-width:42px}#interact{white-space:nowrap}@media(max-width:650px){.walk{width:112px;gap:4px}.walk button{min-width:44px;padding:8px;font-size:17px;height:40px}#controls .rightControls button{padding:10px}.light-controls button{font-size:12px}.dialogue{bottom:210px;max-height:calc(100% - 250px)}}
+
+/* Controls anchor: keep every touch action inside the game viewport. */
+#controls{position:absolute;inset:auto 0 0;height:152px;pointer-events:none}#controls button{pointer-events:auto}#controls .walk,#controls .rightControls{bottom:86px}#controls .light-controls{position:absolute;left:0;right:0;bottom:8px;pointer-events:auto}#game:has(.dialogue:not([hidden])) .toast{visibility:hidden}@media(max-width:650px){#controls:has(.light-controls){bottom:0;height:188px}#controls .walk,#controls .rightControls{bottom:96px}.toast{bottom:196px}}
