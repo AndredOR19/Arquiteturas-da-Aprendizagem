@@ -1,0 +1,89 @@
+{
+  "version": "0.1",
+  "checked": "2026-12-04",
+  "status": "catalogued-not-downloaded",
+  "assets": [
+    {
+      "author": "Kenney",
+      "name": "City Kit Roads",
+      "url": "https://kenney.nl/assets/city-kit-roads",
+      "use": "roads",
+      "license": "CC0-1.0",
+      "status": "source-license-verified",
+      "imported": false
+    },
+    {
+      "author": "Kenney",
+      "name": "City Kit Suburban",
+      "url": "https://kenney.nl/assets/city-kit-suburban",
+      "use": "houses",
+      "license": "CC0-1.0",
+      "status": "source-license-verified",
+      "imported": false
+    },
+    {
+      "author": "Kenney",
+      "name": "City Kit Commercial",
+      "url": "https://kenney.nl/assets/city-kit-commercial",
+      "use": "buildings",
+      "license": "CC0-1.0",
+      "status": "source-license-verified",
+      "imported": false
+    },
+    {
+      "author": "Kenney",
+      "name": "Car Kit",
+      "url": "https://kenney.nl/assets/car-kit?part=ea24a059-a796-4e01-a4fb-067c45433824",
+      "use": "vehicles",
+      "license": "CC0-1.0",
+      "status": "source-license-verified",
+      "imported": false
+    },
+    {
+      "author": "Kenney",
+      "name": "Furniture Kit",
+      "url": "https://kenney.nl/assets/furniture-kit",
+      "use": "interiors",
+      "license": "CC0-1.0",
+      "status": "source-license-verified",
+      "imported": false
+    },
+    {
+      "author": "Kenney",
+      "name": "Prototype Kit",
+      "url": "https://kenney.nl/assets/prototype-kit",
+      "use": "prototyping",
+      "license": "CC0-1.0",
+      "status": "source-license-verified",
+      "imported": false
+    },
+    {
+      "author": "Kenney",
+      "name": "City Kit Industrial",
+      "url": "https://kenney.nl/assets/city-kit-industrial",
+      "use": "industry",
+      "license": "CC0-1.0",
+      "status": "source-license-verified",
+      "imported": false
+    },
+    {
+      "author": "Quaternius",
+      "name": "Ultimate Animated Character Pack",
+      "url": "https://quaternius.com/packs/ultimatedanimatedcharacter",
+      "use": "npc",
+      "license": "CC0-1.0",
+      "status": "source-license-verified",
+      "imported": false
+    },
+    {
+      "author": "Kenney",
+      "name": "Tiny City",
+      "url": "https://kenney.nl/assets/tiny-city",
+      "use": "2d fallback",
+      "license": "CC0-1.0",
+      "status": "source-license-verified",
+      "imported": false
+    }
+  ],
+  "importPolicy": "Inspect bundled licenses, preserve source and attribution metadata, record version and hash, convert to GLB where appropriate; no proprietary assets."
+}
