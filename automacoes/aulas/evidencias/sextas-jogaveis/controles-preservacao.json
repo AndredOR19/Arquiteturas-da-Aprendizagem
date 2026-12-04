@@ -1,0 +1,27 @@
+{
+  "praca-das-memorias": {
+    "conteudo.json": "442a5f448b124e2f7cb35b35022f2f415264582ff9da70dca8b877b9f617b9e4",
+    "apoio/banco.json": "a5fc0ece18e6bce4317a984909d6c9843eb4bda3b221231b220e13a0d95d5393",
+    "exemplos/conteudo.json": "0e184f604d70e5eee6765ea940b599b11ec40da07a7757c9d6bafe719858f804"
+  },
+  "laboratorio-das-comparacoes": {
+    "conteudo.json": "1cacc78030bb11bcd65ae955472a92dcb16a499c225b907e49bb27ba1e3ed1db",
+    "apoio/banco.json": "d9ab1a1f426facff27d54e0221319a4746895778b0b2d0b2a9247c6128421831",
+    "exemplos/conteudo.json": "11576f3fb344a2bd5f11c3a3c9403d7d365f0d8690a7595ae4ef33b5a6ccdcd7"
+  },
+  "agencia-das-pistas": {
+    "conteudo.json": "9e148162737ca0192e0b7e2d05e8ea4df66e7bf6364583df932a26078553ad77",
+    "apoio/banco.json": "4e01dbc95d18746426cb6afa8e81c891911ee6e23689811eb9bc52b8c04583d8",
+    "exemplos/conteudo.json": "c1559930315bfa507c1a92d4f6effc2b5c8729f84d06547b0932e263071bc71e"
+  },
+  "mapas-de-muitas-historias": {
+    "conteudo.json": "7c6de048c656ff34bb7048c1de654f151355f8721707321a0a27b36cd22dd32b",
+    "apoio/banco.json": "b83cfbae650cc1dec4d6581f79ebc2aded48e534796b00c812d76241ce80997f",
+    "exemplos/conteudo.json": "d44548dc9a48305675acdd6dfc5ee94b9f7766aac51ca643cd12bc5d45255200"
+  },
+  "atelier-das-partes": {
+    "conteudo.json": "bf4b736696d56b71b4e3e1f4f6a4fae15afdecd83cc9d7ea11e7a14f274dc494",
+    "apoio/banco.json": "2949ea5b3df30f4ffee25c744ab2aa10ddea6b328340c787fe14b06ed3d86388",
+    "exemplos/conteudo.json": "e35ce8232acfeeaae8cca345bbdf4a46d5bd5e59081c4ddc9a545c58e2c882de"
+  }
+}

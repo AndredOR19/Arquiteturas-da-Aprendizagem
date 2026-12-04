@@ -1,0 +1,115 @@
+{
+  "checks": [
+    {
+      "slug": "agencia-das-pistas",
+      "route": "principal",
+      "missions": 32,
+      "wrongDelivery": true,
+      "finalWrongPreserved": true,
+      "feedbackRequired": true
+    },
+    {
+      "slug": "agencia-das-pistas",
+      "route": "exemplos",
+      "missions": 96,
+      "wrongDelivery": true,
+      "finalWrongPreserved": true,
+      "feedbackRequired": true
+    },
+    {
+      "slug": "atelier-das-partes",
+      "route": "principal",
+      "missions": 32,
+      "wrongDelivery": true,
+      "finalWrongPreserved": true,
+      "feedbackRequired": true
+    },
+    {
+      "slug": "atelier-das-partes",
+      "route": "exemplos",
+      "missions": 96,
+      "wrongDelivery": true,
+      "finalWrongPreserved": true,
+      "feedbackRequired": true
+    },
+    {
+      "slug": "laboratorio-das-comparacoes",
+      "route": "principal",
+      "missions": 32,
+      "wrongDelivery": true,
+      "finalWrongPreserved": true,
+      "feedbackRequired": true
+    },
+    {
+      "slug": "laboratorio-das-comparacoes",
+      "route": "exemplos",
+      "missions": 96,
+      "wrongDelivery": true,
+      "finalWrongPreserved": true,
+      "feedbackRequired": true
+    },
+    {
+      "slug": "mapas-de-muitas-historias",
+      "route": "principal",
+      "missions": 32,
+      "wrongDelivery": true,
+      "finalWrongPreserved": true,
+      "feedbackRequired": true
+    },
+    {
+      "slug": "mapas-de-muitas-historias",
+      "route": "exemplos",
+      "missions": 96,
+      "wrongDelivery": true,
+      "finalWrongPreserved": true,
+      "feedbackRequired": true
+    },
+    {
+      "slug": "praca-das-memorias",
+      "route": "principal",
+      "missions": 32,
+      "wrongDelivery": true,
+      "finalWrongPreserved": true,
+      "feedbackRequired": true
+    },
+    {
+      "slug": "praca-das-memorias",
+      "route": "exemplos",
+      "missions": 96,
+      "wrongDelivery": true,
+      "finalWrongPreserved": true,
+      "feedbackRequired": true
+    },
+    {
+      "slug": "agencia-das-pistas",
+      "apoio": 96,
+      "frases": 96,
+      "completed": true
+    },
+    {
+      "slug": "atelier-das-partes",
+      "apoio": 96,
+      "frases": 96,
+      "completed": true
+    },
+    {
+      "slug": "laboratorio-das-comparacoes",
+      "apoio": 96,
+      "frases": 96,
+      "completed": true
+    },
+    {
+      "slug": "mapas-de-muitas-historias",
+      "apoio": 96,
+      "frases": 96,
+      "completed": true
+    },
+    {
+      "slug": "praca-das-memorias",
+      "apoio": 96,
+      "frases": 96,
+      "completed": true
+    }
+  ],
+  "passed": true
+}

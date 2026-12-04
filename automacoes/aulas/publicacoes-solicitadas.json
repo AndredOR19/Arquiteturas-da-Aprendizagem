@@ -305,7 +305,7 @@
     {
       "aula": "praca-das-memorias",
       "destino": "aulas/passagens-de-luz/praca-das-memorias",
-      "pacote_sha256": "afee647f4c3c935d7cd9236a9ac1e0ab4e43e844aa416af749a3697a6eafd374",
+      "pacote_sha256": "7d7a2a5303f25c9db3225c4e114c978603465f96f8a2ad4e4a3cf31cbb3c51f6",
       "estado": "publicacao_solicitada_com_revisoes_pendentes",
       "solicitacao_usuario": "03/12/2026: Prof. André pediu as aulas de sexta, confirmou a grade e autorizou a mecânica de lançar luz e o registro no prompt. Publicação integra o padrão já autorizado.",
       "linguagem_relatorio": "automacoes/aulas/evidencias/sextas-jogaveis/linguagem.json",
@@ -319,7 +319,7 @@
     {
       "aula": "laboratorio-das-comparacoes",
       "destino": "aulas/passagens-de-luz/laboratorio-das-comparacoes",
-      "pacote_sha256": "a909159d7509e81746cdc65e1c9508b8ac3d5a214f9e08c0b3dc118e9f2e3fe9",
+      "pacote_sha256": "0929e5a0cee455f5609063dee6b6384c8894c0cfb0ce582092f151f84ad21c4f",
       "estado": "publicacao_solicitada_com_revisoes_pendentes",
       "solicitacao_usuario": "03/12/2026: Prof. André pediu as aulas de sexta, confirmou a grade e autorizou a mecânica de lançar luz e o registro no prompt. Publicação integra o padrão já autorizado.",
       "linguagem_relatorio": "automacoes/aulas/evidencias/sextas-jogaveis/linguagem.json",
@@ -333,7 +333,7 @@
     {
       "aula": "agencia-das-pistas",
       "destino": "aulas/passagens-de-luz/agencia-das-pistas",
-      "pacote_sha256": "e7ead99dd60e35b0820e0e47fd5f023d0106191188c5c2ef21550e71a7025a08",
+      "pacote_sha256": "263e9f676bfa7c2dea1fc9b2695070c048b6fb5277dfd9476104fc12ab5a0770",
       "estado": "publicacao_solicitada_com_revisoes_pendentes",
       "solicitacao_usuario": "03/12/2026: Prof. André pediu as aulas de sexta, confirmou a grade e autorizou a mecânica de lançar luz e o registro no prompt. Publicação integra o padrão já autorizado.",
       "linguagem_relatorio": "automacoes/aulas/evidencias/sextas-jogaveis/linguagem.json",
@@ -347,7 +347,7 @@
     {
       "aula": "mapas-de-muitas-historias",
       "destino": "aulas/passagens-de-luz/mapas-de-muitas-historias",
-      "pacote_sha256": "2e1699243611d9e9adbbe97d1a1bafe23a5c4babde79db8d78ea904e570925a2",
+      "pacote_sha256": "69a8fa5ed0ff611b8c2c2ff40f3df56aabcd81bf3001b827e365807466127ff6",
       "estado": "publicacao_solicitada_com_revisoes_pendentes",
       "solicitacao_usuario": "03/12/2026: Prof. André pediu as aulas de sexta, confirmou a grade e autorizou a mecânica de lançar luz e o registro no prompt. Publicação integra o padrão já autorizado.",
       "linguagem_relatorio": "automacoes/aulas/evidencias/sextas-jogaveis/linguagem.json",
@@ -361,7 +361,7 @@
     {
       "aula": "atelier-das-partes",
       "destino": "aulas/passagens-de-luz/atelier-das-partes",
-      "pacote_sha256": "e98824ecea092455a9d3be4d62097b0df248945901661a83881938635e29078e",
+      "pacote_sha256": "02f35bdfee11add57221c12eb6d90741099a84aba2edfabeff97d0e87b932efd",
       "estado": "publicacao_solicitada_com_revisoes_pendentes",
       "solicitacao_usuario": "03/12/2026: Prof. André pediu as aulas de sexta, confirmou a grade e autorizou a mecânica de lançar luz e o registro no prompt. Publicação integra o padrão já autorizado.",
       "linguagem_relatorio": "automacoes/aulas/evidencias/sextas-jogaveis/linguagem.json",

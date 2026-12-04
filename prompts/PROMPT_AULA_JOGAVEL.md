@@ -1,5 +1,5 @@
 # Prompt vigente — Aula jogável
-Versão pedagógica: **3.10.4**. Diretriz expressa do Prof. André, registrada nesta sessão de 02/12/2026 (Vacaria/RS).
+Versão pedagógica: **3.10.5**. Diretriz expressa do Prof. André, registrada nesta sessão de 02/12/2026 (Vacaria/RS).
 
 ## Consulta obrigatória em cada pedido
 Leia este arquivo, AGENTS.md, MEMORIA_OPERACIONAL_AULAS.md e o Prompt Mestre na revisão atual de AndredOR19/Arquiteturas-da-Aprendizagem. Consulte também docs/AULAS-JOGAVEIS.md, docs/DIRETRIZ-VISUAL-EIE-JUVENIL.md e o motor estacao/plataforma na revisão atual de AndredOR19/Biblioteca-de-Diagramacao. Não depender da lembrança do chat. Use planos, currículo e horário confirmados. Fonte documental consultável não equivale a memória automática em qualquer conversa.
@@ -73,3 +73,17 @@ Estado desta revisão: componente técnico passagens.mjs e integração opcional
 
 ## Referência funcional — lote de sexta confirmado
 As cinco aulas do lote `aulas/passagens-de-luz` usam o componente central opcional `estacao/plataforma/passagens.mjs`. Hub: https://arquiteturas-aulas.vercel.app/laboratorios/passagens-de-luz/ . Arquivos e endereços foram conferidos nos dois destinos; disparos, barreira e ajuda foram testados no navegador. Testes técnicos não comprovam aprendizagem nem homologação em aparelho físico. Aulas antigas continuam preservadas; a referência visual aprovada permanece a indicada na seção 1 até nova aprovação docente.
+
+## 9. Controles de teclado e toque — 3.10.5
+Pedido expresso do professor: mover e realizar ações sem depender do mouse.
+| Controle | Ação |
+|---|---|
+| ← e → | Andar para os lados |
+| ↑ e ↓ | Subir e descer escadas; ↓ também desce de uma plataforma |
+| Espaço | Pular |
+| Enter ou Enter numérico | Iniciar, conversar, pegar e entregar; continuar as falas |
+| F | Lançar luz |
+
+Separar salto e movimento vertical: ↑ não é atalho de pulo. Nas aulas de plataforma, o movimento vertical tem escadas visíveis; não prometer voo livre. Manter botões de toque para as mesmas ações, pistas de controle e alternativa assistida.
+Enter avança uma fala por acionamento, sem repetição automática e sem dupla ativação. Em botões, links, campos, menus e checagens finais, preservar o funcionamento nativo do teclado e o foco; não converter Enter em acerto automático. Depois de uma ação no mundo, devolver o foco ao jogo quando não houver diálogo ou painel.
+Preservar missões, respostas, bancos inclusivos, versões de conteúdo, nota e progresso salvo. Mudança de controle não autoriza refazer a avaliação nem migrar o apoio associativo para plataforma. Conferir teclado, toque, subida/descida, salto, diálogo, entrega, foco e publicação. Motor reutilizável e cinco aulas de Passagens de Luz atualizados; outras aulas legadas não são migradas automaticamente.

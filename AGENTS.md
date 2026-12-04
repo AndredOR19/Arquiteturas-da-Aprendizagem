@@ -242,3 +242,7 @@ Consultar prompts/PROMPT_AULA_JOGAVEL.md (3.10.3), seção 7. Priorizar montar e
 
 ## Aula jogável 3.10.4 — passagens de luz
 Consultar prompts/PROMPT_AULA_JOGAVEL.md, seção 8: lançar luz em blocos e alavancas, desviar de bolas e passagem assistida sem efeito na nota. Novas aulas somente; preservar as publicadas. Motor e integração opcional testados em software; publicação e conferência por aula são estados separados.
+
+
+## Controles jogáveis — 3.10.5
+Pedido do Prof. André: setas esquerda/direita para andar, cima/baixo para escadas e descida de plataforma, somente Espaço para pular, Enter para interagir/continuar e F para luz. Manter toque, foco nativo em botões/formulários e ajuda sem nota. Atualização compatível das cinco aulas de Passagens de Luz; IDs, respostas, bancos e progresso preservados. Consultar o prompt vigente e testar o motor central antes de novas produções.
