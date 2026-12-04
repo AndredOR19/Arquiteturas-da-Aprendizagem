@@ -1,0 +1,12 @@
+import assert from "node:assert/strict";
+import {readFile} from "node:fs/promises";
+const code=await readFile(new URL("../engines/movement.js",import.meta.url),"utf8");
+const {stepPlayer}=await import("data:text/javascript;base64,"+Buffer.from(code).toString("base64"));
+const player=()=>({x:0,z:0,y:0,vy:0,heading:0,jumpHeld:false});
+let p=player();stepPlayer(p,{x:1,z:0},.05,[]);assert.ok(p.x>0);
+p=player();stepPlayer(p,{x:1,z:0},.05,[{x:1,z:0,w:1,d:2}]);assert.equal(p.x,0);
+p=player();stepPlayer(p,{x:1,z:1},.05,[]);assert.ok(Math.abs(Math.hypot(p.x,p.z)-.24)<1e-9);
+p=player();stepPlayer(p,{x:0,z:0,jump:true},.05,[]);assert.ok(p.y>0);
+for(let i=0;i<100;i++)stepPlayer(p,{x:0,z:0,jump:true},.05,[]);assert.equal(p.y,0);
+p=player();for(let i=0;i<100;i++)stepPlayer(p,{x:1,z:0},.05,[],2);assert.ok(p.x<=2);
+console.log("6 verificações de movimento concluídas");
