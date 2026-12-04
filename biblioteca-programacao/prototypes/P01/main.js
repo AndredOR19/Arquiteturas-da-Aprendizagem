@@ -2,6 +2,7 @@ import * as B from "https://esm.sh/@babylonjs/core@7.54.3?bundle";
 import {createInput} from "../../modules/input.js";
 import {stepNPC,nearestNPC} from "../../modules/npc.js";
 import {createDialogueUI} from "./dialogue-ui.js";
+import {stepVehicle,nearbyVehicle,exitPosition,nearbyPortal} from "../../modules/vehicle.js";
 import {stepPlayer} from "../../engines/movement.js";
 const canvas=document.querySelector("#world"),status=document.querySelector("#status"),error=document.querySelector("#error");
 try{
@@ -34,13 +35,37 @@ try{
  ];
  for(const n of npcs){const group=new B.TransformNode(n.id,scene);box("body",0,1.05,0,.7,.8,.4,n.color,group);box("head",0,1.72,0,.52,.52,.52,"#DDA779",group);box("leg",-.18,.38,0,.26,.7,.3,"#26374E",group);box("leg",.18,.38,0,.26,.7,.3,"#26374E",group);n.mesh=group;group.position.set(n.x,0,n.z)}
  
- engine.runRenderLoop(()=>{const dt=Math.min(engine.getDeltaTime()/1000,.05),a=input.axis();const action=input.pressed("interact"),near=nearestNPC(npcs,p);
- if(!dialogue.active&&action&&!interactHeld&&near)dialogue.open(near);
+ const vehicles=[{x:2,z:0,heading:0,speed:0,color:"#CB4F42"},{x:-24,z:18,heading:0,speed:0,color:"#3E83B9"}];
+ for(const v of vehicles){const g=new B.TransformNode("car",scene);box("chassis",0,.65,0,1.8,.7,3.5,v.color,g);box("cabin",0,1.22,-.2,1.5,.65,1.7,"#A5D9E8",g);for(const x of [-.94,.94])for(const z of [-1.1,1.1])box("wheel",x,.35,z,.32,.65,.65,"#26313A",g);g.position.set(v.x,0,v.z);v.mesh=g}
+ const portals=[{x:12,z:25,name:"Escola",destination:"school"}];
+ box("school-marker",12,.13,25,2,.12,2,"#F2CF46");
+ const cityMeshes=scene.meshes.slice();const roomMeshes=[];const roomObstacles=[];
+ function roomBox(name,x,y,z,w,h,d,c,solid=false){const m=box(name,x,y,z,w,h,d,c);roomMeshes.push(m);m.setEnabled(false);if(solid)roomObstacles.push({x,z,w,d});return m}
+ roomBox("floor",0,-.25,0,20,.5,20,"#C9B99F");
+ for(const x of [-10,10])roomBox("wall",x,1.5,0,.4,3,20,"#B7CAD4",true);
+ roomBox("wall",0,1.5,10,20,3,.4,"#B7CAD4",true);
+ roomBox("wall",0,1.5,-10,20,3,.4,"#B7CAD4",true);
+ roomBox("board",0,1.8,9.7,7,1.8,.15,"#375B4C");
+ for(const x of [-4,4])for(const z of [0,4])roomBox("desk",x,.55,z,2,1.1,1.2,"#98714A",true);
+ roomBox("exit",0,.08,-8,2,.12,2,"#F2CF46");
+ const playerMeshes=new Set(root.getChildMeshes());let driving=null,zone="city";
+ function switchZone(next){zone=next;for(const m of cityMeshes)if(!playerMeshes.has(m))m.setEnabled(next==="city");for(const m of roomMeshes)m.setEnabled(next==="school");Object.assign(p,next==="school"?{x:0,z:-6,y:0,vy:0}:{x:12,z:24,y:0,vy:0});camera.position.set(p.x,6.5,p.z-9);input.clear()}
+ engine.runRenderLoop(()=>{const dt=Math.min(engine.getDeltaTime()/1000,.05),a=input.axis();const action=input.pressed("interact"),near=zone==="city"&&!driving?nearestNPC(npcs,p):null;const car=zone==="city"&&!driving?nearbyVehicle(vehicles,p):null;const portal=!driving?nearbyPortal(zone==="city"?portals:[{x:0,z:-8,name:"Rua",destination:"city"}],p):null;
+ if(!dialogue.active&&action&&!interactHeld){
+ if(driving){const pos=exitPosition(driving,[...obstacles,...vehicles.filter(v=>v!==driving).map(v=>({x:v.x,z:v.z,w:4.2,d:4.2}))]);if(pos){driving.speed=0;Object.assign(p,pos,{y:0,vy:0});driving=null;root.setEnabled(true)}}
+ else if(portal)switchZone(portal.destination);
+ else if(car){driving=car;root.setEnabled(false);Object.assign(p,{x:car.x,z:car.z,y:0,vy:0})}
+ else if(near)dialogue.open(near);
+ }
  interactHeld=action;
- if(!dialogue.active){stepPlayer(p,{...a,run:input.pressed("run"),jump:input.pressed("jump")},dt,obstacles);for(const n of npcs){stepNPC(n,dt);n.mesh.position.set(n.x,0,n.z);n.mesh.rotation.y=n.heading||0}}
+ if(!dialogue.active){
+ if(driving){stepVehicle(driving,a,dt,[...obstacles,...vehicles.filter(v=>v!==driving).map(v=>({x:v.x,z:v.z,w:4.2,d:4.2}))]);driving.mesh.position.set(driving.x,0,driving.z);driving.mesh.rotation.y=driving.heading;Object.assign(p,{x:driving.x,z:driving.z,y:0,heading:driving.heading})}
+ else stepPlayer(p,{...a,run:input.pressed("run"),jump:input.pressed("jump")},dt,zone==="city"?obstacles:roomObstacles,zone==="city"?38:9.4);
+ if(zone==="city")for(const n of npcs){stepNPC(n,dt);n.mesh.position.set(n.x,0,n.z);n.mesh.rotation.y=n.heading||0}
+ }
  
  root.position.set(p.x,p.y,p.z);root.rotation.y=p.heading;tick+=dt*12;const walk=!dialogue.active&&(a.x||a.z)?Math.sin(tick)*.45:0;legs[0].rotation.x=walk;legs[1].rotation.x=-walk;
- const target=new B.Vector3(p.x,p.y+1.1,p.z),desired=new B.Vector3(p.x,p.y+6.5,p.z-9);camera.position=B.Vector3.Lerp(camera.position,desired,1-Math.exp(-8*dt));camera.setTarget(target);scene.render();
- elapsed+=dt;if(elapsed>.4){status.textContent=Math.round(engine.getFps())+" FPS • "+(dialogue.active?"Conversando":near?"Enter / Ação: "+near.name:"Explore as ruas");elapsed=0}});
+ const target=new B.Vector3(p.x,p.y+1.1,p.z),desired=new B.Vector3(p.x,p.y+(zone==="school"?8:6.5),p.z-(zone==="school"?5:9));camera.position=B.Vector3.Lerp(camera.position,desired,1-Math.exp(-8*dt));camera.setTarget(target);scene.render();
+ elapsed+=dt;if(elapsed>.4){status.textContent=Math.round(engine.getFps())+" FPS • "+(dialogue.active?"Conversando":driving?"Dirigindo • Enter: sair":portal?"Enter / Ação: "+portal.name:car?"Enter / Ação: dirigir":near?"Enter / Ação: "+near.name:zone==="school"?"Explore a sala":"Explore as ruas");elapsed=0}});
  window.addEventListener("resize",()=>engine.resize());window.addEventListener("pagehide",()=>{input.dispose();engine.dispose()},{once:true});
 }catch(e){error.style.display="block";error.textContent="Não foi possível iniciar o mundo 3D. Verifique WebGL e a conexão. "+e.message;status.textContent="Falha ao iniciar"}
