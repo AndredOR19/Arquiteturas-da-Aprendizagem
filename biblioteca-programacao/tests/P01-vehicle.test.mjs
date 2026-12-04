@@ -1,0 +1,10 @@
+import assert from "node:assert/strict";import {readFile} from "node:fs/promises";
+const {stepVehicle,nearbyVehicle,exitPosition,nearbyPortal}=await import("data:text/javascript;base64,"+Buffer.from(await readFile(new URL("../modules/vehicle.js",import.meta.url))).toString("base64"));
+const car=()=>({x:0,z:0,heading:0,speed:0});
+let v=car();stepVehicle(v,{z:1},.05,[]);assert.ok(v.z>0);stepVehicle(v,{z:1,x:1},.05,[]);assert.ok(v.heading>0);
+v=car();stepVehicle(v,{z:-1},.05,[]);assert.ok(v.z<0);
+v=car();stepVehicle(v,{z:1},.05,[{x:0,z:3,w:2,d:2}]);assert.equal(v.speed,0);
+v=car();assert.equal(nearbyVehicle([v],{x:0,z:2}),v);assert.equal(nearbyVehicle([v],{x:0,z:8}),null);
+assert.ok(exitPosition(v,[]));assert.equal(exitPosition(v,[{x:0,z:0,w:10,d:10}]),null);
+assert.equal(nearbyPortal([{x:1,z:0}],{x:0,z:0}).x,1);
+console.log("9 verificações aprovadas");
