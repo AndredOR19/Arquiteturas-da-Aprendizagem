@@ -1,12 +1,18 @@
-import * as B from "https://esm.sh/@babylonjs/core@7.54.3?bundle";
+
 import {createInput} from "../../modules/input.js";
 import {stepNPC,nearestNPC} from "../../modules/npc.js";
 import {createDialogueUI} from "./dialogue-ui.js";
 import {stepVehicle,nearbyVehicle,exitPosition,nearbyPortal} from "../../modules/vehicle.js";
 import {createQuests,evidence} from "../../modules/quests.js";
+import {createLearningUI} from "./learning-ui.js";
+import {speak} from "../../modules/accessibility.js";
 import {stepPlayer} from "../../engines/movement.js";
 const canvas=document.querySelector("#world"),status=document.querySelector("#status"),error=document.querySelector("#error");
+let gameInput=null;
+const learning=createLearningUI({clear(){gameInput?.clear()}});
+document.querySelector("#hear-mission").onclick=()=>{if(!speak(document.querySelector("#mission").textContent||"Abra Estudar para aprender sem jogar."))document.querySelector("#status").textContent="Áudio indisponível"};
 try{
+ const B=await import("https://esm.sh/@babylonjs/core@7.54.3?bundle");
  const engine=new B.Engine(canvas,true,{preserveDrawingBuffer:false,stencil:false});
  engine.setHardwareScalingLevel(Math.max(1,Math.min(2,window.devicePixelRatio||1)));
  const scene=new B.Scene(engine);scene.clearColor=new B.Color4(.56,.76,.91,1);
@@ -27,7 +33,7 @@ try{
  const legs=[box("legL",-.18,.38,0,.26,.7,.3,"#26374E",root),box("legR",.18,.38,0,.26,.7,.3,"#26374E",root)];
  box("armL",-.48,1.05,0,.22,.7,.25,"#DDA779",root);box("armR",.48,1.05,0,.22,.7,.25,"#DDA779",root);
  box("face",0,1.74,.265,.28,.10,.02,"#493329",root);
- const p={x:0,y:0,z:0,vy:0,heading:0,jumpHeld:false};const input=createInput();let tick=0,elapsed=0,interactHeld=false;
+ const p={x:0,y:0,z:0,vy:0,heading:0,jumpHeld:false};const input=createInput();gameInput=input;let tick=0,elapsed=0,interactHeld=false;
  const dialogue=createDialogueUI(input);
  const npcs=[
  {id:"lia",name:"Lia — estudante",x:0,z:5,route:[{x:0,z:12},{x:0,z:5}],color:"#A74782",lines:[{text:"Bem-vindo à nossa cidade!"},{text:"As ruas ligam diferentes lugares. Explore e converse com os moradores."}]},
@@ -65,21 +71,21 @@ try{
  
  function switchZone(next){if(!quests.enter(next))return false;zone=next;for(const m of cityMeshes)if(!playerMeshes.has(m))m.setEnabled(next==="city");for(const m of roomMeshes)m.setEnabled(next==="school");for(const m of parkMeshes)m.setEnabled(next==="park");Object.assign(p,next==="school"?{x:0,z:-5,y:0,vy:0}:next==="park"?{x:0,z:-12,y:0,vy:0}:{x:12,z:22,y:0,vy:0});camera.position.set(p.x,6.5,p.z-9);input.clear();refreshMission();return true}\n if(quests.state().checkpoint!=="city")switchZone(quests.state().checkpoint);else refreshMission()
  engine.runRenderLoop(()=>{const dt=Math.min(engine.getDeltaTime()/1000,.05),a=input.axis();const action=input.pressed("interact"),near=zone==="city"&&!driving?nearestNPC(npcs,p):null;const car=zone==="city"&&!driving?nearbyVehicle(vehicles,p):null;const portal=!driving?nearbyPortal(zone==="city"?portals:zone==="school"?[{x:0,z:-8,name:"Rua",destination:"city"},{x:0,z:8,name:"Parque",destination:"park"}]:[{x:0,z:-15,name:"Escola",destination:"school"}],p):null;const item=!driving?quests.nearest(zone,p):null;
- if(!dialogue.active&&action&&!interactHeld){
+ if(!dialogue.active&&!learning.active&&action&&!interactHeld){
  if(driving){const pos=exitPosition(driving,[...obstacles,...vehicles.filter(v=>v!==driving).map(v=>({x:v.x,z:v.z,w:4.2,d:4.2}))]);if(pos){driving.speed=0;Object.assign(p,pos,{y:0,vy:0});driving=null;root.setEnabled(true)}}
  else if(item){quests.collect(item.id,zone);refreshMission()}\n else if(portal)switchZone(portal.destination);
  else if(car){driving=car;root.setEnabled(false);Object.assign(p,{x:car.x,z:car.z,y:0,vy:0})}
  else if(near)dialogue.open(near);
  }
  interactHeld=action;
- if(!dialogue.active){
+ if(!dialogue.active&&!learning.active){
  if(driving){stepVehicle(driving,a,dt,[...obstacles,...vehicles.filter(v=>v!==driving).map(v=>({x:v.x,z:v.z,w:4.2,d:4.2}))]);driving.mesh.position.set(driving.x,0,driving.z);driving.mesh.rotation.y=driving.heading;Object.assign(p,{x:driving.x,z:driving.z,y:0,heading:driving.heading})}
  else stepPlayer(p,{...a,run:input.pressed("run"),jump:input.pressed("jump")},dt,zone==="city"?obstacles:zone==="school"?roomObstacles:parkObstacles,zone==="city"?38:zone==="school"?9.4:19);
  if(zone==="city")for(const n of npcs){stepNPC(n,dt);n.mesh.position.set(n.x,0,n.z);n.mesh.rotation.y=n.heading||0}
  }
  
- root.position.set(p.x,p.y,p.z);root.rotation.y=p.heading;tick+=dt*12;const walk=!dialogue.active&&(a.x||a.z)?Math.sin(tick)*.45:0;legs[0].rotation.x=walk;legs[1].rotation.x=-walk;
+ root.position.set(p.x,p.y,p.z);root.rotation.y=p.heading;tick+=dt*12;const walk=!dialogue.active&&!learning.active&&(a.x||a.z)?Math.sin(tick)*.45:0;legs[0].rotation.x=walk;legs[1].rotation.x=-walk;
  const target=new B.Vector3(p.x,p.y+1.1,p.z),desired=new B.Vector3(p.x,p.y+(zone==="school"?8:6.5),p.z-(zone==="school"?5:9));camera.position=B.Vector3.Lerp(camera.position,desired,1-Math.exp(-8*dt));camera.setTarget(target);scene.render();
- elapsed+=dt;if(elapsed>.4){status.textContent=Math.round(engine.getFps())+" FPS • "+(dialogue.active?"Conversando":driving?"Dirigindo • Enter: sair":item?"Enter / Ação: coletar "+item.label:portal?(quests.allowed(portal.destination)?"Enter / Ação: "+portal.name:"Portal bloqueado: conclua a missão"):car?"Enter / Ação: dirigir":near?"Enter / Ação: "+near.name:zone==="school"?"Explore a sala":zone==="park"?"Explore o parque":"Explore as ruas");elapsed=0}});
+ elapsed+=dt;if(elapsed>.4){status.textContent=Math.round(engine.getFps())+" FPS • "+((dialogue.active||learning.active)?"Aprendendo":driving?"Dirigindo • Enter: sair":item?"Enter / Ação: coletar "+item.label:portal?(quests.allowed(portal.destination)?"Enter / Ação: "+portal.name:"Portal bloqueado: conclua a missão"):car?"Enter / Ação: dirigir":near?"Enter / Ação: "+near.name:zone==="school"?"Explore a sala":zone==="park"?"Explore o parque":"Explore as ruas");elapsed=0}});
  window.addEventListener("resize",()=>engine.resize());window.addEventListener("pagehide",()=>{input.dispose();engine.dispose()},{once:true});
-}catch(e){error.style.display="block";error.textContent="Não foi possível iniciar o mundo 3D. Verifique WebGL e a conexão. "+e.message;status.textContent="Falha ao iniciar"}
+}catch(e){error.style.display="block";error.style.pointerEvents="none";error.style.inset="35% 10% auto";error.textContent="Não foi possível iniciar o mundo 3D. Verifique WebGL e a conexão. "+e.message;status.textContent="Falha ao iniciar"}
