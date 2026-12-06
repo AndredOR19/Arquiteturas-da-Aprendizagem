@@ -1,0 +1,11 @@
+// Local simulation only. Never expose this teacher capability in a student production client.
+export function createTeacherPanel({getRoom,clock,aliases}){
+ const panel=document.querySelector("#teacher-panel"),open=document.querySelector("#teacher-open"),list=panel.querySelector(".roster"),target=panel.querySelector("#teacher-target"),result=panel.querySelector(".teacher-result"),progress=panel.querySelector(".teacher-progress");
+ const names={map:"Mapa das ruas",sign:"Placa de orientação"};
+ function refresh(){const r=getRoom();if(!r)return;const s=r.snapshot(),old=target.value;target.replaceChildren();list.replaceChildren();for(const p of s.players){const li=document.createElement("li");li.textContent=(aliases[p.id]||p.id)+" — "+(p.role==="teacher"?"Professor":"Aluno")+" • "+s.assignments.filter(a=>a.player===p.id).map(a=>names[a.evidence]||a.evidence).join(", ");list.append(li);if(p.role==="student"){const o=document.createElement("option");o.value=p.id;o.textContent=aliases[p.id]||p.id;target.append(o)}}if([...target.options].some(o=>o.value===old))target.value=old;progress.textContent=(s.status==="closed"?"Encerrada":s.paused?"Pausada":"Ativa")+" • "+s.evidence.length+"/"+s.assignments.length+" evidências • "+s.players.length+" participantes";for(const b of panel.querySelectorAll("[data-teacher]"))b.disabled=s.status==="closed";}
+ function send(c){const r=getRoom();if(!r)return;const v=r.command("teacher",c,clock());result.textContent=v.ok?"Comando aceito na simulação.":"Comando recusado: "+v.reason;refresh()}
+ open.onclick=()=>{if(getRoom()){refresh();panel.showModal()}};
+ panel.querySelector("[data-teacher-close]").onclick=()=>panel.close();
+ for(const b of panel.querySelectorAll("[data-teacher]"))b.onclick=()=>{const t=b.dataset.teacher;if(t==="assign")send({type:t,evidence:panel.querySelector("#teacher-evidence").value,player:target.value});else if(t==="hint")send({type:t,hint:panel.querySelector("#teacher-hint").value});else if(t==="summon")send({type:t,place:panel.querySelector("#teacher-place").value});else if(t==="remove")send({type:t,player:target.value});else send({type:t})};
+ return {refresh,hide(){if(panel.open)panel.close();open.hidden=true},show(){open.hidden=false},get active(){return panel.open}};
+}
