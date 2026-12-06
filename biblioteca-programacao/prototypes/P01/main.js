@@ -1,4 +1,5 @@
 
+import {createCooperativeDemo} from "./cooperative-demo.js";
 import {createInput} from "../../modules/input.js";
 import {stepNPC,nearestNPC} from "../../modules/npc.js";
 import {createDialogueUI} from "./dialogue-ui.js";
@@ -71,6 +72,7 @@ try{
  
  function switchZone(next){if(!quests.enter(next))return false;zone=next;for(const m of cityMeshes)if(!playerMeshes.has(m))m.setEnabled(next==="city");for(const m of roomMeshes)m.setEnabled(next==="school");for(const m of parkMeshes)m.setEnabled(next==="park");Object.assign(p,next==="school"?{x:0,z:-5,y:0,vy:0}:next==="park"?{x:0,z:-12,y:0,vy:0}:{x:12,z:22,y:0,vy:0});camera.position.set(p.x,6.5,p.z-9);input.clear();refreshMission();return true}
  if(quests.state().checkpoint!=="city")switchZone(quests.state().checkpoint);else refreshMission()
+ const coop=createCooperativeDemo({B,scene,box});
  engine.runRenderLoop(()=>{const dt=Math.min(engine.getDeltaTime()/1000,.05),a=input.axis();const action=input.pressed("interact"),near=zone==="city"&&!driving?nearestNPC(npcs,p):null;const car=zone==="city"&&!driving?nearbyVehicle(vehicles,p):null;const portal=!driving?nearbyPortal(zone==="city"?portals:zone==="school"?[{x:0,z:-8,name:"Rua",destination:"city"},{x:0,z:8,name:"Parque",destination:"park"}]:[{x:0,z:-15,name:"Escola",destination:"school"}],p):null;const item=!driving?quests.nearest(zone,p):null;
  if(!dialogue.active&&!learning.active&&action&&!interactHeld){
  if(driving){const pos=exitPosition(driving,[...obstacles,...vehicles.filter(v=>v!==driving).map(v=>({x:v.x,z:v.z,w:4.2,d:4.2}))]);if(pos){driving.speed=0;Object.assign(p,pos,{y:0,vy:0});driving=null;root.setEnabled(true)}}
@@ -87,7 +89,7 @@ try{
  }
  
  root.position.set(p.x,p.y,p.z);root.rotation.y=p.heading;tick+=dt*12;const walk=!dialogue.active&&!learning.active&&(a.x||a.z)?Math.sin(tick)*.45:0;legs[0].rotation.x=walk;legs[1].rotation.x=-walk;
- const target=new B.Vector3(p.x,p.y+1.1,p.z),desired=new B.Vector3(p.x,p.y+(zone==="school"?8:6.5),p.z-(zone==="school"?5:9));camera.position=B.Vector3.Lerp(camera.position,desired,1-Math.exp(-8*dt));camera.setTarget(target);scene.render();
+ const target=new B.Vector3(p.x,p.y+1.1,p.z),desired=new B.Vector3(p.x,p.y+(zone==="school"?8:6.5),p.z-(zone==="school"?5:9));camera.position=B.Vector3.Lerp(camera.position,desired,1-Math.exp(-8*dt));camera.setTarget(target);coop.tick(dt,zone);scene.render();
  elapsed+=dt;if(elapsed>.4){status.textContent=Math.round(engine.getFps())+" FPS • "+((dialogue.active||learning.active)?"Aprendendo":driving?"Dirigindo • Enter: sair":item?"Enter / Ação: coletar "+item.label:portal?(quests.allowed(portal.destination)?"Enter / Ação: "+portal.name:"Portal bloqueado: conclua a missão"):car?"Enter / Ação: dirigir":near?"Enter / Ação: "+near.name:zone==="school"?"Explore a sala":zone==="park"?"Explore o parque":"Explore as ruas");elapsed=0}});
- window.addEventListener("resize",()=>engine.resize());window.addEventListener("pagehide",()=>{input.dispose();engine.dispose()},{once:true});
+ window.addEventListener("resize",()=>engine.resize());window.addEventListener("pagehide",()=>{coop.dispose();input.dispose();engine.dispose()},{once:true});
 }catch(e){error.style.display="block";error.style.pointerEvents="none";error.style.inset="35% 10% auto";error.textContent="Não foi possível iniciar o mundo 3D. Verifique WebGL e a conexão. "+e.message;status.textContent="Falha ao iniciar"}
