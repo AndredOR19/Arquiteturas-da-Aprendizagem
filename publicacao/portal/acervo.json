@@ -2602,6 +2602,33 @@
       "data_catalogo": "",
       "acesso": "aberto",
       "formato": "AULA DIGITAL"
+    },
+    {
+      "ano_letivo": null,
+      "categoria": "treinamento",
+      "componentes": [
+        "Estudos Orientados",
+        "Práticas Experimentais",
+        "História"
+      ],
+      "series": [
+        "Ensino Fundamental"
+      ],
+      "turmas": [],
+      "escola": "Bernardina Rodrigues Padilha",
+      "escola_curta": "Bernardina",
+      "palavras_chave": [
+        "EAC",
+        "revisão",
+        "gincana"
+      ],
+      "id": "laboratorios/arena-eac",
+      "titulo": "Arena do Conhecimento — EAC",
+      "descricao": "Revisão coletiva e jogo de perguntas por turma.",
+      "url": "laboratorios/arena-eac/",
+      "data_catalogo": "",
+      "acesso": "aberto",
+      "formato": "AULA DIGITAL"
     }
   ]
 }
